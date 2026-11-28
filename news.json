@@ -1,42 +1,6 @@
 {
-  "updated_at": "2026-11-28T13:56:00.177606+00:00",
+  "updated_at": "2026-11-28T21:36:37.703761+00:00",
   "items": [
-    {
-      "published_at": "2026-11-21T21:58:57+00:00",
-      "updated_at": "2026-11-21T21:58:57+00:00",
-      "title": "Paris St Germain win 3-2 at Nice, Doue suffers serious injury",
-      "summary": "Ffion Morgan looks set to miss the rest of the season for club and country following knee surgery",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed by multiple sources",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Reuters",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        },
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c920xdl6d6kpo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Reuters",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-      },
-      "confirmed_by": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c920xdl6d6kpo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "id": "paris-st-germain-win-3-2-at-nice-doue-suffers-serious-injury"
-    },
     {
       "published_at": "2026-11-27T22:47:57+00:00",
       "updated_at": "2026-11-27T22:47:57+00:00",
@@ -93,7 +57,7 @@
         },
         {
           "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13617459/chelsea-latest-is-xabi-alonso-under-increasing-pressure-afgter-3-2-defeat-to-nottingham-forest"
+          "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson"
         }
       ],
       "language": "en",
@@ -104,21 +68,173 @@
       "confirmed_by": [
         {
           "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13617459/chelsea-latest-is-xabi-alonso-under-increasing-pressure-afgter-3-2-defeat-to-nottingham-forest"
+          "url": "https://www.skysports.com/football/news/11095/13617492/chelsea-must-beat-crystal-palace-but-are-the-players-behind-under-fire-boss-xabi-alonso-asks-paul-merson"
         }
       ],
       "id": "chelsea-must-stick-together-in-difficult-moment-alonso"
     },
     {
+      "published_at": "2026-11-28T20:00:03+00:00",
+      "updated_at": "2026-11-28T20:00:03+00:00",
+      "title": "Ipswich and Villa extend winless runs with draw",
+      "summary": "Aston Villa’s winless run extended to seven matches after Ipswich produced a spirited second-half display to fight back for an entertaining 2-2 draw at Portman Road. Villa deservedly went in front twice through Alysson and João Gomes during a one-sided first half, but Emersonn’s smart close-range finish provided a lifeline for the hosts.",
+      "category": [
+        "Football"
+      ],
+      "status": "Confirmed by multiple sources",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/544b/live/608107e0-eb61-11f1-99b6-a35a62fa4264.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/ipswich-town-vs-aston-villa/report/559559"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/ipswich-aston-villa-premier-league-match-report"
+        }
+      ],
+      "id": "ipswich-and-villa-extend-winless-runs-with-draw"
+    },
+    {
+      "published_at": "2026-11-28T19:36:59+00:00",
+      "updated_at": "2026-11-28T19:36:59+00:00",
+      "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+      "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+      "category": [
+        "Football"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/335a/live/c5e0aaf0-eb5c-11f1-9cf7-135cfa88f02c.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "a-defence-fit-for-relegation-no-man-utd-honeymoon-for-pochettino"
+    },
+    {
+      "published_at": "2026-11-28T17:49:50+00:00",
+      "updated_at": "2026-11-28T17:49:50+00:00",
+      "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+      "summary": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance",
+      "category": [
+        "Football"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/7e04/live/15310b10-eb51-11f1-99a1-253766e7ad8b.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "4-0-win-over-man-utd-a-surreal-feeling-andrews"
+    },
+    {
+      "published_at": "2026-11-28T17:45:10+00:00",
+      "updated_at": "2026-11-28T17:45:10+00:00",
+      "title": "Lampard credits high-flying Leeds after 3-0 loss",
+      "summary": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play",
+      "category": [
+        "Football"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/3fe0/live/e7a72d00-eb50-11f1-a094-5fdc692f3e33.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "lampard-credits-high-flying-leeds-after-3-0-loss"
+    },
+    {
+      "published_at": "2026-11-28T17:23:45+00:00",
+      "updated_at": "2026-11-28T17:23:45+00:00",
+      "title": "Europe-chasing Leeds can 'dream big' - Farke",
+      "summary": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003",
+      "category": [
+        "Football"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5dd9/live/9a30f700-eb4f-11f1-99a1-253766e7ad8b.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "europe-chasing-leeds-can-dream-big-farke"
+    },
+    {
       "published_at": "2026-11-27T16:14:34+00:00",
       "updated_at": "2026-11-27T16:14:34+00:00",
       "title": "Head coach Slegers leaves Arsenal 18 months after Champions League win",
-      "summary": "Club languishing sixth in WSL after six home draws Held high hopes of mounting title challenge this term Renée Slegers has left her job as Arsenal Women’s head coach after a dismal set of results, with the club saying she has gone by mutual consent. The 37-year-old had been under contract until 2029 after signing a three-and-a-half-year deal in January but six consecutive home draws in the Women’s Super League this season have left Arsenal sixth, 12 points behind the leaders, Chelsea, and eight points adrift of a European place.",
+      "summary": "Arsenal part company with head coach Renee Slegers by mutual consent after a disappointing start to the season",
       "category": [
         "Premier League",
         "Coach"
       ],
-      "status": "Confirmed by multiple sources",
+      "status": "Confirmed",
       "entity": "",
       "entity_type": "players",
       "club": "arsenal",
@@ -127,10 +243,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach"
         }
       ],
       "language": "en",
@@ -138,94 +250,8 @@
         "name": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmy49d5kpw78o?at_medium=RSS&at_campaign=rss"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/27/renee-slegers-leaves-arsenal-women-head-coach"
-        }
-      ],
+      "confirmed_by": [],
       "id": "head-coach-slegers-leaves-arsenal-18-months-after-champions-league-win"
-    },
-    {
-      "published_at": "2026-11-28T10:28:36+00:00",
-      "updated_at": "2026-11-28T10:28:36+00:00",
-      "title": "Man Utd trigger Fernandes' one-year contract extension",
-      "summary": "Manchester United activate an option on captain Bruno Fernandes' contract, extending it until 2028",
-      "category": [
-        "Transfer"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/b71f/live/40130840-ea6d-11f1-a094-5fdc692f3e33.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6d91j5geepqo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "man-utd-trigger-fernandes-one-year-contract-extension"
-    },
-    {
-      "published_at": "2026-11-28T06:54:09+00:00",
-      "updated_at": "2026-11-28T06:54:09+00:00",
-      "title": "'It doesn't come from me' - Eckert irked by Southampton's jibes at Boro",
-      "summary": "Southampton head coach Tonda Eckert stresses that taunts from the club aimed at Championship opponents Middlesbrough do not come from him",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1c79/live/c6402090-eace-11f1-99a1-253766e7ad8b.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cq8e0xrk2gwno?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "it-doesn-t-come-from-me-eckert-irked-by-southampton-s-jibes-at-boro"
-    },
-    {
-      "published_at": "2026-11-27T15:03:12+00:00",
-      "updated_at": "2026-11-27T15:03:12+00:00",
-      "title": "What happens now for Bayern Munich and Musiala?",
-      "summary": "Bayern Munich's Jamal Musiala might never return to his previous level and will deal with a medical condition for the rest of his life.",
-      "category": [
-        "Bundesliga"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c7f7/live/5d644700-e97e-11f1-acd8-af22a7ebb474.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmly5j49ypzqo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "what-happens-now-for-bayern-munich-and-musiala"
     },
     {
       "published_at": "2026-11-27T12:10:39+00:00",
@@ -282,61 +308,6 @@
       "id": "germany-s-freigang-given-16-month-ban-over-drugs-test-issues"
     },
     {
-      "published_at": "2026-11-26T13:49:20+00:00",
-      "updated_at": "2026-11-26T13:49:20+00:00",
-      "title": "Pellegrino Matarazzo: Real Sociedad manager making history in La Liga",
-      "summary": "Read the full report at BBC Sport.",
-      "category": [
-        "La Liga",
-        "Coach"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-      },
-      "confirmed_by": [],
-      "id": "pellegrino-matarazzo-real-sociedad-manager-making-history-in-la-liga"
-    },
-    {
-      "published_at": "2026-11-26T11:21:53+00:00",
-      "updated_at": "2026-11-26T11:21:53+00:00",
-      "title": "Who is close to a yellow card suspension in Champions League?",
-      "summary": "BBC Sport's Ask Me Anything team explains what the rules are regarding yellow card suspensions in this season's Champions League",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f26a/live/ded10400-cc86-11f1-bed8-c51b95c602ec.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c54g1vpypgw3o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "who-is-close-to-a-yellow-card-suspension-in-champions-league"
-    },
-    {
       "published_at": "2026-11-28T04:30:09+00:00",
       "updated_at": "2026-11-28T04:30:09+00:00",
       "title": "Tre scenarier: Så klarar sig HBK kvar i Allsvenskan",
@@ -364,32 +335,40 @@
       "id": "tre-scenarier-s-klarar-sig-hbk-kvar-i-allsvenskan"
     },
     {
-      "published_at": "2026-11-27T09:54:46+00:00",
-      "updated_at": "2026-11-27T09:54:46+00:00",
-      "title": "Jose Mourinho plays down Real Madrid January transfer activity",
-      "summary": "Read the full report at The Athletic.",
+      "published_at": "2026-11-28T19:59:41+00:00",
+      "updated_at": "2026-11-28T19:59:41+00:00",
+      "title": "European football: Kimmich red card for hair pull in goalless draw caps Bayern’s bad week",
+      "summary": "Munich captain sent off in 0-0 at Hamburg Lazio beat Torino to maintain Serie A title charge Bayern Munich were held to a scoreless draw at Hamburg in the Bundesliga on Saturday, with their captain, Joshua Kimmich, sent off in the first half for a hair pull, while Schalke were hammered 8-1 at Paderborn . The draw, Bayern’s second in two league games, leaves them a point behind the leaders, Borussia Dortmund, who host Bayer Leverkusen on Sunday.",
       "category": [
-        "La Liga",
-        "Transfer"
+        "Bundesliga"
       ],
-      "status": "Highly credible",
+      "status": "Confirmed by multiple sources",
       "entity": "",
       "entity_type": "players",
-      "club": "real-madrid",
-      "image": "",
+      "club": "bayern-munich",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-joshua-kimmich-bayern_7419120.jpg?20261128190809&outputformat=webp",
       "sources": [
         {
-          "name": "The Athletic",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "The Athletic",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13575723/european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-more"
       },
-      "confirmed_by": [],
-      "id": "jose-mourinho-plays-down-real-madrid-january-transfer-activity"
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/european-football-hamburg-bayern-munich-lazio-inter-real-madrid-psg"
+        }
+      ],
+      "id": "european-football-kimmich-red-card-for-hair-pull-in-goalless-draw-caps-bayern-s-bad-week"
     },
     {
       "published_at": "2026-11-26T19:18:00+00:00",
@@ -428,44 +407,117 @@
       "id": "officiellt-momoh-kamara-stannar-i-if-elfsborg"
     },
     {
-      "published_at": "2026-11-22T22:23:13+00:00",
-      "updated_at": "2026-11-22T22:23:13+00:00",
-      "title": "Barcelona retain advantage atop LaLiga after comeback win over Villarreal",
-      "summary": "Read the full report at Reuters.",
+      "published_at": "2026-11-28T19:00:00+00:00",
+      "updated_at": "2026-11-28T19:00:00+00:00",
+      "title": "Pochettino admits Man Utd job is tougher than he expected",
+      "summary": "Manchester United boss Mauricio Pochettino has admitted the job he faces at Old Trafford is \"tougher than expected\" after a humiliating 4-0 defeat to Brentford left his side facing another difficult week",
       "category": [
-        "La Liga"
+        "Football"
       ],
-      "status": "Confirmed by multiple sources",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "barcelona",
-      "image": "",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-mauricio-pochettino_7418833.jpg?20261128165120&outputformat=webp",
       "sources": [
         {
-          "name": "Reuters",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        },
-        {
-          "name": "The Athletic",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXJnVHd2YTFGU3IxSWxRMzdjdjExVEdmN3lhT3BLNnluUUNIWjNMU1FJNzNPWFd6dnpHeUY5alVDejE4M2NlR0NSLURUT2JaQTBIamJ1TkI1cWFLbEpmdjBQUmZvMU4tZ1hoc1lNdGphTlJVMkRGRUtuYnBnc1dpTjFqekkwbnRaaFFGUzY0ei1FdU1r?oc=5"
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Reuters",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13617771/mauricio-pochettino-admits-manchester-united-job-tougher-than-expected-after-second-successive-4-0-premier-league-thrashing"
       },
-      "confirmed_by": [
-        {
-          "name": "The Athletic",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOXJnVHd2YTFGU3IxSWxRMzdjdjExVEdmN3lhT3BLNnluUUNIWjNMU1FJNzNPWFd6dnpHeUY5alVDejE4M2NlR0NSLURUT2JaQTBIamJ1TkI1cWFLbEpmdjBQUmZvMU4tZ1hoc1lNdGphTlJVMkRGRUtuYnBnc1dpTjFqekkwbnRaaFFGUzY0ei1FdU1r?oc=5"
-        }
-      ],
-      "id": "barcelona-retain-advantage-atop-laliga-after-comeback-win-over-villarreal"
+      "confirmed_by": [],
+      "id": "pochettino-admits-man-utd-job-is-tougher-than-he-expected"
     },
     {
-      "published_at": "2026-11-28T09:01:29+00:00",
-      "updated_at": "2026-11-28T09:01:29+00:00",
+      "published_at": "2026-11-28T16:45:00+00:00",
+      "updated_at": "2026-11-28T16:45:00+00:00",
+      "title": "Parker gets first West Ham win to end winless run vs Stoke",
+      "summary": "West Ham overcame the worrying loss of talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under new manager Scott Parker",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-efl-championship_7418830.jpg?20261128164858&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/report/560712"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/west-ham-united-vs-stoke-city/report/560712"
+      },
+      "confirmed_by": [],
+      "id": "parker-gets-first-west-ham-win-to-end-winless-run-vs-stoke"
+    },
+    {
+      "published_at": "2026-11-23T09:05:52+00:00",
+      "updated_at": "2026-11-23T09:05:52+00:00",
+      "title": "Harry Kane injured as Bayern Munich and PSG face injury crises plus Lamine Yamal and Kylian Mbappe miss penalties",
+      "summary": "Read the full report at Sky Sports.",
+      "category": [
+        "Bundesliga",
+        "Ligue 1"
+      ],
+      "status": "Reported",
+      "entity": "kylian-mbappe",
+      "entity_type": "players",
+      "club": "bayern-munich",
+      "image": "",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [],
+      "id": "harry-kane-injured-as-bayern-munich-and-psg-face-injury-crises-plus-lamine-yamal-and-kylia"
+    },
+    {
+      "published_at": "2026-11-28T20:07:00+00:00",
+      "updated_at": "2026-11-28T20:07:00+00:00",
+      "title": "Antwi saknas - uppges vara skadad",
+      "summary": "Antwi saknas - uppges vara skadad Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [],
+      "id": "antwi-saknas-uppges-vara-skadad"
+    },
+    {
+      "published_at": "2026-11-28T09:19:20+00:00",
+      "updated_at": "2026-11-28T09:19:20+00:00",
       "title": "Officiellt: Thiago Silva förlänger",
       "summary": "Officiellt: Thiago Silva förlänger Fotbollskanalen",
       "category": [
@@ -489,6 +541,33 @@
       },
       "confirmed_by": [],
       "id": "officiellt-thiago-silva-f-rl-nger"
+    },
+    {
+      "published_at": "2026-11-27T23:44:13+00:00",
+      "updated_at": "2026-11-27T23:44:13+00:00",
+      "title": "Klart: Mbappé förlänger med Lille",
+      "summary": "Klart: Brahim Díaz förlänger med Real Madrid Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [],
+      "id": "klart-mbapp-f-rl-nger-med-lille"
     },
     {
       "published_at": "2026-11-27T14:20:00+00:00",
@@ -545,38 +624,10 @@
       "id": "officiellt-wernersson-f-rl-nger-med-v-ster-s"
     },
     {
-      "published_at": "2026-11-27T12:01:00+00:00",
-      "updated_at": "2026-11-27T12:01:00+00:00",
-      "title": "Klart: Brahim Díaz förlänger med Real Madrid",
-      "summary": "Klart: Tanaka förlänger med Leeds Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "La Liga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-      },
-      "confirmed_by": [],
-      "id": "klart-brahim-d-az-f-rl-nger-med-real-madrid"
-    },
-    {
-      "published_at": "2026-11-26T18:22:58+00:00",
-      "updated_at": "2026-11-26T18:22:58+00:00",
-      "title": "Klart: Calvert-Lewin förlänger med Leeds",
-      "summary": "Klart: Calvert-Lewin förlänger med Leeds Fotbollskanalen",
+      "published_at": "2026-11-27T11:37:00+00:00",
+      "updated_at": "2026-11-27T11:37:00+00:00",
+      "title": "Smocka för Öis - Parker skadad på träning",
+      "summary": "Smocka för Öis - Parker skadad på träning Fotbollskanalen",
       "category": [
         "Sverige"
       ],
@@ -597,7 +648,7 @@
         "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "klart-calvert-lewin-f-rl-nger-med-leeds"
+      "id": "smocka-f-r-is-parker-skadad-p-tr-ning"
     },
     {
       "published_at": "2026-11-25T18:12:43+00:00",
@@ -615,35 +666,6 @@
       "sources": [
         {
           "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjZzYWJVMzdCcWFpT2c0LWtOV1hick1xTDZWQWstTWxiSllON0NDSmJKZjhuNGlvNjQzb19TSHpIUTlDM1NyYVRwYTVmZmwxa0N4cVotQ1Y1YXYyX1NlNTBfOVk2S0c3LTg0SlAtbDNtaVJUVjNibjFOUDUycFl0U2JjdVVNT0gwU2lxcDI0dnhVdw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQVjZzYWJVMzdCcWFpT2c0LWtOV1hick1xTDZWQWstTWxiSllON0NDSmJKZjhuNGlvNjQzb19TSHpIUTlDM1NyYVRwYTVmZmwxa0N4cVotQ1Y1YXYyX1NlNTBfOVk2S0c3LTg0SlAtbDNtaVJUVjNibjFOUDUycFl0U2JjdVVNT0gwU2lxcDI0dnhVdw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "gustav-th-rn-f-rl-nger-med-sandviken"
-    },
-    {
-      "published_at": "2026-11-25T01:27:51+00:00",
-      "updated_at": "2026-11-25T01:27:51+00:00",
-      "title": "Uppgifter: Manchester United undersöker Toney-värvning",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige",
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
           "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
         }
       ],
@@ -653,7 +675,7 @@
         "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "uppgifter-manchester-united-unders-ker-toney-v-rvning"
+      "id": "gustav-th-rn-f-rl-nger-med-sandviken"
     },
     {
       "published_at": "2026-11-24T16:30:00+00:00",
@@ -684,17 +706,19 @@
       "id": "jansson-om-djurg-rdens-nya-tr-nare-det-r-ju-fusk-bollklubben"
     },
     {
-      "published_at": "2026-11-24T07:05:41+00:00",
-      "updated_at": "2026-11-24T07:05:41+00:00",
-      "title": "Unes kontrakt löper ut: \"Då ska jag försöka ta ett beslut\"",
+      "published_at": "2026-11-24T12:28:00+00:00",
+      "updated_at": "2026-11-24T12:28:00+00:00",
+      "title": "Uppgifter: Manchester United undersöker Toney-värvning",
       "summary": "Read the full report at Fotbollskanalen.",
       "category": [
-        "Sverige"
+        "Sverige",
+        "Premier League",
+        "Transfer"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
+      "club": "manchester-united",
       "image": "",
       "sources": [
         {
@@ -708,7 +732,7 @@
         "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "unes-kontrakt-l-per-ut-d-ska-jag-f-rs-ka-ta-ett-beslut"
+      "id": "uppgifter-manchester-united-unders-ker-toney-v-rvning"
     },
     {
       "published_at": "2026-11-28T08:44:56+00:00",
@@ -783,40 +807,85 @@
       "id": "klart-roseng-rd-blir-kvar-i-damallsvenskan"
     },
     {
-      "published_at": "2026-11-26T17:32:17+00:00",
-      "updated_at": "2026-11-26T17:32:17+00:00",
-      "title": "Första förlusten för Mjällby i Europa – föll mot Kairat Almaty",
-      "summary": "Vi är inte längre obesegrade i Conference League. Det är väl bara naturligt med tanke på hur resten av säsongen har sett ut. Vi hade våra chanser, men hemmalagets tidiga ledningsmål blev avgörande",
+      "published_at": "2026-11-28T18:44:38+00:00",
+      "updated_at": "2026-11-28T18:44:38+00:00",
+      "title": "Manchester United need it to be their darkest hour to avoid the unthinkable | Jonathan Wilson",
+      "summary": "The manager’s first game in charge was a disaster and he needs to lift the mood within a sunken squad if a relegation battle is to be avoided Sign up for our free newsletter here In as much as any derby can ever be a free hit, there was always a sense that Mauricio Pochettino’s first game as Manchester United manager wouldn’t matter too much; nobody expected them to win away to Liverpool. This was not a game on which anybody was going to judge him, and that feeling only magnified when Leny Yoro was sent off after eight minutes. United’s victory at Anfield last season was their first for a decade; what’s difficult to do with 11 men is only going to get harder playing a man down for 82 minutes.",
       "category": [
-        "Sverige"
+        "Premier League"
       ],
-      "status": "Confirmed by multiple sources",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.48/0.68/b0d62eb7c6ba459608fbaa95aae56275a4668145840936e3c48ad07f3422fede",
+      "club": "manchester-united",
+      "image": "https://i.guim.co.uk/img/media/96f8378b52bb86f38ee539b83389b1de016050eb/287_0_2378_1902/master/2378.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7362334c7c0551f3bacbf0f60adced27",
       "sources": [
         {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/forsta-forlusten-for-mjallby-i-europa-foll-mot-kairat-almaty"
-        },
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/kairat-almaty-mjallby-aif-det-lilla-sista-som-alltid-tycks-saknas-703807"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/forsta-forlusten-for-mjallby-i-europa-foll-mot-kairat-almaty"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/nov/28/manchester-united-mauricio-pochettino-brentford-relegation-threat"
       },
-      "confirmed_by": [
+      "confirmed_by": [],
+      "id": "manchester-united-need-it-to-be-their-darkest-hour-to-avoid-the-unthinkable-jonathan-wilso"
+    },
+    {
+      "published_at": "2026-11-28T17:32:46+00:00",
+      "updated_at": "2026-11-28T17:32:46+00:00",
+      "title": "Championship roundup: West Ham end winless run but lose Bowen to injury",
+      "summary": "Hammers beat Stoke 1-0 as Jarrod Bowen limps off Wolves held 0-0 at Lincoln; Birmingham 2-4 Bolton West Ham overcame the worrying loss of their talisman Jarrod Bowen to beat Stoke 1-0 at the London Stadium and record their first win under Scott Parker. A powerful Konstantinos Mavropanos header after 71 minutes denied Stoke the point Mark Robins’ side needed to take over as Championship leaders. But, as welcome as a first victory in seven matches was for West Ham, they must wait anxiously to hear the extent of what appeared to be a right ankle injury to Bowen, which forced the England international to leave the field in discomfort after only 10 minutes.",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/b6d3fdffee789895fec47c610636f2f13083d037/850_194_2948_2359/master/2948.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=8194b354f21a6236cf69158439abb237",
+      "sources": [
         {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/kairat-almaty-mjallby-aif-det-lilla-sista-som-alltid-tycks-saknas-703807"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw"
         }
       ],
-      "id": "f-rsta-f-rlusten-f-r-mj-llby-i-europa-f-ll-mot-kairat-almaty"
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/nov/28/championship-roundup-norwichs-clement-sent-off-in-bad-tempered-preston-draw"
+      },
+      "confirmed_by": [],
+      "id": "championship-roundup-west-ham-end-winless-run-but-lose-bowen-to-injury"
+    },
+    {
+      "published_at": "2026-11-28T15:29:35+00:00",
+      "updated_at": "2026-11-28T15:29:35+00:00",
+      "title": "Ashley Cole holds talks with Bristol Rovers for first management job in England",
+      "summary": "Steve Evans on the brink after 3-1 home defeat Swansea poised to appoint Freyr Alexandersson Ashley Cole is in talks with Bristol Rovers about taking his first management job in England, with Steve Evans on the brink of being sacked. Cole, whose sole senior coaching job was in Serie B with Cesena, is prominent among the candidates to succeed Evans if the League Two club decide to act.",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/eab95b37b1e93db39e42b85f4ac280deaf46c44f/0_2702_6750_5400/master/6750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=a646afb6673e8521ea3eacde6467a5cb",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/nov/28/ashley-cole-bristol-rovers-manager-steve-evans-league-two"
+      },
+      "confirmed_by": [],
+      "id": "ashley-cole-holds-talks-with-bristol-rovers-for-first-management-job-in-england"
     },
     {
       "published_at": "2026-11-27T22:30:22+00:00",
@@ -871,88 +940,6 @@
       },
       "confirmed_by": [],
       "id": "spygate-tensions-erupt-at-southampton-after-finn-azaz-s-cry-baby-celebration-riles-boro"
-    },
-    {
-      "published_at": "2026-11-27T15:29:41+00:00",
-      "updated_at": "2026-11-27T15:29:41+00:00",
-      "title": "Manchester United extend Fernandes contract until 2028 to stop free transfer",
-      "summary": "Club activate option and plan further talks with captain ‘I am not nice,’ says Pochettino as he targets improvement Manchester United have triggered a clause to extend the captain Bruno Fernandes’ contract until the summer of 2028 on a day when Mauricio Pochettino warned his players they should not expect him to be “nice” in his attempts to turn around the club’s fortunes. Fernandes’ deal was due to expire in June and by exercising the option United have avoided the risk from January that he could negotiate a pre-contract agreement with a club abroad to join on a free next summer. Fernandes said this month that talks over a longer extension were on hold “because of the context of the team and the club”.",
-      "category": [
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://i.guim.co.uk/img/media/699664ca84dbfe7cdcf9c22824c4888a08f77169/196_0_3298_2639/master/3298.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b53b7dc90bcac5e0a914e0e268a6ff0",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/nov/27/manchester-united-bruno-fernandes-contract-2028-activate-option-mauricio-pochettino"
-      },
-      "confirmed_by": [],
-      "id": "manchester-united-extend-fernandes-contract-until-2028-to-stop-free-transfer"
-    },
-    {
-      "published_at": "2026-11-27T10:00:01+00:00",
-      "updated_at": "2026-11-27T10:00:01+00:00",
-      "title": "Can Borussia Dortmund finally end their title wait? Three big questions for Bundesliga leaders",
-      "summary": "Niko Kovac’s team lead the way and, with Bayern Munich wounded, have a golden chance to be German champions for the first time in 15 years Borussia Dortmund’s dreams have a habit of becoming nightmares, like when they somehow handed Bayern Munich the Bundesliga title on the final day of the 2022-23 season. Or when an 89th-minute Arjen Robben goal won the 2013 Champions League final for the same opponents. Whenever Dortmund suffer heartbreak, it usually involves Bayern.",
-      "category": [
-        "Bundesliga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "borussia-dortmund",
-      "image": "https://i.guim.co.uk/img/media/172d49787f1d6b34a361cfc2b8442dc184d5de93/609_0_3997_3198/master/3997.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e0d075373b2ffe653c42e62ab99a5337",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/27/borussia-dortmund-bundesliga"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/nov/27/borussia-dortmund-bundesliga"
-      },
-      "confirmed_by": [],
-      "id": "can-borussia-dortmund-finally-end-their-title-wait-three-big-questions-for-bundesliga-lead"
-    },
-    {
-      "published_at": "2026-11-27T00:00:48+00:00",
-      "updated_at": "2026-11-27T00:00:48+00:00",
-      "title": "Premier League: 10 things to look out for this weekend",
-      "summary": "Liam Delap can exploit Chelsea’s defensive woes while Senne Lammens is under pressure against Brentford Nottingham Forest’s last couple of seasons have been a story of good runs and bad runs, but it may help to know that last season’s encounters with Chelsea both presaged changes of fortune. After they lost to Chelsea in October, a seventh defeat in 10 winless games, Forest’s form improved and they won seven of their next 12 in all competitions. But after beating Chelsea in May, their seventh victory in a 10-game unbeaten run, Forest’s form dipped dramatically and they have won only twice since.",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/6b17bad4df91456b787fe6c67a779cca98741573/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=3358adab2fe2678e1f306cb9d8e6c98f",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/nov/27/premier-league-10-things-to-look-out-for-this-weekend"
-      },
-      "confirmed_by": [],
-      "id": "premier-league-10-things-to-look-out-for-this-weekend"
     },
     {
       "published_at": "2026-11-26T20:00:44+00:00",
@@ -1063,33 +1050,6 @@
       "id": "madness-erupts-as-sevilla-deny-betis-in-wild-end-to-spain-s-derby-of-derbies"
     },
     {
-      "published_at": "2026-11-23T15:45:50+00:00",
-      "updated_at": "2026-11-23T15:45:50+00:00",
-      "title": "Mauricio Pochettino can now see just how desperate Manchester United are | Jonathan Wilson",
-      "summary": "The manager’s first game in charge was a disaster and he needs to lift the mood within a sunken squad if a relegation battle is to be avoided Sign up for our free newsletter here In as much as any derby can ever be a free hit, there was always a sense that Mauricio Pochettino’s first game as Manchester United manager wouldn’t matter too much; nobody expected them to win away to Liverpool. This was not a game on which anybody was going to judge him, and that feeling only magnified when Leny Yoro was sent off after eight minutes. United’s victory at Anfield last season was their first for a decade; what’s difficult to do with 11 men is only going to get harder playing a man down for 82 minutes.",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://i.guim.co.uk/img/media/b93b4f1ad243a1989c2d1c35cc59b5c5f74ef965/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=56684fad2310da963a0e24b4438d5a60",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/nov/23/mauricio-pochettino-can-now-see-just-how-desperate-manchester-united-are"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/nov/23/mauricio-pochettino-can-now-see-just-how-desperate-manchester-united-are"
-      },
-      "confirmed_by": [],
-      "id": "mauricio-pochettino-can-now-see-just-how-desperate-manchester-united-are-jonathan-wilson"
-    },
-    {
       "published_at": "2026-11-28T13:30:00+00:00",
       "updated_at": "2026-11-28T13:30:00+00:00",
       "title": "Elfsborgsbacken är opererad efter benbrottet",
@@ -1171,10 +1131,10 @@
       "id": "os-ker-framtid-f-r-flera-elfsborgsprofiler"
     },
     {
-      "published_at": "2026-11-28T08:37:58+00:00",
-      "updated_at": "2026-11-28T08:37:58+00:00",
-      "title": "Today’s Papers – Mancini’s World Cup promise, Juventus need a new striker",
-      "summary": "La Gazzetta dello Sport Inter move their King A dizzy Saturday: There’s Lautaro against Genoa Lazio’s leadership tested by Torino. Endrick is possible Milan believe and if Vinicius stays at Real Madrid… Corriere dello Sport Exclusive Mancini: ‘I’ll win the World Cup.’ Almost a confession of the coach who doesn’t preclude any target “When did I regret it? If Vialli were there, many things would have gone differently.” “Defeats against Belgium were more useful and educational than the two against France.",
+      "published_at": "2026-11-28T18:51:41+00:00",
+      "updated_at": "2026-11-28T18:51:41+00:00",
+      "title": "Inter vs. Genoa: Serie A official Week 13 line-ups",
+      "summary": "Read the full report at Football Italia.",
       "category": [
         "Serie A"
       ],
@@ -1182,28 +1142,28 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/11/Screenshot-2026-11-28-093350.jpg",
+      "image": "",
       "sources": [
         {
           "name": "Football Italia",
-          "url": "https://football-italia.net/today-papers-mancini-world-cup-juventus/"
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Football Italia",
-        "url": "https://football-italia.net/today-papers-mancini-world-cup-juventus/"
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "today-s-papers-mancini-s-world-cup-promise-juventus-need-a-new-striker"
+      "id": "inter-vs-genoa-serie-a-official-week-13-line-ups"
     },
     {
-      "published_at": "2026-11-22T23:27:43+00:00",
-      "updated_at": "2026-11-22T23:27:43+00:00",
-      "title": "Atletico boss Simeone surpasses Aragones with record 345th LaLiga win",
+      "published_at": "2026-11-28T19:34:13+00:00",
+      "updated_at": "2026-11-28T19:34:13+00:00",
+      "title": "Lazio title dream gains momentum with 2-1 win at Torino",
       "summary": "Read the full report at Reuters.",
       "category": [
-        "La Liga"
+        "Serie A"
       ],
       "status": "Confirmed",
       "entity": "",
@@ -1222,7 +1182,170 @@
         "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "atletico-boss-simeone-surpasses-aragones-with-record-345th-laliga-win"
+      "id": "lazio-title-dream-gains-momentum-with-2-1-win-at-torino"
+    },
+    {
+      "published_at": "2026-11-28T18:48:12+00:00",
+      "updated_at": "2026-11-28T18:48:12+00:00",
+      "title": "Hammarbylegendarerna minns guldet 2001: ”Får man smaka?”",
+      "summary": "Ett enda guld i Hammarbys historia. – Folk kommer fram än i dag och vill tacka, säger den dåvarande tränaren Sören Cratz till SVT Sport",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.33/0.29/fd2ee37c2c26da2268821b2f91f1bd5a5b591f66d70003389500446ac26d7eee",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/hammarbylegendarerna-minns-guldet-2001-far-man-smaka"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/hammarbylegendarerna-minns-guldet-2001-far-man-smaka"
+      },
+      "confirmed_by": [],
+      "id": "hammarbylegendarerna-minns-guldet-2001-f-r-man-smaka"
+    },
+    {
+      "published_at": "2026-11-28T18:01:09+00:00",
+      "updated_at": "2026-11-28T18:01:09+00:00",
+      "title": "Här visas Bayern München-stjärnan ut – efter hårdragning",
+      "summary": "Problemen hopar sig för Bayern München. I poängtappet mot Hamburg fick lagkaptenen Joshua Kimmich rött kort – efter att ha dragit norrmannen Alexander Rössing-Lelesiit i håret. – Extremt dumt, säger en ångerfull Kimmich enligt tyska Bild",
+      "category": [
+        "Sverige",
+        "Bundesliga"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "bayern-munich",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.52/0.58/d8db7071af9eab74821347c3dba88e2fac48c8c0f82a158062ff68b048050ff6",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/har-visas-bayern-munchen-stjarnan-ut-efter-hardragning"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/har-visas-bayern-munchen-stjarnan-ut-efter-hardragning"
+      },
+      "confirmed_by": [],
+      "id": "h-r-visas-bayern-m-nchen-stj-rnan-ut-efter-h-rdragning"
+    },
+    {
+      "published_at": "2026-11-28T17:07:44+00:00",
+      "updated_at": "2026-11-28T17:07:44+00:00",
+      "title": "Krisen fortsätter – United krossat på hemmaplan",
+      "summary": "Det har gått så där för Manchester United sedan Mauricio Pochettino tog över. På lördagen förlorade man hemma mot Brentford med 4–0",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/170f6637f7e6e2997c463967983dcff14d149ed64e7fd44f169eec1ab5d69ad8",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/krisen-fortsatter-united-krossat-pa-hemmaplan"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/krisen-fortsatter-united-krossat-pa-hemmaplan"
+      },
+      "confirmed_by": [],
+      "id": "krisen-forts-tter-united-krossat-p-hemmaplan"
+    },
+    {
+      "published_at": "2026-11-28T15:55:33+00:00",
+      "updated_at": "2026-11-28T15:55:33+00:00",
+      "title": "ÖFK-supporter efter att säsongen tagit slut: ”Nästa år går vi upp”",
+      "summary": "ÖFKs supporterklubb Falkarna hade bokat upp en massa bord på en sportbar i Östersund inför bortamötet mot Varberg. Förhoppningen var att ÖFK skulle lyckas vända 0-2-förlusten förra lördagen men matchen slutade 4-1 till Varberg",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.71/0.47/b0296665cdf68d4103259c8c6a12efcece4f5ffa69c3f83cd050e383e3d23441",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/nyheter/lokalt/jamtland/ofk-supporter-efter-att-sasongen-tagit-slut-nasta-ar-gar-vi-upp"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/nyheter/lokalt/jamtland/ofk-supporter-efter-att-sasongen-tagit-slut-nasta-ar-gar-vi-upp"
+      },
+      "confirmed_by": [],
+      "id": "fk-supporter-efter-att-s-songen-tagit-slut-n-sta-r-g-r-vi-upp"
+    },
+    {
+      "published_at": "2026-11-28T15:32:45+00:00",
+      "updated_at": "2026-11-28T15:32:45+00:00",
+      "title": "Klart: ÖSK säkrar platsen i Superettan",
+      "summary": "Efter lördagens vinst mot Enköpings SK har laget säkrat sin plats i Superettan",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/879674fb87284a730757b4f667482506df6ad9c1092322d3470438dadad1d65e",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/nyheter/lokalt/orebro/klart-osk-sakrar-platsen-i-superettan"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/nyheter/lokalt/orebro/klart-osk-sakrar-platsen-i-superettan"
+      },
+      "confirmed_by": [],
+      "id": "klart-sk-s-krar-platsen-i-superettan"
+    },
+    {
+      "published_at": "2026-11-28T14:29:55+00:00",
+      "updated_at": "2026-11-28T14:29:55+00:00",
+      "title": "Ansökan visar: Sirius rustar för firande med 17 000 supportrar",
+      "summary": "Guldstrid väntar för Sirius på söndag i Göteborg. Samtidigt förbereds ett eventuellt firande på Studenternas i Uppsala, enligt handlingar från polisen som SVT tagit del av. – Vi har haft planering bakom kulisserna, säger Linus Wallén, kommersiell chef på Sirius",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.52/0.59/2f6bd50762a44f6c77ad6e86b888f82e1e812fa0848530b5781d71ce19e3a437",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/nyheter/lokalt/uppsala/sirius-rustar-for-guldstrid-och-firande-for-17-000-supportrar-pa-studenternas"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/nyheter/lokalt/uppsala/sirius-rustar-for-guldstrid-och-firande-for-17-000-supportrar-pa-studenternas"
+      },
+      "confirmed_by": [],
+      "id": "ans-kan-visar-sirius-rustar-f-r-firande-med-17-000-supportrar"
     },
     {
       "published_at": "2026-11-28T10:25:54+00:00",
@@ -1252,400 +1375,10 @@
       "id": "olof-lundh-hyllas-efter-sjukdomsbeskedet-enorm-g-rning"
     },
     {
-      "published_at": "2026-11-28T04:30:09+00:00",
-      "updated_at": "2026-11-28T04:30:09+00:00",
-      "title": "Polisen växlar upp – när Hammarby möter VSK",
-      "summary": "Det blir en grönvit folkfest på söndag. För att klara av publiktrycket får polisen förstärkning från Stockholm och Bergslagen. Med en större fanzone för Hammarbys fans, extra bussar i trafiken och fler entréer ska högriskmatchen i Västerås bli en trygg publikfest.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.56/0.47/8a4580e91525d0da05fbfaceedd46f9ec38738b336d31d5a3a2131a5c33e8ec3",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/nyheter/lokalt/vastmanland/polisen-vaxlar-upp-nar-hammarby-moter-vsk"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/nyheter/lokalt/vastmanland/polisen-vaxlar-upp-nar-hammarby-moter-vsk"
-      },
-      "confirmed_by": [],
-      "id": "polisen-v-xlar-upp-n-r-hammarby-m-ter-vsk"
-    },
-    {
-      "published_at": "2026-11-28T04:30:09+00:00",
-      "updated_at": "2026-11-28T04:30:09+00:00",
-      "title": "Mjällby måste rädda Degerfors – efter bortamatch i Kazakstan",
-      "summary": "På söndag får Mjällby inte förlora mot Halmstad – om Degerfors ska hålla sig kvar i allsvenskan. Men bara tre dagar innan spelar det blekingska laget match 20 mil från den kinesiska gränsen. – Missa inte flyget hem, hälsar Degerforsstjärnan Nahom Netabay",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/629e2e9465727217a38447e3d974b4ad1f84747ba50d5224ba30307efa932afc",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/nyheter/lokalt/varmland/mjallby-maste-radda-degerfors-efter-bortamatch-i-kazakstan"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/nyheter/lokalt/varmland/mjallby-maste-radda-degerfors-efter-bortamatch-i-kazakstan"
-      },
-      "confirmed_by": [],
-      "id": "mj-llby-m-ste-r-dda-degerfors-efter-bortamatch-i-kazakstan"
-    },
-    {
-      "published_at": "2026-11-27T15:31:47+00:00",
-      "updated_at": "2026-11-27T15:31:47+00:00",
-      "title": "Blomqvist och Bennison lider med Freigang: ”Kommer saknas”",
-      "summary": "Laura Freigang har stängts av för en dopningsmiss. Hennes svenska lagkamrater lider med henne. – Det är väldigt tråkigt, säger Hanna Bennison till SVT Sport",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.31/0.37/ff2210dc808e2aa4f54832a6f56283641687b37e7f72cdfe0eb9cc3970c094a4",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/blomqvist-och-bennison-lider-med-freigang-kommer-saknas"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/blomqvist-och-bennison-lider-med-freigang-kommer-saknas"
-      },
-      "confirmed_by": [],
-      "id": "blomqvist-och-bennison-lider-med-freigang-kommer-saknas"
-    },
-    {
-      "published_at": "2026-11-27T14:33:31+00:00",
-      "updated_at": "2026-11-27T14:33:31+00:00",
-      "title": "Hammarbystjärnornas biljetthets: ”Bara att ringa på nätterna”",
-      "summary": "Men det gäller att få tag på en sked också. Lite så är det med plåtarna till Hammarbys guldmatch. – Det är jättemånga som har frågat och jag försöker även själv få tag på biljetter, säger Montader Madjed",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.73/0.53/84679756b8620cb4c32911378efd8b8286e1f372749961bb479cb2f146061dff",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/hammarbystjarnornas-biljetthets-bara-att-ringa-pa-natterna"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/hammarbystjarnornas-biljetthets-bara-att-ringa-pa-natterna"
-      },
-      "confirmed_by": [],
-      "id": "hammarbystj-rnornas-biljetthets-bara-att-ringa-p-n-tterna"
-    },
-    {
-      "published_at": "2026-11-27T12:01:11+00:00",
-      "updated_at": "2026-11-27T12:01:11+00:00",
-      "title": "Andreas Engelmark drar till sig intresse: ”Ganska självklart”",
-      "summary": "Intresse på spelare, sportchef och scouter. Sirius succésäsong har gett eko som märks hos Andreas Engelmarks agent. – Jag vill inte verka märkvärdig men jag skulle säga att det är ganska självklart, säger Engelmark",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.63/0.24/0dcaa461bb7ca2f1dead1bb55bdac5096625a2b646c55e61f023f82244c0d6ea",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/andreas-engelmark-drar-till-sig-intresse-ganska-sjalvklart"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/andreas-engelmark-drar-till-sig-intresse-ganska-sjalvklart"
-      },
-      "confirmed_by": [],
-      "id": "andreas-engelmark-drar-till-sig-intresse-ganska-sj-lvklart"
-    },
-    {
-      "published_at": "2026-11-28T13:42:26+00:00",
-      "updated_at": "2026-11-28T13:42:26+00:00",
-      "title": "Manchester United v Brentford, Leeds v Coventry and more: Saturday football clockwatch – live",
-      "summary": "️⚽️ U️pdates from 3pm (GMT) kick-offs around the grounds ⚽️ Get in touch: follow us over on BlueSky Hamburg (3-3-2-2) Heuer Fernandes; Vuskovic, Bornauw, Omari; El Ouahdi, Adeline, Lemke; Gronbaek, Moller Wolfe; Daka, Rossing-Lelesiit. Subs: Bissi-Mouelle, Jatta, Moffi, Nandja, Pherai, Stange, Tangvik, Vieira, Von Diczelski. Blackburn 0-0 Charlton Lincoln 0-0 Wolves Preston 0-0 Norwich Continue reading",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed by multiple sources",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/live/559560"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/live/559560"
-      },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/live/2026/nov/28/manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live"
-        }
-      ],
-      "id": "manchester-united-v-brentford-leeds-v-coventry-and-more-saturday-football-clockwatch-live"
-    },
-    {
-      "published_at": "2026-11-27T23:18:00+00:00",
-      "updated_at": "2026-11-27T23:18:00+00:00",
-      "title": "Vardy left out of Burnley squad with question marks over future",
-      "summary": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-jamie-vardy-burnley_7376674.jpg?20261014111846&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
-      },
-      "confirmed_by": [],
-      "id": "vardy-left-out-of-burnley-squad-with-question-marks-over-future"
-    },
-    {
-      "published_at": "2026-11-28T13:33:00+00:00",
-      "updated_at": "2026-11-28T13:33:00+00:00",
-      "title": "Pochettino arrives at Old Trafford for first home game in charge of Man Utd",
-      "summary": "Mauricio Pochettino arrives at Old Trafford for his first home game in charge of Manchester United",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://e0.365dm.com/26/11/1600x900/skysports-mauricio-pochettino_7418546.jpg?20261128133635&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13617493/manchester-utd-vs-brentford-mauricio-pochettino-arrives-at-old-trafford-for-first-home-game-in-charge"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/watch/video/13617493/manchester-utd-vs-brentford-mauricio-pochettino-arrives-at-old-trafford-for-first-home-game-in-charge"
-      },
-      "confirmed_by": [],
-      "id": "pochettino-arrives-at-old-trafford-for-first-home-game-in-charge-of-man-utd"
-    },
-    {
-      "published_at": "2026-11-27T22:00:00+00:00",
-      "updated_at": "2026-11-27T22:00:00+00:00",
-      "title": "Southampton sink Middlesbrough in ill-tempered first meeting since 'Spygate'",
-      "summary": "Southampton's unbeaten start to the season at St Mary's continued as they beat leaders Middlesbrough 2-0",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/11/1600x900/skysports-finn-azaz-southampton_7418262.jpg?20261127214801&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/southampton-vs-middlesbrough/report/560709"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/southampton-vs-middlesbrough/report/560709"
-      },
-      "confirmed_by": [],
-      "id": "southampton-sink-middlesbrough-in-ill-tempered-first-meeting-since-spygate"
-    },
-    {
-      "published_at": "2026-11-27T21:42:00+00:00",
-      "updated_at": "2026-11-27T21:42:00+00:00",
-      "title": "Azaz does a full Adebayor to celebrate in front of Boro fans!",
-      "summary": "Finn Azaz does his best Emmanuel Adebayor impression to celebrate in front of Middlesbrough supporters after scoring for Southampton",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/11/1600x900/skysports-football-saints_7418259.jpg?20261127214518&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13617359/southampton-v-middlesbrough-saints-second-causes-chaos-after-azaz-goads-boro-fans"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/watch/video/13617359/southampton-v-middlesbrough-saints-second-causes-chaos-after-azaz-goads-boro-fans"
-      },
-      "confirmed_by": [],
-      "id": "azaz-does-a-full-adebayor-to-celebrate-in-front-of-boro-fans"
-    },
-    {
-      "published_at": "2026-11-27T09:00:00+00:00",
-      "updated_at": "2026-11-27T09:00:00+00:00",
-      "title": "'Man Utd being relegated would be biggest shock in history... but it won't happen'",
-      "summary": "In his latest Sky Sports column, Paul Merson previews a big weekend for Manchester United, before Arsenal take on Manchester City in a huge game live this Sunday",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-merson-says-premier-league_7387678.jpg?20261026110935&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13616882/man-utd-being-relegated-would-be-the-biggest-shock-in-history-but-it-wont-happen-says-paul-merson"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13616882/man-utd-being-relegated-would-be-the-biggest-shock-in-history-but-it-wont-happen-says-paul-merson"
-      },
-      "confirmed_by": [],
-      "id": "man-utd-being-relegated-would-be-biggest-shock-in-history-but-it-won-t-happen"
-    },
-    {
-      "published_at": "2026-11-26T21:32:01+00:00",
-      "updated_at": "2026-11-26T21:32:01+00:00",
-      "title": "European football news and transfers: Barcelona, Real Madrid, PSG, Bayern Munich latest and more",
-      "summary": "Read the full report at Sky Sports.",
-      "category": [
-        "La Liga",
-        "Bundesliga",
-        "Ligue 1",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-      },
-      "confirmed_by": [],
-      "id": "european-football-news-and-transfers-barcelona-real-madrid-psg-bayern-munich-latest-and-mo"
-    },
-    {
-      "published_at": "2026-11-26T19:09:00+00:00",
-      "updated_at": "2026-11-26T19:09:00+00:00",
-      "title": "Hemmings unfazed by rise at Villa and eager to take next step",
-      "summary": "Two days after being thrown into a cauldron in Istanbul during Aston Villa's loss to Galatasaray in the Champions League, George Hemmings strolls into the media centre at Bodymoor Heath, sliders on, looking entirely at home in the senior surroundings that should be new to him",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/11/1600x900/skysports-george-hemmings-aston-villa_7417380.jpg?20261126192314&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13616958/george-hemmings-exclusive-aston-villa-prospect-unfazed-by-rapid-rise-in-unai-emerys-squad-as-he-eyes-next-step"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13616958/george-hemmings-exclusive-aston-villa-prospect-unfazed-by-rapid-rise-in-unai-emerys-squad-as-he-eyes-next-step"
-      },
-      "confirmed_by": [],
-      "id": "hemmings-unfazed-by-rise-at-villa-and-eager-to-take-next-step"
-    },
-    {
-      "published_at": "2026-11-26T16:00:00+00:00",
-      "updated_at": "2026-11-26T16:00:00+00:00",
-      "title": "PL Predictions: How will your club fare this weekend?",
-      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13616076/premier-league-predictions-jones-knows-best-bets-nottingham-forest-vs-chelsea-arsenal-vs-manchester-city-and-more"
-      },
-      "confirmed_by": [],
-      "id": "pl-predictions-how-will-your-club-fare-this-weekend"
-    },
-    {
-      "published_at": "2026-11-25T16:04:00+00:00",
-      "updated_at": "2026-11-25T16:04:00+00:00",
-      "title": "Why is Championship cheat code Parker finding life tough at West Ham?",
-      "summary": "The hope was that relegation would at least give West Ham the opportunity to reset, enjoy some winning football and, ideally, bounce straight back stronger. The reality, however, is proving rather different",
+      "published_at": "2026-11-28T19:15:00+00:00",
+      "updated_at": "2026-11-28T19:15:00+00:00",
+      "title": "West Ham latest: Injured Bowen to have scan on Sunday, reveals Parker",
+      "summary": "West Ham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
       "category": [
         "Premier League"
       ],
@@ -1653,26 +1386,161 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://e0.365dm.com/26/11/1600x900/skysports-scott-parker-west-ham_7417996.jpg?20261127155402&outputformat=webp",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-efl-championship_7395604.jpg?20261103095817&outputformat=webp",
       "sources": [
         {
           "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems"
+          "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13616425/why-scott-parker-has-been-unable-to-halt-west-hams-slide-in-the-early-weeks-of-his-tenure-after-inheriting-significant-problems"
+        "url": "https://www.skysports.com/football/live-blog/11095/13210475/west-ham-latest-news"
       },
       "confirmed_by": [],
-      "id": "why-is-championship-cheat-code-parker-finding-life-tough-at-west-ham"
+      "id": "west-ham-latest-injured-bowen-to-have-scan-on-sunday-reveals-parker"
     },
     {
-      "published_at": "2026-11-28T13:00:00+00:00",
-      "updated_at": "2026-11-28T13:00:00+00:00",
-      "title": "Andreas Bjunér om guldnerverna: ”Nu är vi i ett läge där vi bara kan förlora”",
-      "summary": "Sömnen uteblir, gamla guldbilder väcks till liv och en hel stadsdel håller andan. Inför söndagens allsvenska epilog borta mot Västerås SK har SvenskaFans träffat filmregissören och Hammarbysupportern Andreas Bjunér – som öppnar upp sin Södermalmskrog Il Merlo för guldvisning, men samtidigt brottas med en inre kamp",
+      "published_at": "2026-11-28T17:30:00+00:00",
+      "updated_at": "2026-11-28T17:30:00+00:00",
+      "title": "Man Utd latest: Pochettino says club must 'accept reality' over relegation",
+      "summary": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-premier-league-manchester-united_7403807.jpg?20261111114625&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      "confirmed_by": [],
+      "id": "man-utd-latest-pochettino-says-club-must-accept-reality-over-relegation"
+    },
+    {
+      "published_at": "2026-11-28T17:00:00+00:00",
+      "updated_at": "2026-11-28T17:00:00+00:00",
+      "title": "Poch suffers nightmare Old Trafford debut as brilliant Brentford pile on misery",
+      "summary": "Manchester United sank to another frightening low in Mauricio Pochettino's first home game in charge, thrashed 4-0 by Champions League-chasing Brentford at Old Trafford",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-premier-league-manchester-united_7418844.jpg?20261128165831&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/manchester-united-vs-brentford/report/559561"
+      },
+      "confirmed_by": [],
+      "id": "poch-suffers-nightmare-old-trafford-debut-as-brilliant-brentford-pile-on-misery"
+    },
+    {
+      "published_at": "2026-11-28T16:50:00+00:00",
+      "updated_at": "2026-11-28T16:50:00+00:00",
+      "title": "Leeds climb into top six with dominant Coventry win",
+      "summary": "Leeds' European push continued in a dominant 3-0 victory over Coventry",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-sean-longstaff_7418837.jpg?20261128165524&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/leeds-united-vs-coventry-city/report/559560"
+      },
+      "confirmed_by": [],
+      "id": "leeds-climb-into-top-six-with-dominant-coventry-win"
+    },
+    {
+      "published_at": "2026-11-28T15:37:00+00:00",
+      "updated_at": "2026-11-28T15:37:00+00:00",
+      "title": "'They're in trouble' - Merse reacts to Brentford's FOUR goals at Man Utd",
+      "summary": "Paul Merson reacts to all FOUR goals as Manchester United are beaten 4-0 in Mauricio Pochettino's first game in charge at Old Trafford",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-paul-merson-man-utd_7418741.jpg?20261128154348&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/watch/video/13617579/manchester-utd-vs-brentford-paul-merson-reacts-to-both-goals-from-the-visitors"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/watch/video/13617579/manchester-utd-vs-brentford-paul-merson-reacts-to-both-goals-from-the-visitors"
+      },
+      "confirmed_by": [],
+      "id": "they-re-in-trouble-merse-reacts-to-brentford-s-four-goals-at-man-utd"
+    },
+    {
+      "published_at": "2026-11-28T20:00:48+00:00",
+      "updated_at": "2026-11-28T20:00:48+00:00",
+      "title": "City and co all huffing and puffing to keep pace with the Arsenal title juggernaut | Jonathan Wilson",
+      "summary": "Recent wobbles aside, Mikel Arteta’s supreme side are widening the gap to Liverpool, Brighton and Sunday’s vexed rivals Two draws in a row. Three draws and a shootout defeat in their past eight games. Three of their past four games have seen a second-half drop-off.",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://i.guim.co.uk/img/media/48a0a39345d08e0689b2e245fa5fb5cf437e91c2/884_3_4361_3489/master/4361.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=19517f5a90a69bbc5194648ddc35315e",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/nov/28/city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut"
+      },
+      "confirmed_by": [],
+      "id": "city-and-co-all-huffing-and-puffing-to-keep-pace-with-the-arsenal-title-juggernaut-jonatha"
+    },
+    {
+      "published_at": "2026-11-28T19:20:05+00:00",
+      "updated_at": "2026-11-28T19:20:05+00:00",
+      "title": "Bajen-panel inför söndagens match",
+      "summary": "Efter en väntan som känns evighetslång så skall då, äntligen, allsvenskan avgöras i morgondagens match. Skall det bli så att guldet hamnar på söder, eller blir det Sirius som drar det längsta strået. För Hammarby räcker det att vinna sin match, på bortaplan mot Västerås.",
       "category": [
         "Sverige"
       ],
@@ -1680,107 +1548,26 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/F1M8uGGay9N4UKCy0191RyWkwBcfo0nVCMO74DgC.jpg",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/6VxujzlMQf8NhO8cFUZfVKEyYZPaMw4h7A1viIRB.jpg",
       "sources": [
         {
           "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/andreas-bjuner-om-guldnerverna-nu-ar-vi-i-ett-lage-dar-vi-bara-kan-forlora-703854"
+          "url": "https://www.svenskafans.com/fotboll/bajen-panel-infor-sondagens-match-703915"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/andreas-bjuner-om-guldnerverna-nu-ar-vi-i-ett-lage-dar-vi-bara-kan-forlora-703854"
+        "url": "https://www.svenskafans.com/fotboll/bajen-panel-infor-sondagens-match-703915"
       },
       "confirmed_by": [],
-      "id": "andreas-bjun-r-om-guldnerverna-nu-r-vi-i-ett-l-ge-d-r-vi-bara-kan-f-rlora"
+      "id": "bajen-panel-inf-r-s-ndagens-match"
     },
     {
-      "published_at": "2026-11-28T11:27:22+00:00",
-      "updated_at": "2026-11-28T11:27:22+00:00",
-      "title": "Här är startelvorna: Örebro SK ska försvara tvåmålsledning mot Enköpings SK",
-      "summary": "Örebro SK har skaffat sig ett bra utgångsläge i kvalet till Superettan efter att ha besegrat Enköpings SK med 4–2 i det första mötet. Nu väntar returen där det ska avgöras vilket lag som spelar i Superettan nästa säsong. Här är lagens startelvor och ersättare",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/2078249.jpg",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/har-ar-startelvorna-orebro-sk-ska-forsvara-tvamalsledning-mot-enkopings-sk-703884"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/har-ar-startelvorna-orebro-sk-ska-forsvara-tvamalsledning-mot-enkopings-sk-703884"
-      },
-      "confirmed_by": [],
-      "id": "h-r-r-startelvorna-rebro-sk-ska-f-rsvara-tv-m-lsledning-mot-enk-pings-sk"
-    },
-    {
-      "published_at": "2026-11-27T21:41:00+00:00",
-      "updated_at": "2026-11-27T21:41:00+00:00",
-      "title": "FCR & KIF Örebro-gate",
-      "summary": "Jag har tänkt ganska mycket på det här. När det stod klart att kvalet skulle bli av valde jag att fokusera på det sportsliga, på matcherna och det som hände på planen. Men nu finns det anledning att lyfta blicken lite",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/ADBx79PnOUKVD5gx1asXHEH4DqG8N5aZjMOWVBV7.png",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/fcr-kif-orebro-gate-703867"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/fcr-kif-orebro-gate-703867"
-      },
-      "confirmed_by": [],
-      "id": "fcr-kif-rebro-gate"
-    },
-    {
-      "published_at": "2026-11-27T15:00:00+00:00",
-      "updated_at": "2026-11-27T15:00:00+00:00",
-      "title": "FFF-trio nominerade till hedersfullt pris: \"Känns ju såklart smickrande och jätteroligt\"",
-      "summary": "Säsongen ska summeras och priser ska delas ut till spelare som utmärkt sig lite extra i Superettan och Allsvenskan. I Superettan hittar vi tre Falkenbergare bland de nominerade till årets bästa på respektive position",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/AkopcJwMQNew9YlYAq801xHufInBf6gvgwwZo8i9.jpg",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/fff-trio-nominerade-till-hedersfullt-pris-kanns-ju-saklart-smickrande-och-jatteroligt-703852"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/fff-trio-nominerade-till-hedersfullt-pris-kanns-ju-saklart-smickrande-och-jatteroligt-703852"
-      },
-      "confirmed_by": [],
-      "id": "fff-trio-nominerade-till-hedersfullt-pris-k-nns-ju-s-klart-smickrande-och-j-tteroligt"
-    },
-    {
-      "published_at": "2026-11-27T14:00:00+00:00",
-      "updated_at": "2026-11-27T14:00:00+00:00",
-      "title": "Svenska Cupen görs om - Europalagen slipper kvala",
-      "summary": "En stor förändring väntar i Svenska Cupen. Från och med säsongen 2027/2028 kommer de svenska herrlag som spelar i Europa att få en direktplats i gruppspelet. Beslutet fattades under Svenska Fotbollförbundets representantmöte på fredagen",
+      "published_at": "2026-11-28T18:44:00+00:00",
+      "updated_at": "2026-11-28T18:44:00+00:00",
+      "title": "Inför Malmö FF - Brommapojkarna",
+      "summary": "Årets sista match och låt oss hoppas på en liten fest",
       "category": [
         "Sverige"
       ],
@@ -1792,22 +1579,22 @@
       "sources": [
         {
           "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/svenska-cupen-gors-om-europalagen-slipper-kvala-703846"
+          "url": "https://www.svenskafans.com/fotboll/infor-malmo-ff-brommapojkarna-703910"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/svenska-cupen-gors-om-europalagen-slipper-kvala-703846"
+        "url": "https://www.svenskafans.com/fotboll/infor-malmo-ff-brommapojkarna-703910"
       },
       "confirmed_by": [],
-      "id": "svenska-cupen-g-rs-om-europalagen-slipper-kvala"
+      "id": "inf-r-malm-ff-brommapojkarna"
     },
     {
-      "published_at": "2026-11-27T13:00:00+00:00",
-      "updated_at": "2026-11-27T13:00:00+00:00",
-      "title": "Världens äldsta fotbollsspelare: Från King Kazu till Zlatan Ibrahimović",
-      "summary": "Många professionella fotbollsspelare börjar fundera på livet efter karriären redan när de passerat 30. Skador, konkurrens från yngre spelare och ett allt högre matchtempo gör det svårt att fortsätta på elitnivå",
+      "published_at": "2026-11-28T15:58:51+00:00",
+      "updated_at": "2026-11-28T15:58:51+00:00",
+      "title": "Norrby IF är klart för Superettan 2027",
+      "summary": "Det är helt öppet inför den avgörande kvalmatchen mellan Norrby IF och Lunds BK. Det första mötet slutade 1–1 och under lördagen klockan 15.00 ska det avgöras vilket lag som spelar i Superettan nästa säsong. Här är lagens startelvor och ersättare",
       "category": [
         "Sverige"
       ],
@@ -1815,26 +1602,26 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/hRUgeSXLuDWosGHp7qgYbJrp33AmybvAICtIngIB.jpg",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/GA2DcVj00wSfs4P8Xt7rBASOvHMK3QliQJxSDfDb.jpg",
       "sources": [
         {
           "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/varldens-aldsta-fotbollsspelare-fran-king-kazu-till-zlatan-ibrahimovic-703827"
+          "url": "https://www.svenskafans.com/fotboll/norrby-if-ar-klart-for-superettan-2027-703900"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/varldens-aldsta-fotbollsspelare-fran-king-kazu-till-zlatan-ibrahimovic-703827"
+        "url": "https://www.svenskafans.com/fotboll/norrby-if-ar-klart-for-superettan-2027-703900"
       },
       "confirmed_by": [],
-      "id": "v-rldens-ldsta-fotbollsspelare-fr-n-king-kazu-till-zlatan-ibrahimovi"
+      "id": "norrby-if-r-klart-f-r-superettan-2027"
     },
     {
-      "published_at": "2026-11-27T12:58:00+00:00",
-      "updated_at": "2026-11-27T12:58:00+00:00",
-      "title": "Fredagskrönikan: Hur summerar man egentligen GAIS 2026?",
-      "summary": "Fyra raka segrar, Gustav Lundgren tillbaka på planen och återigen före Blåvitt. I veckans fredagsskrönika summerar Jonathan Andersson ett grönsvart fotbollsår och funderar över varför vinteruppehållet kommer så olägligt",
+      "published_at": "2026-11-28T14:16:12+00:00",
+      "updated_at": "2026-11-28T14:16:12+00:00",
+      "title": "Örebro SK säkrade kontraktet i Superettan",
+      "summary": "Örebro SK spelar i Superettan även 2027. Efter 4–2 i det första kvalmötet mot Enköpings SK vann Örebro även returen med 2–0. Antonio Yakoub och Hasan Dana blev målskyttar när ÖSK säkrade sin plats i Sveriges näst högsta serie",
       "category": [
         "Sverige"
       ],
@@ -1842,25 +1629,106 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/OvsszSI14WC3lDvWwlturXtIrYOKFcKHV09GZUsB.jpg",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/syEm2H4i4rHnCwWdcHWy41KhFvxl5W2RykwhbAb5.jpg",
       "sources": [
         {
           "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/fredagskronikan-hur-summerar-man-egentligen-gais-2026-703847"
+          "url": "https://www.svenskafans.com/fotboll/orebro-sk-sakrade-kontraktet-i-superettan-703896"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/fredagskronikan-hur-summerar-man-egentligen-gais-2026-703847"
+        "url": "https://www.svenskafans.com/fotboll/orebro-sk-sakrade-kontraktet-i-superettan-703896"
       },
       "confirmed_by": [],
-      "id": "fredagskr-nikan-hur-summerar-man-egentligen-gais-2026"
+      "id": "rebro-sk-s-krade-kontraktet-i-superettan"
     },
     {
-      "published_at": "2026-11-22T02:22:44+00:00",
-      "updated_at": "2026-11-22T02:22:44+00:00",
-      "title": "Brest vs. Paris FC (27 Nov, 2026) Live Score - ESPN (UK)",
+      "published_at": "2026-11-28T14:09:56+00:00",
+      "updated_at": "2026-11-28T14:09:56+00:00",
+      "title": "Varbergs BoIS krossade Östersunds FK - är vidare till det avgörande kvalet mot Allsvenskan",
+      "summary": "Varbergs BoIS är ett steg närmare Allsvenskan 2027. Efter 2–0 i det första mötet besegrade Hallandsklubben Östersunds FK med hela 4–1 i returen. Därmed vann Varberg dubbelmötet med sammanlagt 6–1 och är klart för det avgörande kvalet till Allsvenskan",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/2065293.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/varbergs-bois-krossade-ostersunds-fk-ar-vidare-till-det-avgorande-kvalet-mot-allsvenskan-703895"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/varbergs-bois-krossade-ostersunds-fk-ar-vidare-till-det-avgorande-kvalet-mot-allsvenskan-703895"
+      },
+      "confirmed_by": [],
+      "id": "varbergs-bois-krossade-stersunds-fk-r-vidare-till-det-avg-rande-kvalet-mot-allsvenskan"
+    },
+    {
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "updated_at": "2026-11-28T14:00:00+00:00",
+      "title": "Inför: Västerås SK - Hammarby IF",
+      "summary": "Nu återstår det endast en – och vilken match det blir! Västerås SK gör sin bästa säsong någonsin och vill inför hemmasupportrarna avsluta säsongen snyggt och förstöra ett eventuellt guldfirande, medan gästerna Hammarby IF jagar just SM-guldet. Matchen drar i gång imorgon, söndag, kl.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/boh7PSEgsyXQoJoslA7Fjxn9ZrYbt6Up2Kobv4GH.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/infor-vasteras-sk-hammarby-if-703883"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/infor-vasteras-sk-hammarby-if-703883"
+      },
+      "confirmed_by": [],
+      "id": "inf-r-v-ster-s-sk-hammarby-if"
+    },
+    {
+      "published_at": "2026-11-28T14:00:00+00:00",
+      "updated_at": "2026-11-28T14:00:00+00:00",
+      "title": "Glädjebesked för Elfsborg - två rutinerade spelare är tillbaka inför GAIS",
+      "summary": "IF Elfsborg får positiva besked inför söndagens allsvenska avslutning mot GAIS. Både Per Frick och Marcus Rohdén är tillbaka i full träning efter sina skadeproblem. Enligt managern Björn Hamberg är båda spelarna tillgängliga för spel",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/F832Lk4FnQP8S2rTW9sviXaVXOwWC48i1vBWfvLB.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/gladjebesked-for-elfsborg-tva-rutinerade-spelare-ar-tillbaka-infor-gais-703888"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/gladjebesked-for-elfsborg-tva-rutinerade-spelare-ar-tillbaka-infor-gais-703888"
+      },
+      "confirmed_by": [],
+      "id": "gl-djebesked-f-r-elfsborg-tv-rutinerade-spelare-r-tillbaka-inf-r-gais"
+    },
+    {
+      "published_at": "2026-11-28T20:33:04+00:00",
+      "updated_at": "2026-11-28T20:33:04+00:00",
+      "title": "Le Mans vs. Lille (28 Nov, 2026) Team Stats",
       "summary": "Read the full report at ESPN.",
       "category": [
         "Football"
@@ -1882,34 +1750,115 @@
         "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "brest-vs-paris-fc-27-nov-2026-live-score-espn-uk"
+      "id": "le-mans-vs-lille-28-nov-2026-team-stats"
     },
     {
-      "published_at": "2026-11-28T12:55:00+00:00",
-      "updated_at": "2026-11-28T12:55:00+00:00",
-      "title": "Serie A Liveblog: Inter-Genoa, Torino-Lazio and Frosinone-Parma",
-      "summary": "Join us for all the build-up and action as it happens from today's three Serie A games: Frosinone-Parma, Torino-Lazio and Inter-Genoa",
+      "published_at": "2026-11-28T14:43:50+00:00",
+      "updated_at": "2026-11-28T14:43:50+00:00",
+      "title": "Ascoli vs. Virtus Entella (28 Nov, 2026) Live Score",
+      "summary": "Read the full report at ESPN.",
       "category": [
-        "Serie A"
+        "Football"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2025/08/Serie-A-Liveblog.jpg",
+      "image": "",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [],
+      "id": "ascoli-vs-virtus-entella-28-nov-2026-live-score"
+    },
+    {
+      "published_at": "2026-11-28T09:13:00+00:00",
+      "updated_at": "2026-11-28T09:13:00+00:00",
+      "title": "Hamburg 0-0 Bayern (28 Nov, 2026) Game Analysis",
+      "summary": "Read the full report at ESPN.",
+      "category": [
+        "Bundesliga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "bayern-munich",
+      "image": "",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [],
+      "id": "hamburg-0-0-bayern-28-nov-2026-game-analysis"
+    },
+    {
+      "published_at": "2026-11-27T14:41:50+00:00",
+      "updated_at": "2026-11-27T14:41:50+00:00",
+      "title": "Italy cut gap in race for extra Champions League spot",
+      "summary": "Read the full report at Football Italia.",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
       "sources": [
         {
           "name": "Football Italia",
-          "url": "https://football-italia.net/serie-a-liveblog-inter-genoa-torino-lazio/"
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Football Italia",
-        "url": "https://football-italia.net/serie-a-liveblog-inter-genoa-torino-lazio/"
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
       },
       "confirmed_by": [],
-      "id": "serie-a-liveblog-inter-genoa-torino-lazio-and-frosinone-parma"
+      "id": "italy-cut-gap-in-race-for-extra-champions-league-spot"
+    },
+    {
+      "published_at": "2026-11-28T20:00:00+00:00",
+      "updated_at": "2026-11-28T20:00:00+00:00",
+      "title": "Aston Villa latest: Villa heading in right direction, says Emery",
+      "summary": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-aston-villa-news_7331919.jpg?20260826153826&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      "confirmed_by": [],
+      "id": "aston-villa-latest-villa-heading-in-right-direction-says-emery"
     }
   ]
 }
