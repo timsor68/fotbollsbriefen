@@ -1,4 +1,4 @@
-name: Uppdatera matcher, tabeller och prognoser
+name: Uppdatera matcher, tabeller och form
 
 on:
   schedule:
@@ -44,7 +44,7 @@ jobs:
         git config user.email 'bot@fotbollsbriefen.se'
         git add matches.json
         git diff --cached --quiet && exit 0
-        git commit -m "Uppdatera matcher, tabeller och prognoser"
+        git commit -m "Uppdatera matcher, tabeller och form"
         for attempt in 1 2 3; do
           git pull --rebase origin main || exit 1
           if git push origin HEAD:main; then exit 0; fi

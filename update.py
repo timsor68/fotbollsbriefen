@@ -334,6 +334,27 @@ def clean_excerpt(summary: str, title: str) -> str:
     return " ".join(sentences)[:850]
 
 
+INJURY_NEWS_RE = re.compile(
+    r"\b(?:injur(?:y|ies)(?![-\s]+time\b)|injured|hamstring|torn acl|ruptured acl|"
+    r"concussion|broken (?:ankle|leg|foot)|skad(?:a|an|ad|ade|or|orna)|"
+    r"(?:knä|fot|lår)skad\w*|korsband\w*|hjärnskakning)\b", re.I
+)
+
+# A published byline, matched exactly in a verified publisher feed. No name
+# matching in headlines, Google labels or unrelated publisher names.
+EXPERT_PUBLISHERS = {
+    "The Guardian": {"Luke Entwistle", "Sid Lowe", "Jonathan Wilson", "Philippe Auclair"},
+    "Bulinews": {"Rune Gjerulff", "Eskender Tamrat"},
+    "BBC Sport": {"Simon Stone", "Guillem Balagué"},
+    "The Athletic": {"David Ornstein", "Laurie Whitwell", "James Pearce", "Sam Lee"},
+    "Football Italia": {"James Horncastle", "Gianluca Di Marzio"},
+}
+
+
+def is_expert_byline(byline: str, publisher: str) -> bool:
+    return byline.casefold() in {author.casefold() for author in EXPERT_PUBLISHERS.get(publisher, set())}
+
+
 def categories(title: str, publisher: str = "") -> list[str]:
     lowered = title.lower()
     output: list[str] = []
@@ -355,7 +376,9 @@ def categories(title: str, publisher: str = "") -> list[str]:
         if re.search(pattern, lowered):
             output.append(category)
 
-    return output or (["Sverige"] if "Sverige" in output else ["Football"])
+    if INJURY_NEWS_RE.search(title):
+        output.append("Injury")
+    return output or ["Football"]
 
 
 def source_status(source: str, source_count: int) -> str:
@@ -740,8 +763,17 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any], cutoff: dt.datetime) ->
             if hint in cues and re.search(cues[hint], combined):
                 cats = [c for c in cats if c != "Football"] + [hint]
 
+        byline = ""
+        if source["type"] == "rss":
+            raw_byline = clean_text(node_text(node, ["{http://purl.org/dc/elements/1.1/}creator", "author"]))
+            if 2 <= len(raw_byline) <= 80 and "@" not in raw_byline:
+                byline = raw_byline
+        if byline and is_expert_byline(byline, publisher):
+            cats.append("Experter")
+
         output.append({
             "published_at": published.isoformat(),
+            **({"byline": byline} if byline else {}),
             "updated_at": published.isoformat(),
             "title": title,
             "summary": summary,
@@ -824,9 +856,19 @@ def merge_stories(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         if not ranked_sources:
             continue
 
-        lead["category"] = list(dict.fromkeys(category for item in group for category in item.get("category", [])))
+        lead["category"] = list(dict.fromkeys(
+            category for item in group for category in item.get("category", []) if category != "Experter"
+        ))
         lead["sources"] = ranked_sources
         lead["main_source"] = ranked_sources[0]
+        primary = next((item for item in group if any(
+            src.get("url") == ranked_sources[0].get("url") for src in item.get("sources", [])
+        )), None)
+        lead.pop("byline", None)
+        if primary and primary.get("byline"):
+            lead["byline"] = primary["byline"]
+            if is_expert_byline(lead["byline"], ranked_sources[0]["name"]):
+                lead["category"].append("Experter")
         lead["confirmed_by"] = ranked_sources[1:5]
         lead["status"] = source_status(ranked_sources[0]["name"], len(ranked_sources))
         lead["rank_score"] = max(item.get("source_priority", 50) for item in group) + min(30, (len(ranked_sources) - 1) * 10)
@@ -920,7 +962,7 @@ def select_stories(merged: list[dict[str, Any]], max_items: int) -> list[dict[st
 
     # Reserve a few relevant items per league before ranking the rest together.
     # This never adds low-quality items or labels stories from guessed leagues.
-    priority_leagues = ("Ligue 1", "La Liga", "Serie A", "Bundesliga", "Premier League")
+    priority_leagues = ("Ligue 1", "La Liga", "Serie A", "Bundesliga", "Premier League", "Experter", "Injury")
     first = [item for league in priority_leagues
              for item in [x for x in merged if league in x.get("category", [])][:4]]
     seen_items: set[str] = set()

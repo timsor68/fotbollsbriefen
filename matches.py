@@ -1,32 +1,15 @@
 #!/usr/bin/env python3
-"""
-Hämtar kommande matcher, tabellplaceringar och en enkel, transparent
-matchprognos per liga för Fotbollsbriefen.
+"""Publicera kommande matcher, tabeller och form från verifierade ligamatcher.
 
-Datakällor:
-  - football-data.org (gratis, v4) — kommande matcher + tabell/form för
-    samtliga fem ligor. Kräver miljövariabeln FOOTBALL_DATA_API_KEY.
-  - API-Football — valfri, extra lagstatistik men BARA för Premier
-    League, för att hålla oss inom den snäva gratiskvoten (100 anrop/
-    dygn totalt). Kräver APIFOOTBALL_KEY. Går som standard direkt mot
-    api-sports.io (registrera på dashboard.api-football.com, nyckeln
-    finns under Account -> My Access). Sätt APIFOOTBALL_PROVIDER=rapidapi
-    om du i stället vill gå via RapidAPI/Rapid-marknadsplatsen. Saknas
-    nyckeln hoppas berikningen bara över.
-
-Filen skrivs BARA om det faktiska matchinnehållet har ändrats sedan
-förra körningen — annars lämnas matches.json orört så vi slipper
-tomma commits/timestamp-churn var tredje timme när inget nytt har hänt
-(matcher/tabeller ändras sällan mitt på dagen).
+football-data.org (FOOTBALL_DATA_API_KEY) ger ligornas matcher och tabeller.
+API-Football (APIFOOTBALL_KEY, valfri) kan ge en separat PL-skadelista.
+Osäkra extra uppgifter hindrar inte uppdatering av kärndata.
 """
 from __future__ import annotations
 
 import datetime as dt
 import json
 import os
-import re
-import unicodedata
-from functools import lru_cache
 import ssl
 import time
 import urllib.error
@@ -209,26 +192,59 @@ def match_time(value: Any) -> dt.datetime | None:
         return None
 
 
-def get_scheduled_matches(competition_code: str) -> list[dict[str, Any]]:
+def get_league_fixtures(competition_code: str) -> tuple[list[dict[str, Any]], dict[int, list[str]]]:
     now = dt.datetime.now(dt.timezone.utc)
     today = now.date()
-    date_from = today.isoformat()
     date_to = (today + dt.timedelta(days=DAYS_AHEAD)).isoformat()
-    payload = fetch_football_data(
-        f"/competitions/{competition_code}/matches?dateFrom={date_from}&dateTo={date_to}"
-    )
-    matches = payload.get("matches") if isinstance(payload, dict) else None
-    if not isinstance(matches, list):
-        raise ValueError("Oväntat svar för spelschemat")
+
+    def read(date_from: dt.date) -> list:
+        payload = fetch_football_data(
+            f"/competitions/{competition_code}/matches?dateFrom={date_from.isoformat()}&dateTo={date_to}"
+        )
+        rows = payload.get("matches") if isinstance(payload, dict) else None
+        if not isinstance(rows, list):
+            raise ValueError("Oväntat svar för spelschemat")
+        return rows
+
+    try:
+        # Same league endpoint for results and fixtures, to avoid per-team calls.
+        fixtures = read(today - dt.timedelta(days=60))
+    except Exception as exc:
+        print(f"WARN {competition_code}: formdata uteblir ({exc}); behåller kommande matcher")
+        fixtures = read(today)
+
     upcoming = []
-    for fixture in matches:
-        if not isinstance(fixture, dict) or fixture.get("status") not in {"SCHEDULED", "TIMED"}:
+    completed = []
+    seen = set()
+    for fixture in fixtures:
+        if not isinstance(fixture, dict):
             continue
+        fixture_id, status = fixture.get("id"), fixture.get("status")
         kickoff = match_time(fixture.get("utcDate"))
-        if kickoff is not None and kickoff > now:
+        if not isinstance(fixture_id, int) or fixture_id in seen or kickoff is None:
+            continue
+        seen.add(fixture_id)
+        if status in {"SCHEDULED", "TIMED"} and kickoff > now:
             upcoming.append((kickoff, fixture))
+        if status == "FINISHED" and kickoff <= now:
+            completed.append((kickoff, fixture))
+
+    form: dict[int, list[str]] = {}
+    for _, fixture in sorted(completed, key=lambda item: item[0]):
+        home = nested_dict(fixture, "homeTeam").get("id")
+        away = nested_dict(fixture, "awayTeam").get("id")
+        final = nested_dict(nested_dict(fixture, "score"), "fullTime")
+        x, y = final.get("home"), final.get("away")
+        if not all(isinstance(v, int) and not isinstance(v, bool) for v in (home, away, x, y)):
+            continue
+        if x < 0 or y < 0 or home == away:
+            continue
+        form.setdefault(home, []).append("W" if x > y else "L" if x < y else "D")
+        form.setdefault(away, []).append("W" if y > x else "L" if y < x else "D")
+
     upcoming.sort(key=lambda item: item[0])
-    return [fixture for _, fixture in upcoming[:MAX_MATCHES_PER_LEAGUE]]
+    return ([fixture for _, fixture in upcoming[:MAX_MATCHES_PER_LEAGUE]],
+            {team: results[-5:] for team, results in form.items()})
 
 
 def get_head_to_head(match_id: int) -> dict[str, Any] | None:
@@ -268,168 +284,14 @@ def team_snapshot(team: dict[str, Any], standings: dict[int, dict[str, Any]]) ->
     }
 
 
-def _form_score(form: list[str]) -> float:
-    """0-100 baserat på poäng i de senaste (max 5) matcherna."""
-    if not form:
-        return 50.0
-    earned = sum(RESULT_POINTS.get(r, 0) for r in form)
-    possible = len(form) * 3
-    return (earned / possible) * 100 if possible else 50.0
-
-
-def _table_score(position: int | None, total_teams: int | None) -> float:
-    if not position or not total_teams:
-        return 50.0
-    # Klampad till 0-100: skyddar mot trasig/ofullständig tabelldata
-    # (t.ex. en position som råkar ligga utanför antalet hämtade rader).
-    raw = ((total_teams - position + 1) / total_teams) * 100
-    return max(0.0, min(100.0, raw))
-
-
-def _h2h_score(h2h: dict[str, Any] | None, home: bool) -> float:
-    if not h2h or not h2h.get("matches"):
-        return 50.0
-    wins = h2h["home_wins"] if home else h2h["away_wins"]
-    return max(0.0, min(100.0, (wins / h2h["matches"]) * 100))
-
-
-def _apportion_to_100(values: dict[str, float]) -> dict[str, int]:
-    """Rundar ett antal icke-negativa flyttal som summerar till ~100 till
-    heltalsprocent som garanterat summerar till exakt 100 (largest-remainder-
-    metoden). Förhindrar att avrundning kan ge en negativ eller >100 andel."""
-    floors = {key: int(value // 1) for key, value in values.items()}
-    remainder = 100 - sum(floors.values())
-    remainders = sorted(values.items(), key=lambda kv: kv[1] - floors[kv[0]], reverse=True)
-    result = dict(floors)
-    for key, _ in remainders[:max(0, remainder)]:
-        result[key] += 1
-    return result
-
-
-def predict_match(
-    home: dict[str, Any],
-    away: dict[str, Any],
-    h2h: dict[str, Any] | None,
-) -> dict[str, Any]:
-    """Enkel, transparent prognos — INTE ett spelråd.
-
-    Vikter: 45% formkurva (senaste 5 matcherna), 35% tabellplacering,
-    20% inbördes möten, plus ett schablonmässigt hemmaplanstillägg.
-    Allt bygger på offentligt tillgänglig tabell-/formdata, inga odds."""
-    home_score = (
-        0.45 * _form_score(home.get("form", []))
-        + 0.35 * _table_score(home.get("position"), home.get("table_size"))
-        + 0.20 * _h2h_score(h2h, home=True)
-        + 8  # hemmaplansfördel
-    )
-    away_score = (
-        0.45 * _form_score(away.get("form", []))
-        + 0.35 * _table_score(away.get("position"), away.get("table_size"))
-        + 0.20 * _h2h_score(h2h, home=False)
-    )
-
-    diff = home_score - away_score
-    draw_pct = max(16.0, 30.0 - abs(diff) * 0.35)
-    remaining = 100.0 - draw_pct
-
-    total = home_score + away_score
-    if total <= 0:
-        home_share = away_share = 0.5
-    else:
-        home_share = home_score / total
-        away_share = away_score / total
-
-    home_pct = remaining * home_share
-    away_pct = remaining * away_share
-
-    # Largest-remainder-avrundning: garanterat icke-negativa heltal som
-    # alltid summerar till exakt 100, oavsett indata.
-    rounded = _apportion_to_100({"home": home_pct, "draw": draw_pct, "away": away_pct})
-
-    return {
-        "home_win_pct": rounded["home"],
-        "draw_pct": rounded["draw"],
-        "away_win_pct": rounded["away"],
-        "basis": "Formkurva (45%), tabellplacering (35%), inbördes möten (20%) + hemmaplansfördel. "
-                 "Statistisk uppskattning — inget spelråd.",
-    }
-
-
-def club_key(value: Any) -> str:
-    if not isinstance(value, str):
-        return ""
-    normalized = unicodedata.normalize("NFKD", value.casefold())
-    words = re.findall(r"[a-z0-9]+", "".join(c for c in normalized if not unicodedata.combining(c)))
-    return " ".join(w for w in words if w not in {"fc", "afc"})
-
-
-@lru_cache(maxsize=2)
-def pl_api_clubs(season: int) -> dict[str, int]:
-    try:
-        payload = fetch_apifootball("/teams", {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season})
-        rows = payload.get("response") if isinstance(payload, dict) and not payload.get("errors") else None
-        if not isinstance(rows, list):
-            return {}
-    except Exception as exc:
-        print(f"WARN API-Football-lag kunde inte hämtas: {exc}")
-        return {}
-    ids: dict[str, set[int]] = {}
-    for row in rows:
-        team = row.get("team") if isinstance(row, dict) else None
-        if isinstance(team, dict) and isinstance(team.get("id"), int):
-            key = club_key(team.get("name"))
-            if key:
-                ids.setdefault(key, set()).add(team["id"])
-    return {name: next(iter(matches)) for name, matches in ids.items() if len(matches) == 1}
-
-
 def nested_dict(item: Any, key: str) -> dict[str, Any]:
     value = item.get(key) if isinstance(item, dict) else None
     return value if isinstance(value, dict) else {}
 
 
-@lru_cache(maxsize=24)
-def summarize_pl_club(season: int, team_id: int) -> dict[str, Any] | None:
-    try:
-        payload = fetch_apifootball("/teams/statistics",
-                                  {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season, "team": team_id})
-        if not isinstance(payload, dict) or payload.get("errors"):
-            return None
-        stats = payload.get("response")
-        if not isinstance(stats, dict) or nested_dict(stats, "team").get("id") != team_id:
-            return None
-        fixtures, goals = nested_dict(stats, "fixtures"), nested_dict(stats, "goals")
-        row = {
-            "clean_sheets": nested_dict(stats, "clean_sheet").get("total"),
-            "avg_goals_for": nested_dict(nested_dict(goals, "for"), "average").get("total"),
-            "avg_goals_against": nested_dict(nested_dict(goals, "against"), "average").get("total"),
-            "wins_home": nested_dict(fixtures, "wins").get("home"),
-            "wins_away": nested_dict(fixtures, "wins").get("away"),
-        }
-        row = {key: value if isinstance(value, (str, int, float)) else None for key, value in row.items()}
-        return row if any(value is not None for value in row.values()) else None
-    except Exception as exc:
-        print(f"WARN API-Football-berikning uteblir: {exc}")
-        return None
-
-
-def enrich_with_apifootball_pl(home: dict[str, Any], away: dict[str, Any]) -> dict[str, Any] | None:
-    if not APIFOOTBALL_KEY:
-        return None
-    season = current_season_start_year()
-    catalog = pl_api_clubs(season)
-    home_id, away_id = (catalog.get(club_key(team.get("name"))) for team in (home, away))
-    # The providers use different identifiers. Skip unmatched names rather than guess.
-    if not home_id or not away_id or home_id == away_id:
-        return None
-    home_stats, away_stats = (summarize_pl_club(season, team_id) for team_id in (home_id, away_id))
-    return {"home": home_stats, "away": away_stats} if home_stats and away_stats else None
-
-
 def get_pl_injuries() -> list[dict[str, Any]]:
     """Officiell skaderapport för Premier League, ett enda anrop per körning
-    (billigt — vi kör redan flera API-Football-anrop för PL varje körning
-    och håller oss ändå gott och väl under 100/dygn).
+    (inga andra anrop till den leverantören krävs).
 
     OBS: API-Football portar skadedata bakom en per-liga/säsong
     coverage-flagga. Om planen inte har täckning för PL kommer det här
@@ -486,7 +348,10 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
         standings = get_standings(code)
         if len(standings) < 14:
             raise ValueError("Ofullständig tabell")
-        matches = get_scheduled_matches(code)
+        matches, recent_form = get_league_fixtures(code)
+        for team_id, results in recent_form.items():
+            if team_id in standings:
+                standings[team_id]["form"] = results
     except Exception as exc:
         print(f"WARN {display_name}: kunde inte hämta data ({exc})")
         return None
@@ -501,12 +366,6 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
         away = team_snapshot(away_team, standings)
 
         h2h = get_head_to_head(raw["id"]) if index < H2H_LOOKUP_LIMIT and raw.get("id") else None
-        prediction = predict_match(home, away, h2h)
-
-        extra_stats = None
-        if code == "PL":
-            extra_stats = enrich_with_apifootball_pl(home_team, away_team)
-
         output_matches.append({
             "id": f"fd-{raw.get('id')}",
             "league": display_name,
@@ -517,9 +376,7 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
             "home": home,
             "away": away,
             "h2h": h2h,
-            "prediction": prediction,
-            "extra_stats": extra_stats,
-            "source": "football-data.org" + (" + API-Football" if extra_stats else ""),
+            "source": "football-data.org",
         })
 
     return {"competition_code": code, "table": build_table(standings), "matches": output_matches}

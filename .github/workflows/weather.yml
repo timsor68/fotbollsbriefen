@@ -1,8 +1,7 @@
 name: Uppdatera väderprognoser för matcher
 
 on:
-  schedule:
-    - cron: '0 */5 * * *' # Var 5:e timme — lägst prioritet, väder behöver inte vara superfärskt
+  # Avstängt i gränssnittet; kan köras manuellt för framtida validering.
   workflow_dispatch: # Gör att du kan starta uppdateringen manuellt från GitHubs hemsida
 
 jobs:

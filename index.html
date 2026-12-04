@@ -143,10 +143,9 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
 .view-btn.active { background: #ffffff; color: var(--deep); }
 .view-btn:hover:not(.active) { background: rgba(255,255,255,0.15); }
 
-/* Matchkort (Matcher-vyn: nästa match, prognos, väder, statistik per liga) */
+/* Matchkort (Matcher-vyn: nästa match och verifierade uppgifter) */
 .match-card { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; box-shadow: var(--shadow); margin-bottom: 14px; }
 .match-kickoff { font-size: 12.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; }
-.weather-chip { background: var(--badge-bg); color: var(--badge-txt); border-radius: 999px; padding: 3px 10px; font-weight: 700; text-transform: none; letter-spacing: 0; font-size: 12px; }
 .match-teams { display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 12px; margin-bottom: 14px; }
 .match-team { display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; }
 .match-team img { width: 32px; height: 32px; object-fit: contain; }
@@ -158,13 +157,6 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
 .form-dot.D { background: #9ca3af; }
 .form-dot.L { background: #ef4444; }
 .match-vs { font-size: 13px; font-weight: 800; color: var(--muted); }
-.prediction { margin-top: 6px; }
-.prediction-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: var(--badge-bg); }
-.prediction-bar .home { background: var(--green); }
-.prediction-bar .draw { background: #9ca3af; }
-.prediction-bar .away { background: #2563eb; }
-.prediction-labels { display: flex; justify-content: space-between; font-size: 11.5px; color: var(--muted); font-weight: 700; margin-top: 6px; gap: 8px; }
-.prediction-labels .info-icon { cursor: help; opacity: 0.75; }
 .match-extra-stats { margin-top: 10px; font-size: 12px; color: var(--muted); border-top: 1px dashed var(--line); padding-top: 10px; }
 
 /* Statistik-vyn (full tabell) + officiell skaderapport-panelen i Skador-filtret */
@@ -273,17 +265,12 @@ function fmtDate(s){return new Date(s).toLocaleDateString("en-GB",{day:"numeric"
 function isNew(x){return !!previousVisit&&new Date(x.published_at)>new Date(previousVisit)}
 function isChanged(x){return !!previousState[x.id]&&previousState[x.id]!==fingerprint(x)}
 
-const FAMOUS_JOURNALISTS = [
-  "Fabrizio Romano",
-  "David Ornstein",
-  "Simon Stone",
-  "Paul Joyce",
-  "Sam Lee",
-  "Laurie Whitwell",
-  "James Pearce",
-  "Guillem Balague",
-  "Gianluca Di Marzio"
-];
+function newsCategories(item){
+ const categories=new Set(Array.isArray(item.category)?item.category:[]);
+ // The immediately preceding news file predates injury tags.
+ if (/\b(?:injur(?:y|ies)(?![-\s]+time\b)|injured|hamstring|torn acl|ruptured acl|concussion|broken (?:ankle|leg|foot)|skad(?:a|an|ad|ade|or|orna)|(?:knä|fot|lår)skad\w*|korsband\w*|hjärnskakning)\b/i.test(item.title||"")) categories.add("Injury");
+ return [...categories];
+}
 
 const NUM_GENERIC_IMAGES = 5;
 
@@ -311,8 +298,7 @@ function imgCandidates(x){
    }
  }
 
- const mainSource = x.main_source?.name || "";
- const journalist = FAMOUS_JOURNALISTS.find(j => mainSource.toLowerCase().includes(j.toLowerCase()));
+ const journalist = newsCategories(x).includes("Experter") ? x.byline : "";
  if(journalist) {
    for(const ext of ["jpg","jpeg","png","webp"]) {
      out.push(`images/journalists/${slug(journalist)}.${ext}`);
@@ -360,17 +346,15 @@ function renderFilters(){const n=document.getElementById("filters");n.innerHTML=
 function cardHTML(x,q){
  const targetUrl = x.main_source?.url||x.sources?.[0]?.url||"#";
 
- const mainSource = x.main_source?.name || "";
- const isExpert = FAMOUS_JOURNALISTS.some(j => mainSource.toLowerCase().includes(j.toLowerCase()));
- const rawCategories = (x.category||[]).map(c => c === "Sverige" ? "Svenska källor" : c);
+ const rawCategories = newsCategories(x).map(c => c === "Sverige" ? "Svenska källor" : c);
  const hasInjury = rawCategories.includes("Injury");
  const displayCategories = rawCategories.filter(c => c !== "Injury");
- if (isExpert && !displayCategories.includes("Experter")) displayCategories.unshift("Experter");
+ if (displayCategories.includes("Experter")) displayCategories.unshift(...displayCategories.splice(displayCategories.indexOf("Experter"),1));
 
  // Skadenyheter får ett eget rött märke, alltid synligt (inspirerat av skade-piller i NFL-briefen)
  return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status === "Confirmed by multiple sources" ? "Reported by several outlets" : x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
  <h3><a href="${esc(targetUrl)}" target="_blank" rel="noopener">${highlight(x.title, q)}</a></h3><p>${highlight(x.summary, q)}</p>
- <div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
+ <div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}${x.byline?` · ${esc(x.byline)}`:""}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
  <button class="share-btn" onclick="shareStory('${esc(x.title.replace(/'/g, "\\'"))}', '${esc(targetUrl)}', this)" title="Share story">📤</button>
  <span class="share-tooltip">Kopierad!</span>
  </div></div>`;
@@ -422,17 +406,12 @@ function render(){
  const filterTarget = active === "Svenska källor" ? "Sverige" : (active === "Skador" ? "Injury" : active);
 
  const matchedItems = (data.items||[]).filter(x=>{
-   const cats = x.category || [];
-   const mainSource = x.main_source?.name || "";
-
-   const isExpert = FAMOUS_JOURNALISTS.some(j => mainSource.toLowerCase().includes(j.toLowerCase()));
-
+   const cats = newsCategories(x);
    const itemCategories = [...cats];
-   if (isExpert) itemCategories.push("Experter");
    if (cats.includes("Sverige")) itemCategories.push("Svenska källor");
 
    return (active === "All" || itemCategories.includes(filterTarget)) &&
-          (!q || (x.title+" "+x.summary+" "+(x.entity||"")+" "+(x.club||"")+" "+itemCategories.join(" ")+" "+(x.sources||[]).map(s=>s.name).join(" ")).toLowerCase().includes(q));
+          (!q || (x.title+" "+x.summary+" "+(x.entity||"")+" "+(x.club||"")+" "+(x.byline||"")+" "+itemCategories.join(" ")+" "+(x.sources||[]).map(s=>s.name).join(" ")).toLowerCase().includes(q));
  });
 
  const isFallback = (summary) => {
@@ -453,11 +432,14 @@ function render(){
 
  const items = [...richStories, ...fallbackStories];
 
+ let hasProviderReport=false;
  if(active === "Skador"){
    grid.classList.add("stacked");
-   const injuries = matchesData?.leagues?.["Premier League"]?.injuries;
+   const pl=matchesData?.leagues?.["Premier League"];
+   const injuries=pl&&!leagueSnapshotIsOld(pl)?pl.injuries:null;
    if(injuries && injuries.length){
-     grid.insertAdjacentHTML("beforeend", officialInjuryReportHTML(injuries));
+     grid.insertAdjacentHTML("beforeend", providerInjuryReportHTML(injuries));
+     hasProviderReport=true;
    }
    renderInjuriesGrouped(items, grid, q);
  } else {
@@ -465,7 +447,9 @@ function render(){
  }
 
  document.getElementById("count").textContent=`· ${items.length} stories`;
- document.getElementById("empty").style.display=items.length?"none":"block";
+ const empty=document.getElementById("empty");
+ empty.textContent=q?"Inga artiklar matchar sökningen.":active==="Skador"?"Inga verifierade skadeartiklar i den aktuella nyhetsfilen.":active==="Experter"?"Inga artiklar med verifierad expertbyline i den aktuella nyhetsfilen.":"Inga artiklar i den här kategorin just nu.";
+ empty.style.display=items.length||hasProviderReport?"none":"block";
 }
 
 async function load(){
@@ -493,10 +477,8 @@ async function load(){
  finally{clearTimeout(timer);b.disabled=false;b.textContent="↻ Refresh"}
 }
 
-// --- Matcher-vyn: nästa match, prognos, väder och statistik per liga ---
-// matches.json och weather.json byggs av separata GitHub Actions (matches.py
-// resp. weather.py) och laddas lazy, först när användaren växlar till fliken.
-let currentView="news",matchesData=null,matchesWeather={},tableMode="total";
+// Matcher och tabeller läser samma publicerade datafil.
+let currentView="news",matchesData=null,tableMode="total";
 
 // Om det aktiva nyhetsfiltret pekar på en av de fem ligorna matches.py
 // hämtar data för, filtrerar vi Matcher-/Statistik-vyn till just den ligan
@@ -527,43 +509,27 @@ function matchTeamHTML(team){
 }
 
 function matchCardHTML(m){
- const weather=matchesWeather[m.id];
  const kickoff=new Date(m.utc_kickoff);
  const kickoffStr=!m.utc_kickoff||isNaN(kickoff)?"Tid ej fastställd":m.kickoff_confirmed===false
    ? kickoff.toLocaleDateString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short"})+" · tid ej fastställd"
    : kickoff.toLocaleString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
- const pred=m.prediction||{home_win_pct:33,draw_pct:34,away_win_pct:33,basis:""};
- const homeLabel=m.home?.short_name||m.home?.name||"Hemmalag";
- const awayLabel=m.away?.short_name||m.away?.name||"Bortalag";
- const extra=m.extra_stats;
+ const h=m.h2h;
+ const headToHead=h&&Number.isInteger(h.matches)&&h.matches>0
+   ? `<div class="match-extra-stats">Inbördes möten i källan: ${h.matches}.</div>`:"";
  return `<div class="match-kickoff">
    <span>${esc(kickoffStr)}${m.venue?` · ${esc(m.venue)}`:''}</span>
-   ${weather?`<span class="weather-chip">${weather.icon||''} ${weather.temp_c!=null?Math.round(weather.temp_c)+'°C':''} ${esc(weather.description||'')}</span>`:''}
  </div>
  <div class="match-teams">
    ${matchTeamHTML(m.home||{})}
    <div class="match-vs">VS</div>
    ${matchTeamHTML(m.away||{})}
  </div>
- <div class="prediction">
-   <div class="prediction-bar">
-     <div class="home" style="width:${pred.home_win_pct}%"></div>
-     <div class="draw" style="width:${pred.draw_pct}%"></div>
-     <div class="away" style="width:${pred.away_win_pct}%"></div>
-   </div>
-   <div class="prediction-labels">
-     <span>${esc(homeLabel)} ${pred.home_win_pct}%</span>
-     <span class="info-icon" title="${esc(pred.basis||'Statistisk uppskattning — inget spelråd.')}">ⓘ Oavgjort ${pred.draw_pct}%</span>
-     <span>${pred.away_win_pct}% ${esc(awayLabel)}</span>
-   </div>
- </div>
- ${extra?`<div class="match-extra-stats">⌀ mål/match (utökad PL-statistik): ${esc(homeLabel)} ${extra.home?.avg_goals_for??'–'} · ${esc(awayLabel)} ${extra.away?.avg_goals_for??'–'}</div>`:''}`;
+ ${headToHead}`;
 }
 
-// Officiell skaderapport (Premier League), hämtad via API-Football och
-// visad ovanpå den nyhetsbaserade Skador-listan — inspirerad av
-// NFL-briefens egna "Officiell skaderapport"-panel.
-function officialInjuryReportHTML(injuries){
+// API-Football är en separat dataleverantör, inte Premier Leagues egen rapport.
+
+function providerInjuryReportHTML(injuries){
  if(!injuries||!injuries.length) return "";
  const rows=injuries.map(i=>`<tr>
    <td class="team-cell">${i.team_crest?`<img src="${esc(i.team_crest)}" alt="" style="width:18px;height:18px;object-fit:contain;vertical-align:middle;margin-right:6px" onerror="this.style.display='none'">`:''}${esc(i.team||"–")}</td>
@@ -572,12 +538,12 @@ function officialInjuryReportHTML(injuries){
    <td>${i.date?esc(new Date(i.date).toLocaleDateString("sv-SE",{day:"numeric",month:"short"})):"–"}</td>
  </tr>`).join("");
  return `<div class="league-group">
-   <h3 class="league-heading">🏥 Officiell skaderapport (Premier League) <span class="count">(${injuries.length})</span></h3>
+   <h3 class="league-heading">🏥 Skadeuppgifter från API-Football (Premier League) <span class="count">(${injuries.length})</span></h3>
    <div class="stats-table-wrap"><table class="stats-table">
      <thead><tr><th class="team-cell">Lag</th><th class="team-cell">Spelare</th><th class="team-cell">Typ av skada</th><th>Datum</th></tr></thead>
      <tbody>${rows}</tbody>
    </table></div>
-   <p class="injury-report-note">Källa: API-Football, officiell skaderapport. Uppdateras löpande.</p>
+   <p class="injury-report-note">Källa: API-Football. Listan kan vara ofullständig.</p>
  </div>`;
 }
 
@@ -751,11 +717,7 @@ async function ownMatchSnapshot(){
 function loadMatchFiles(){
  if(matchFilesPending)return matchFilesPending;
  matchFilesPending=(async()=>{
-   const [ok, weather]=await Promise.all([
-     ownMatchSnapshot(),
-     readBriefJson(`weather.json?t=${Date.now()}`).catch(()=>null)
-   ]);
-   if(weather?.matches)matchesWeather=weather.matches;
+   const ok=await ownMatchSnapshot();
    if(matchesData)document.getElementById("matchesUpdated").textContent="Senaste synk: "+formatMatchStamp(matchesData.updated_at);
    return ok;
  })().finally(()=>{matchFilesPending=null});
@@ -763,7 +725,7 @@ function loadMatchFiles(){
 }
 async function loadMatches(){
  const b=document.getElementById("refresh"),msg=document.getElementById("matchesMessage");
- b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Hämtar matcher, tabeller och väder…";
+ b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Hämtar matcher och tabeller…";
  try {
    const ok=await loadMatchFiles();
    renderMatches();renderStats();
