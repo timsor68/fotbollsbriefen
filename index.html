@@ -519,7 +519,9 @@ function matchTeamHTML(team){
 function matchCardHTML(m){
  const weather=matchesWeather[m.id];
  const kickoff=new Date(m.utc_kickoff);
- const kickoffStr=isNaN(kickoff)?"Tid ej fastställd":kickoff.toLocaleString("sv-SE",{weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
+ const kickoffStr=!m.utc_kickoff||isNaN(kickoff)?"Tid ej fastställd":m.kickoff_confirmed===false
+   ? kickoff.toLocaleDateString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short"})+" · tid ej fastställd"
+   : kickoff.toLocaleString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
  const pred=m.prediction||{home_win_pct:33,draw_pct:34,away_win_pct:33,basis:""};
  const homeLabel=m.home?.short_name||m.home?.name||"Hemmalag";
  const awayLabel=m.away?.short_name||m.away?.name||"Bortalag";
@@ -603,6 +605,19 @@ function statsTableHTML(rows, mode){
  </table></div>`;
 }
 
+function formatMatchStamp(value){
+ const stamp=Date.parse(value);
+ return Number.isFinite(stamp)?new Date(stamp).toLocaleString("sv-SE",{timeZone:"Europe/Stockholm",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}):"okänt datum";
+}
+function leagueSnapshotIsOld(league){
+ const time=Date.parse(league?.source_updated_at||matchesData?.updated_at);
+ return league?.source_status==="saved"||!Number.isFinite(time)||Date.now()-time>12*3600e3;
+}
+function savedLeagueHint(league){
+ if(!leagueSnapshotIsOld(league))return "";
+ return `<div class="info">Visar sparade uppgifter från ${esc(formatMatchStamp(league?.source_updated_at||matchesData?.updated_at))}.</div>`;
+}
+
 function renderStats(){
  const grid=document.getElementById("statsGrid");grid.innerHTML="";
  if(!matchesData){
@@ -631,7 +646,7 @@ function renderStats(){
    section.appendChild(heading);
 
    const wrap=document.createElement("div");
-   wrap.innerHTML=statsTableHTML(rows, tableMode);
+   wrap.innerHTML=savedLeagueHint(leagueData)+statsTableHTML(rows, tableMode);
    section.appendChild(wrap);
 
    grid.appendChild(section);
@@ -640,7 +655,7 @@ function renderStats(){
  document.getElementById("statsCount").textContent=`· ${leagueCount} leagues`;
  document.getElementById("statsEmpty").style.display=leagueCount?"none":"block";
  if(matchesData.updated_at){
-   document.getElementById("statsUpdated").textContent="Last updated: "+new Date(matchesData.updated_at).toLocaleString("en-GB",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
+   document.getElementById("statsUpdated").textContent="Senaste synk: "+formatMatchStamp(matchesData.updated_at);
  }
 }
 
@@ -661,12 +676,11 @@ function renderMatches(){
  let totalShown=0;
  leaguesToShow.forEach(league=>{
    const leagueData=matchesData.leagues&&matchesData.leagues[league];
-   if(!leagueData)return;
-   let matches=leagueData.matches||[];
+   let matches=(leagueData?.matches||[]).filter(m=>Date.parse(m.utc_kickoff)>Date.now());
    if(q){
      matches=matches.filter(m=>((m.home?.name||"")+" "+(m.away?.name||"")+" "+league).toLowerCase().includes(q));
    }
-   if(!matches.length)return;
+   if(!matches.length&&q)return;
    matches=[...matches].sort((a,b)=>new Date(a.utc_kickoff)-new Date(b.utc_kickoff));
 
    const section=document.createElement("div");
@@ -675,6 +689,15 @@ function renderMatches(){
    heading.className="league-heading";
    heading.innerHTML=`${esc(league)} <span class="count">(${matches.length})</span>`;
    section.appendChild(heading);
+   if(!matches.length){
+     const note=document.createElement("div");
+     note.className="info";
+     note.textContent=!leagueData?"Matchdata för ligan kunde inte hämtas."
+       :leagueSnapshotIsOld(leagueData)?"Inga aktuella matcher i den sparade listan."
+       :"Inga kommande matcher hittades i den aktuella tvåveckorsperioden.";
+     section.appendChild(note);
+   }
+   if(leagueData) section.insertAdjacentHTML("beforeend",savedLeagueHint(leagueData));
 
    matches.forEach(m=>{
      const card=document.createElement("div");
@@ -688,54 +711,61 @@ function renderMatches(){
  });
 
  document.getElementById("matchesCount").textContent=`· ${totalShown} matches`;
- document.getElementById("matchesEmpty").style.display=totalShown?"none":"block";
+ document.getElementById("matchesEmpty").style.display=(!totalShown&&q)?"block":"none";
 }
 
+const MATCH_JSON='https://raw.githubusercontent.com/timsor68/fotbollsbriefen/main/matches.json';
+let matchFilesPending=null;
+async function readBriefJson(url){
+ const controller=new AbortController();
+ const timeout=setTimeout(()=>controller.abort(),6500);
+ try {
+   const r=await fetch(url,{cache:"no-store",signal:controller.signal});
+   if(!r.ok)throw new Error("HTTP "+r.status);
+   return await r.json();
+ } finally {clearTimeout(timeout)}
+}
+async function ownMatchSnapshot(){
+ const suffix="?t="+Math.floor(Date.now()/300000);
+ for(const url of [MATCH_JSON+suffix,"matches.json"+suffix]){
+   try {
+     const next=await readBriefJson(url);
+     if(!next?.leagues||!Object.values(next.leagues).some(l=>Array.isArray(l?.table)&&l.table.length)
+       ||!Number.isFinite(Date.parse(next.updated_at)))throw new Error("Ogiltig matchfil");
+     if(!matchesData||Date.parse(next.updated_at)>=Date.parse(matchesData.updated_at))matchesData=next;
+     return true;
+   } catch(e){ /* try the published fallback file */ }
+ }
+ return false;
+}
+function loadMatchFiles(){
+ if(matchFilesPending)return matchFilesPending;
+ matchFilesPending=(async()=>{
+   const [ok, weather]=await Promise.all([
+     ownMatchSnapshot(),
+     readBriefJson(`weather.json?t=${Date.now()}`).catch(()=>null)
+   ]);
+   if(weather?.matches)matchesWeather=weather.matches;
+   if(matchesData)document.getElementById("matchesUpdated").textContent="Senaste synk: "+formatMatchStamp(matchesData.updated_at);
+   return ok;
+ })().finally(()=>{matchFilesPending=null});
+ return matchFilesPending;
+}
 async function loadMatches(){
  const b=document.getElementById("refresh"),msg=document.getElementById("matchesMessage");
- b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Loading matches, table data and weather…";
- const timer=setTimeout(()=>msg.textContent="This is taking longer than expected, but the page remains usable.",7000);
- try{
-  const [mRes,wRes]=await Promise.all([
-    fetch(`matches.json?t=${Date.now()}`,{cache:"no-store"}),
-    fetch(`weather.json?t=${Date.now()}`,{cache:"no-store"}).catch(()=>null),
-  ]);
-  if(!mRes.ok)throw new Error("HTTP "+mRes.status);
-  matchesData=await mRes.json();
-  matchesWeather={};
-  if(wRes&&wRes.ok){
-    try{const wJson=await wRes.json();matchesWeather=wJson.matches||{}}catch(e){}
-  }
-  renderMatches();
-  renderStats();
-  if(currentView==="news"&&active==="Skador")render();
-  document.getElementById("matchesUpdated").textContent="Last updated: "+new Date(matchesData.updated_at).toLocaleString("en-GB",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
-  msg.textContent="Updated.";
- }catch(e){msg.textContent="Could not load match data yet. Make sure matches.py has run at least once."}
- finally{clearTimeout(timer);b.disabled=false;b.textContent="↻ Refresh"}
+ b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Hämtar matcher, tabeller och väder…";
+ try {
+   const ok=await loadMatchFiles();
+   renderMatches();renderStats();
+   if(currentView==="news"&&active==="Skador")render();
+   msg.textContent=ok?"Matchdata hämtad.":(matchesData?"Kunde inte uppdatera. Visar sparade uppgifter.":"Kunde inte hämta matchdata.");
+ }finally{b.disabled=false;b.textContent="↻ Refresh"}
 }
-
-// Tyst bakgrundsladdning av matches.json/weather.json vid sidladdning, så att
-// Skador-filtrets officiella skaderapport och Matcher/Statistik-flikarna kan
-// visa data direkt utan att användaren behöver vänta på en fetch när de
-// klickar dit. Rör inte Refresh-knappen eller några meddelanden — helt tyst,
-// och misslyckas den så visas panelerna bara utan den datan tills vidare.
 async function prefetchMatchesQuietly(){
- try{
-  const [mRes,wRes]=await Promise.all([
-    fetch(`matches.json?t=${Date.now()}`,{cache:"no-store"}),
-    fetch(`weather.json?t=${Date.now()}`,{cache:"no-store"}).catch(()=>null),
-  ]);
-  if(!mRes.ok)return;
-  matchesData=await mRes.json();
-  matchesWeather={};
-  if(wRes&&wRes.ok){
-    try{const wJson=await wRes.json();matchesWeather=wJson.matches||{}}catch(e){}
-  }
-  if(currentView==="matches")renderMatches();
-  if(currentView==="stats")renderStats();
-  if(currentView==="news"&&active==="Skador")render();
- }catch(e){/* tyst — panelerna visar helt enkelt inget extra tills en manuell refresh lyckas */}
+ await loadMatchFiles();
+ if(currentView==="matches")renderMatches();
+ if(currentView==="stats")renderStats();
+ if(currentView==="news"&&active==="Skador")render();
 }
 
 function setView(view){

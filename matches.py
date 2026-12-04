@@ -24,6 +24,9 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
+import unicodedata
+from functools import lru_cache
 import ssl
 import time
 import urllib.error
@@ -196,17 +199,36 @@ def build_table(standings: dict[int, dict[str, Any]]) -> list[dict[str, Any]]:
     return rows
 
 
+def match_time(value: Any) -> dt.datetime | None:
+    if not isinstance(value, str):
+        return None
+    try:
+        timestamp = dt.datetime.fromisoformat(value.replace("Z", "+00:00"))
+        return timestamp if timestamp.tzinfo else None
+    except ValueError:
+        return None
+
+
 def get_scheduled_matches(competition_code: str) -> list[dict[str, Any]]:
-    today = dt.date.today()
+    now = dt.datetime.now(dt.timezone.utc)
+    today = now.date()
     date_from = today.isoformat()
     date_to = (today + dt.timedelta(days=DAYS_AHEAD)).isoformat()
     payload = fetch_football_data(
-        f"/competitions/{competition_code}/matches"
-        f"?status=SCHEDULED&dateFrom={date_from}&dateTo={date_to}"
+        f"/competitions/{competition_code}/matches?dateFrom={date_from}&dateTo={date_to}"
     )
-    matches = payload.get("matches", [])
-    matches.sort(key=lambda m: m.get("utcDate", ""))
-    return matches[:MAX_MATCHES_PER_LEAGUE]
+    matches = payload.get("matches") if isinstance(payload, dict) else None
+    if not isinstance(matches, list):
+        raise ValueError("Oväntat svar för spelschemat")
+    upcoming = []
+    for fixture in matches:
+        if not isinstance(fixture, dict) or fixture.get("status") not in {"SCHEDULED", "TIMED"}:
+            continue
+        kickoff = match_time(fixture.get("utcDate"))
+        if kickoff is not None and kickoff > now:
+            upcoming.append((kickoff, fixture))
+    upcoming.sort(key=lambda item: item[0])
+    return [fixture for _, fixture in upcoming[:MAX_MATCHES_PER_LEAGUE]]
 
 
 def get_head_to_head(match_id: int) -> dict[str, Any] | None:
@@ -214,18 +236,21 @@ def get_head_to_head(match_id: int) -> dict[str, Any] | None:
         payload = fetch_football_data(f"/matches/{match_id}/head2head?limit=10")
     except Exception:
         return None
-    aggregates = payload.get("aggregates", {})
-    home = aggregates.get("homeTeam", {})
-    away = aggregates.get("awayTeam", {})
-    total = aggregates.get("numberOfMatches", 0)
-    if not total:
+    aggregates = payload.get("aggregates") if isinstance(payload, dict) else None
+    if not isinstance(aggregates, dict):
         return None
-    return {
-        "matches": total,
-        "home_wins": home.get("wins", 0),
-        "away_wins": away.get("wins", 0),
-        "draws": max(0, total - home.get("wins", 0) - away.get("wins", 0)),
-    }
+    home, away = aggregates.get("homeTeam"), aggregates.get("awayTeam")
+    total = aggregates.get("numberOfMatches")
+    if not isinstance(home, dict) or not isinstance(away, dict) or not isinstance(total, int) or total < 1:
+        return None
+    home_wins, away_wins = home.get("wins"), away.get("wins")
+    if not all(isinstance(value, int) and 0 <= value <= total for value in (home_wins, away_wins)):
+        return None
+    if home_wins + away_wins > total:
+        return None
+    return {"matches": total, "home_wins": home_wins, "away_wins": away_wins,
+            "draws": total - home_wins - away_wins}
+
 
 
 def team_snapshot(team: dict[str, Any], standings: dict[int, dict[str, Any]]) -> dict[str, Any]:
@@ -330,37 +355,75 @@ def predict_match(
     }
 
 
-def enrich_with_apifootball_pl(match: dict[str, Any], home_id: int | None, away_id: int | None) -> dict[str, Any] | None:
-    """Extra lagstatistik för Premier League, hämtat sparsamt (två anrop
-    per match) för att hålla oss långt under API-Footballs 100/dygn."""
-    if not APIFOOTBALL_KEY or not home_id or not away_id:
+def club_key(value: Any) -> str:
+    if not isinstance(value, str):
+        return ""
+    normalized = unicodedata.normalize("NFKD", value.casefold())
+    words = re.findall(r"[a-z0-9]+", "".join(c for c in normalized if not unicodedata.combining(c)))
+    return " ".join(w for w in words if w not in {"fc", "afc"})
+
+
+@lru_cache(maxsize=2)
+def pl_api_clubs(season: int) -> dict[str, int]:
+    try:
+        payload = fetch_apifootball("/teams", {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season})
+        rows = payload.get("response") if isinstance(payload, dict) and not payload.get("errors") else None
+        if not isinstance(rows, list):
+            return {}
+    except Exception as exc:
+        print(f"WARN API-Football-lag kunde inte hämtas: {exc}")
+        return {}
+    ids: dict[str, set[int]] = {}
+    for row in rows:
+        team = row.get("team") if isinstance(row, dict) else None
+        if isinstance(team, dict) and isinstance(team.get("id"), int):
+            key = club_key(team.get("name"))
+            if key:
+                ids.setdefault(key, set()).add(team["id"])
+    return {name: next(iter(matches)) for name, matches in ids.items() if len(matches) == 1}
+
+
+def nested_dict(item: Any, key: str) -> dict[str, Any]:
+    value = item.get(key) if isinstance(item, dict) else None
+    return value if isinstance(value, dict) else {}
+
+
+@lru_cache(maxsize=24)
+def summarize_pl_club(season: int, team_id: int) -> dict[str, Any] | None:
+    try:
+        payload = fetch_apifootball("/teams/statistics",
+                                  {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season, "team": team_id})
+        if not isinstance(payload, dict) or payload.get("errors"):
+            return None
+        stats = payload.get("response")
+        if not isinstance(stats, dict) or nested_dict(stats, "team").get("id") != team_id:
+            return None
+        fixtures, goals = nested_dict(stats, "fixtures"), nested_dict(stats, "goals")
+        row = {
+            "clean_sheets": nested_dict(stats, "clean_sheet").get("total"),
+            "avg_goals_for": nested_dict(nested_dict(goals, "for"), "average").get("total"),
+            "avg_goals_against": nested_dict(nested_dict(goals, "against"), "average").get("total"),
+            "wins_home": nested_dict(fixtures, "wins").get("home"),
+            "wins_away": nested_dict(fixtures, "wins").get("away"),
+        }
+        row = {key: value if isinstance(value, (str, int, float)) else None for key, value in row.items()}
+        return row if any(value is not None for value in row.values()) else None
+    except Exception as exc:
+        print(f"WARN API-Football-berikning uteblir: {exc}")
+        return None
+
+
+def enrich_with_apifootball_pl(home: dict[str, Any], away: dict[str, Any]) -> dict[str, Any] | None:
+    if not APIFOOTBALL_KEY:
         return None
     season = current_season_start_year()
-    try:
-        home_stats = fetch_apifootball(
-            "/teams/statistics",
-            {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season, "team": home_id},
-        ).get("response", {})
-        away_stats = fetch_apifootball(
-            "/teams/statistics",
-            {"league": APIFOOTBALL_PL_LEAGUE_ID, "season": season, "team": away_id},
-        ).get("response", {})
-    except Exception as exc:
-        print(f"WARN API-Football-berikning misslyckades: {exc}")
+    catalog = pl_api_clubs(season)
+    home_id, away_id = (catalog.get(club_key(team.get("name"))) for team in (home, away))
+    # The providers use different identifiers. Skip unmatched names rather than guess.
+    if not home_id or not away_id or home_id == away_id:
         return None
-
-    def summarize(stats: dict[str, Any]) -> dict[str, Any]:
-        fixtures = stats.get("fixtures", {})
-        goals = stats.get("goals", {})
-        return {
-            "clean_sheets": stats.get("clean_sheet", {}).get("total"),
-            "avg_goals_for": goals.get("for", {}).get("average", {}).get("total"),
-            "avg_goals_against": goals.get("against", {}).get("average", {}).get("total"),
-            "wins_home": fixtures.get("wins", {}).get("home"),
-            "wins_away": fixtures.get("wins", {}).get("away"),
-        }
-
-    return {"home": summarize(home_stats), "away": summarize(away_stats)}
+    home_stats, away_stats = (summarize_pl_club(season, team_id) for team_id in (home_id, away_id))
+    return {"home": home_stats, "away": away_stats} if home_stats and away_stats else None
 
 
 def get_pl_injuries() -> list[dict[str, Any]]:
@@ -386,10 +449,13 @@ def get_pl_injuries() -> list[dict[str, Any]]:
         return []
 
     items: list[dict[str, Any]] = []
-    for entry in payload.get("response", []):
-        player = entry.get("player", {})
-        team = entry.get("team", {})
-        fixture = entry.get("fixture", {})
+    entries = payload.get("response") if isinstance(payload, dict) and not payload.get("errors") else None
+    if not isinstance(entries, list):
+        return []
+    for entry in entries:
+        player = nested_dict(entry, "player")
+        team = nested_dict(entry, "team")
+        fixture = nested_dict(entry, "fixture")
         if not player.get("name"):
             continue
         items.append({
@@ -418,6 +484,8 @@ def get_pl_injuries() -> list[dict[str, Any]]:
 def build_league(display_name: str, code: str) -> dict[str, Any] | None:
     try:
         standings = get_standings(code)
+        if len(standings) < 14:
+            raise ValueError("Ofullständig tabell")
         matches = get_scheduled_matches(code)
     except Exception as exc:
         print(f"WARN {display_name}: kunde inte hämta data ({exc})")
@@ -425,8 +493,10 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
 
     output_matches = []
     for index, raw in enumerate(matches):
-        home_team = raw.get("homeTeam", {})
-        away_team = raw.get("awayTeam", {})
+        home_team = nested_dict(raw, "homeTeam")
+        away_team = nested_dict(raw, "awayTeam")
+        if not raw.get("id") or not home_team.get("name") or not away_team.get("name"):
+            continue
         home = team_snapshot(home_team, standings)
         away = team_snapshot(away_team, standings)
 
@@ -435,12 +505,13 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
 
         extra_stats = None
         if code == "PL":
-            extra_stats = enrich_with_apifootball_pl(raw, home_team.get("id"), away_team.get("id"))
+            extra_stats = enrich_with_apifootball_pl(home_team, away_team)
 
         output_matches.append({
             "id": f"fd-{raw.get('id')}",
             "league": display_name,
             "utc_kickoff": raw.get("utcDate"),
+            "kickoff_confirmed": raw.get("status") == "TIMED",
             "matchday": raw.get("matchday"),
             "venue": (raw.get("venue") or None),
             "home": home,
@@ -454,44 +525,37 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
     return {"competition_code": code, "table": build_table(standings), "matches": output_matches}
 
 
-def payload_unchanged(new_leagues: dict[str, Any]) -> bool:
-    if not OUTPUT_PATH.exists():
-        return False
-    try:
-        existing = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
-    except Exception:
-        return False
-    existing_leagues = existing.get("leagues", {})
-    return json.dumps(existing_leagues, sort_keys=True) == json.dumps(new_leagues, sort_keys=True)
-
-
 def main() -> int:
     if not FOOTBALL_DATA_TOKEN:
-        print("FOOTBALL_DATA_API_KEY saknas i miljön — avbryter utan att röra matches.json.")
-        return 0
+        print("FOOTBALL_DATA_API_KEY saknas — lämnar matches.json orört.")
+        return 1
 
+    previous = json.loads(OUTPUT_PATH.read_text(encoding="utf-8")) if OUTPUT_PATH.exists() else {}
+    cached = previous.get("leagues", {})
+    now = dt.datetime.now(dt.timezone.utc).isoformat()
     leagues: dict[str, Any] = {}
+    fresh = 0
     for display_name, code in LEAGUES:
         league_data = build_league(display_name, code)
         if league_data is not None:
+            league_data["source_updated_at"] = now
+            league_data["source_status"] = "fresh"
+            if code == "PL":
+                league_data["injuries"] = get_pl_injuries()
             leagues[display_name] = league_data
-
-    if "Premier League" in leagues:
-        leagues["Premier League"]["injuries"] = get_pl_injuries()
-
-    if not leagues:
+            fresh += 1
+        elif cached.get(display_name):
+            old = cached[display_name]
+            leagues[display_name] = {**old, "source_status": "saved",
+                                     "source_updated_at": old.get("source_updated_at") or previous.get("updated_at")}
+    if not fresh:
         print("Ingen ligadata kunde hämtas; lämnar matches.json orört.")
-        return 0
+        return 1
 
-    if payload_unchanged(leagues):
-        print("Inga förändringar i matcher/tabeller/prognoser sedan förra körningen — skriver inte om filen.")
-        return 0
-
-    payload = {
-        "updated_at": dt.datetime.now(dt.timezone.utc).isoformat(),
-        "leagues": leagues,
-    }
-    OUTPUT_PATH.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    payload = {"updated_at": now, "leagues": leagues}
+    new_path = OUTPUT_PATH.with_suffix(".tmp")
+    new_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    new_path.replace(OUTPUT_PATH)
     total_matches = sum(len(l["matches"]) for l in leagues.values())
     print(f"Skrev {total_matches} matcher över {len(leagues)} ligor (innehållet hade ändrats).")
     return 0

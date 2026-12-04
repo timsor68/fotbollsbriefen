@@ -3,7 +3,19 @@ name: Uppdatera matcher, tabeller och prognoser
 on:
   schedule:
     - cron: '0 */3 * * *' # Var 3:e timme
-  workflow_dispatch: # Gör att du kan starta uppdateringen manuellt från GitHubs hemsida
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'matches.py'
+      - '.github/workflows/matches.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: football-matches
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -12,6 +24,8 @@ jobs:
     steps:
     - name: Check ut kod
       uses: actions/checkout@v4
+      with:
+        ref: main
 
     - name: Installera Python
       uses: actions/setup-python@v5
@@ -26,12 +40,14 @@ jobs:
 
     - name: Commit och pusha ändringar till GitHub
       run: |
-        git config --global user.name 'fotbollsbriefen-bot'
-        git config --global user.email 'bot@fotbollsbriefen.se'
-        if [ -f matches.json ]; then
-          git add matches.json
-          git commit -m "Uppdatera matcher, tabeller och prognoser" || echo "Inga ändringar att committa."
-          git push
-        else
-          echo "matches.json skapades inte den här körningen (kontrollera FOOTBALL_DATA_API_KEY-secreten och loggen ovan) — inget att committa."
-        fi
+        git config user.name 'fotbollsbriefen-bot'
+        git config user.email 'bot@fotbollsbriefen.se'
+        git add matches.json
+        git diff --cached --quiet && exit 0
+        git commit -m "Uppdatera matcher, tabeller och prognoser"
+        for attempt in 1 2 3; do
+          git pull --rebase origin main || exit 1
+          if git push origin HEAD:main; then exit 0; fi
+          sleep 3
+        done
+        exit 1
