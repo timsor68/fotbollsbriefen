@@ -2,7 +2,7 @@ name: Uppdatera matcher, tabeller och form
 
 on:
   schedule:
-    - cron: '0 */3 * * *' # Var 3:e timme
+    - cron: '23 */3 * * *' # Var 3:e timme
   workflow_dispatch:
   push:
     branches: [main]
