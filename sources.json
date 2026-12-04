@@ -53,14 +53,9 @@
     {
       "name": "Football Italia",
       "type": "rss",
-      "url": "https://www.football-italia.net/feed",
-      "priority": 88
-    },
-    {
-      "name": "Google News - La Liga",
-      "type": "google",
-      "query": "La Liga football",
-      "priority": 70
+      "url": "https://football-italia.net/feed/",
+      "priority": 88,
+      "league": "Serie A"
     },
     {
       "name": "Google News - Serie A",
@@ -69,16 +64,32 @@
       "priority": 70
     },
     {
-      "name": "Google News - Bundesliga",
-      "type": "google",
-      "query": "Bundesliga football",
-      "priority": 70
+      "name": "BBC Sport",
+      "type": "rss",
+      "url": "https://feeds.bbci.co.uk/sport/football/french-ligue-one/rss.xml",
+      "priority": 96,
+      "league": "Ligue 1"
     },
     {
-      "name": "Google News - Ligue 1",
-      "type": "google",
-      "query": "Ligue 1 football",
-      "priority": 70
+      "name": "The Guardian",
+      "type": "rss",
+      "url": "https://www.theguardian.com/football/ligue1football/rss",
+      "priority": 95,
+      "league": "Ligue 1"
+    },
+    {
+      "name": "Football España",
+      "type": "rss",
+      "url": "https://www.football-espana.net/feed",
+      "priority": 94,
+      "league": "La Liga"
+    },
+    {
+      "name": "Bulinews",
+      "type": "rss",
+      "url": "https://bulinews.com/news/rss.xml",
+      "priority": 93,
+      "league": "Bundesliga"
     }
   ]
 }

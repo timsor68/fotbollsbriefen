@@ -147,7 +147,7 @@ TRUSTED_PUBLISHERS = {
     "David Ornstein / The Athletic", "The Athletic", "Fabrizio Romano",
     "Gianluca Di Marzio", "Sky Sports", "Kicker", "L'Équipe",
     "RMC Sport", "The Guardian", "ESPN", "Football Italia",
-    "Marca", "AS", "Mundo Deportivo",
+    "Marca", "AS", "Mundo Deportivo", "Football España", "Bulinews",
     "Paul Joyce", "Sam Lee", "Laurie Whitwell", "James Pearce", "Guillem Balagué",
     "SVT Sport", "SvenskaFans", "Fotbolltransfers", "Fotbollskanalen"
 }
@@ -198,6 +198,8 @@ SOURCE_RANK = {
     "SvenskaFans": 90,
     "ESPN": 89,
     "Football Italia": 88,
+    "Football España": 91,
+    "Bulinews": 90,
 }
 
 OFFICIAL_SOURCES = {
@@ -342,9 +344,9 @@ def categories(title: str, publisher: str = "") -> list[str]:
     pairs = [
         ("Premier League", r"manchester|liverpool|arsenal|chelsea|tottenham|newcastle|aston villa|premier league|wolves|west ham|everton|crystal palace"),
         ("La Liga", r"barcelona|real madrid|atl[eé]tico|la liga|sevilla|villarreal|valencia|celta"),
-        ("Serie A", r"juventus|milan|inter|napoli|roma|lazio|atalanta|fiorentina|serie a"),
+        ("Serie A", r"juventus|milan|\binter\b|napoli|\broma\b|lazio|atalanta|fiorentina|serie a"),
         ("Bundesliga", r"bayern|dortmund|leverkusen|bundesliga|leipzig|frankfurt"),
-        ("Ligue 1", r"psg|paris saint|marseille|monaco|lyon|ligue 1"),
+        ("Ligue 1", r"psg|paris saint|paris fc|marseille|monaco|lyon|ligue 1|\brc lens\b|\blosc\b|\blille\b|\bogc nice\b"),
         ("Transfer", r"transfer|sign|deal|bid|joins|move|contract|renew|loan|medical|talks|agreement|värvning|övergång"),
         ("Coach", r"manager|coach|head coach|trainer|sack|appointed|tränare|sparkas"),
         ("Club management", r"sporting director|director of football|chief executive|ceo|owner|ownership"),
@@ -360,7 +362,7 @@ def source_status(source: str, source_count: int) -> str:
     if source in OFFICIAL_SOURCES:
         return "Official"
     if source_count >= 2:
-        return "Confirmed by multiple sources"
+        return "Reported by several outlets"
     if source in {"Reuters", "BBC Sport", "Simon Stone / BBC Sport", "SVT Sport"}:
         return "Confirmed"
     if source in {
@@ -680,8 +682,9 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any], cutoff: dt.datetime) ->
         published = parse_date(node_text(node, ["pubDate", "published", "updated"]))
         raw_description = node_text(node, ["description", "summary"])
         content_encoded = node_text(node, ["{http://purl.org/rss/1.0/modules/content/}encoded"])
-        if len(clean_text(content_encoded)) > len(clean_text(raw_description)):
-            raw_description = content_encoded
+        # Prefer the editorial RSS excerpt over the whole page. Full body often
+        # includes unrelated promotions/other sports that falsely reject the story.
+        raw_description = (clean_text(raw_description) or clean_text(content_encoded))[:600]
 
         if not raw_title or not link or not published or published < cutoff:
             continue
@@ -724,6 +727,18 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any], cutoff: dt.datetime) ->
 
         summary = rss_only_summary(title, raw_description)
         cats = categories(title, publisher)
+        hint = source.get("league") if source["type"] == "rss" else None
+        if hint and hint not in cats:
+            # Even specialist feeds can contain lower leagues, national teams or cups.
+            # Keep their slot only when a positive league cue actually exists.
+            cues = {
+                "Ligue 1": r"(?i)\bligue\s+1\b|\b(?:lens|nice|rennes|strasbourg|nantes|toulouse|lorient|le havre|angers|auxerre)\b",
+                "La Liga": r"(?i)\bla\s*liga\b|\b(?:getafe|espanyol|osasuna|alav[eé]s|girona|elche|real sociedad|athletic club|betis|levante|mallorca)\b",
+                "Serie A": r"(?i)\bserie\s+a\b|\b(?:como|bologna|sassuolo|torino|udinese|genoa|cremonese|pisa|cagliari)\b",
+                "Bundesliga": r"(?i)(?<!2\. )\bbundesliga\b|\b(?:mainz|werder|freiburg|stuttgart|hoffenheim|augsburg|wolfsburg|heidenheim|gladbach|hamburg|union berlin)\b",
+            }
+            if hint in cues and re.search(cues[hint], combined):
+                cats = [c for c in cats if c != "Football"] + [hint]
 
         output.append({
             "published_at": published.isoformat(),
@@ -809,6 +824,7 @@ def merge_stories(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         if not ranked_sources:
             continue
 
+        lead["category"] = list(dict.fromkeys(category for item in group for category in item.get("category", [])))
         lead["sources"] = ranked_sources
         lead["main_source"] = ranked_sources[0]
         lead["confirmed_by"] = ranked_sources[1:5]
@@ -898,6 +914,41 @@ def enrich_selected(items: list[dict[str, Any]], workers: int = 8) -> None:
         list(executor.map(enrich_summary, items))
 
 
+def select_stories(merged: list[dict[str, Any]], max_items: int) -> list[dict[str, Any]]:
+    selected: list[dict[str, Any]] = []
+    publisher_counts: dict[str, int] = {}
+
+    # Reserve a few relevant items per league before ranking the rest together.
+    # This never adds low-quality items or labels stories from guessed leagues.
+    priority_leagues = ("Ligue 1", "La Liga", "Serie A", "Bundesliga", "Premier League")
+    first = [item for league in priority_leagues
+             for item in [x for x in merged if league in x.get("category", [])][:4]]
+    seen_items: set[str] = set()
+    for item in [*first, *merged]:
+        if item["id"] in seen_items:
+            continue
+        source_name = item["main_source"]["name"]
+        if source_name in OFFICIAL_SOURCES:
+            limit = 3
+        elif source_name in SOURCE_RANK:
+            limit = 10
+        else:
+            limit = 4
+        if publisher_counts.get(source_name, 0) >= limit:
+            continue
+        publisher_counts[source_name] = publisher_counts.get(source_name, 0) + 1
+
+        item = dict(item)
+        item.pop("rank_score", None)
+        selected.append(item)
+        seen_items.add(item["id"])
+        if len(selected) >= max_items:
+            break
+
+    selected.sort(key=lambda story: story["published_at"], reverse=True)
+    return selected
+
+
 def main() -> int:
     config = json.loads(CONFIG_PATH.read_text(encoding="utf-8"))
     cutoff = NOW - dt.timedelta(days=int(config.get("max_age_days", 7)))
@@ -922,27 +973,7 @@ def main() -> int:
 
     merged = merge_stories(collected)
 
-    selected: list[dict[str, Any]] = []
-    publisher_counts: dict[str, int] = {}
-    max_items = int(config.get("max_items", 75))
-
-    for item in merged:
-        source_name = item["main_source"]["name"]
-        if source_name in OFFICIAL_SOURCES:
-            limit = 3
-        elif source_name in SOURCE_RANK:
-            limit = 10
-        else:
-            limit = 4
-        if publisher_counts.get(source_name, 0) >= limit:
-            continue
-        publisher_counts[source_name] = publisher_counts.get(source_name, 0) + 1
-
-        item = dict(item)
-        item.pop("rank_score", None)
-        selected.append(item)
-        if len(selected) >= max_items:
-            break
+    selected = select_stories(merged, int(config.get("max_items", 75)))
 
     if not selected:
         print("No acceptable stories remained; keeping the existing news.json unchanged.")

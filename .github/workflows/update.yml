@@ -3,7 +3,17 @@ name: Uppdatera fotbollsnyheter
 on:
   schedule:
     - cron: '0 * * * *' # Körs en gång i timmen
-  workflow_dispatch: # Gör att du kan starta uppdateringen manuellt från GitHubs hemsida
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['sources.json', 'update.py', '.github/workflows/update.yml']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: football-news
+  cancel-in-progress: false
 
 jobs:
   build:
@@ -12,6 +22,8 @@ jobs:
     steps:
     - name: Check ut kod
       uses: actions/checkout@v4
+      with:
+        ref: main
 
     - name: Installera Python
       uses: actions/setup-python@v5
@@ -27,4 +39,9 @@ jobs:
         git config --global user.email 'bot@fotbollsbriefen.se'
         git add news.json
         git commit -m "Uppdatera nyheter" || exit 0
-        git push
+        for attempt in 1 2 3; do
+          git pull --rebase origin main || exit 1
+          if git push origin HEAD:main; then exit 0; fi
+          sleep 3
+        done
+        exit 1

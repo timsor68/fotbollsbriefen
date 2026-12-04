@@ -368,9 +368,9 @@ function cardHTML(x,q){
  if (isExpert && !displayCategories.includes("Experter")) displayCategories.unshift("Experter");
 
  // Skadenyheter får ett eget rött märke, alltid synligt (inspirerat av skade-piller i NFL-briefen)
- return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
+ return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status === "Confirmed by multiple sources" ? "Reported by several outlets" : x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
  <h3><a href="${esc(targetUrl)}" target="_blank" rel="noopener">${highlight(x.title, q)}</a></h3><p>${highlight(x.summary, q)}</p>
- <div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Confirmed by:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
+ <div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
  <button class="share-btn" onclick="shareStory('${esc(x.title.replace(/'/g, "\\'"))}', '${esc(targetUrl)}', this)" title="Share story">📤</button>
  <span class="share-tooltip">Kopierad!</span>
  </div></div>`;
@@ -473,10 +473,20 @@ async function load(){
  b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Loading the latest published news file…";
  const timer=setTimeout(()=>msg.textContent="This is taking longer than expected, but the page remains usable.",7000);
  try{
-  const r=await fetch(`news.json?t=${Date.now()}`,{cache:"no-store"});if(!r.ok)throw new Error("HTTP "+r.status);
-  data=await r.json();render();
-  document.getElementById("updated").textContent="Last updated: "+new Date(data.updated_at).toLocaleString("en-GB",{day:"numeric",month:"long",hour:"2-digit",minute:"2-digit"});
-  msg.textContent="Updated.";
+  const versions=["https://raw.githubusercontent.com/timsor68/fotbollsbriefen/main/news.json?t="+Math.floor(Date.now()/300000),"news.json?t="+Date.now()];
+  let next;
+  for(const url of versions){
+    try {
+      const current=await readBriefJson(url);
+      if(!Array.isArray(current?.items)||!current.items.length||!Number.isFinite(Date.parse(current.updated_at)))throw new Error("Ogiltig nyhetsfil");
+      next=current;break;
+    } catch(e){ /* try the published reserve */ }
+  }
+  if(!next)throw new Error("Kunde inte hämta nyheter");
+  if(!data?.updated_at||Date.parse(next.updated_at)>=Date.parse(data.updated_at))data=next;
+  render();
+  document.getElementById("updated").textContent="Nyheter senast hämtade: "+formatMatchStamp(data.updated_at);
+  msg.textContent=Date.now()-Date.parse(data.updated_at)>3*3600e3?"Visar senast sparade nyheter.":"Nyheter hämtade.";
   const state={};(data.items||[]).forEach(x=>state[x.id]=fingerprint(x));
   setTimeout(()=>{localStorage.setItem(STATE_KEY,JSON.stringify(state));localStorage.setItem(VISIT_KEY,new Date().toISOString())},4000);
  }catch(e){msg.textContent="Could not load the latest news file. The previous content remains visible."}
