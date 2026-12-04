@@ -2,7 +2,7 @@ name: Uppdatera fotbollsnyheter
 
 on:
   schedule:
-    - cron: '0 * * * *' # Körs en gång i timmen
+    - cron: '17 * * * *' # Körs en gång i timmen
   workflow_dispatch:
   push:
     branches: [main]
