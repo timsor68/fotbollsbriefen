@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T16:52:52.556131+00:00",
+  "updated_at": "2026-12-05T01:03:49.504649+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-04T16:52:52.556131+00:00",
+      "source_updated_at": "2026-12-05T01:03:49.504649+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1001,10 +1001,34 @@
           "away": null
         },
         {
+          "team_id": 263,
+          "team_name": "Deportivo Alavés",
+          "crest": "https://crests.football-data.org/263.png",
+          "position": 7,
+          "points": 20,
+          "form": [
+            "L",
+            "D",
+            "W",
+            "W",
+            "D"
+          ],
+          "played": 15,
+          "won": 5,
+          "draw": 5,
+          "lost": 5,
+          "goals_for": 22,
+          "goals_against": 21,
+          "goal_difference": 1,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 5335,
           "team_name": "Real Racing Club de Santander",
           "crest": "https://crests.football-data.org/5335.png",
-          "position": 7,
+          "position": 8,
           "points": 20,
           "form": [
             "W",
@@ -1028,7 +1052,7 @@
           "team_id": 77,
           "team_name": "Athletic Club",
           "crest": "https://crests.football-data.org/77.png",
-          "position": 8,
+          "position": 9,
           "points": 19,
           "form": [
             "W",
@@ -1044,30 +1068,6 @@
           "goals_for": 19,
           "goals_against": 15,
           "goal_difference": 4,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 263,
-          "team_name": "Deportivo Alavés",
-          "crest": "https://crests.football-data.org/263.png",
-          "position": 9,
-          "points": 19,
-          "form": [
-            "D",
-            "L",
-            "D",
-            "W",
-            "W"
-          ],
-          "played": 14,
-          "won": 5,
-          "draw": 4,
-          "lost": 5,
-          "goals_for": 20,
-          "goals_against": 19,
-          "goal_difference": 1,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1101,20 +1101,20 @@
           "team_name": "RCD Espanyol de Barcelona",
           "crest": "https://crests.football-data.org/80.png",
           "position": 11,
-          "points": 16,
+          "points": 17,
           "form": [
-            "L",
             "W",
             "D",
             "W",
+            "D",
             "D"
           ],
-          "played": 14,
+          "played": 15,
           "won": 4,
-          "draw": 4,
+          "draw": 5,
           "lost": 6,
-          "goals_for": 14,
-          "goals_against": 14,
+          "goals_for": 16,
+          "goals_against": 16,
           "goal_difference": 0,
           "total_teams": 20,
           "home": null,
@@ -1339,55 +1339,6 @@
       ],
       "matches": [
         {
-          "id": "fd-564770",
-          "league": "La Liga",
-          "utc_kickoff": "2026-12-04T20:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 15,
-          "venue": null,
-          "home": {
-            "id": 263,
-            "name": "Deportivo Alavés",
-            "short_name": "Alavés",
-            "crest": "https://crests.football-data.org/263.png",
-            "position": 9,
-            "points": 19,
-            "played": 14,
-            "form": [
-              "D",
-              "L",
-              "D",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 80,
-            "name": "RCD Espanyol de Barcelona",
-            "short_name": "Espanyol",
-            "crest": "https://crests.football-data.org/80.png",
-            "position": 11,
-            "points": 16,
-            "played": 14,
-            "form": [
-              "L",
-              "W",
-              "D",
-              "W",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-564772",
           "league": "La Liga",
           "utc_kickoff": "2026-12-05T13:00:00Z",
@@ -1399,7 +1350,7 @@
             "name": "Real Racing Club de Santander",
             "short_name": "Santander",
             "crest": "https://crests.football-data.org/5335.png",
-            "position": 7,
+            "position": 8,
             "points": 20,
             "played": 14,
             "form": [
@@ -1477,7 +1428,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -1624,7 +1580,7 @@
             "name": "Athletic Club",
             "short_name": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
-            "position": 8,
+            "position": 9,
             "points": 19,
             "played": 13,
             "form": [
@@ -1699,9 +1655,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-564771",
+          "league": "La Liga",
+          "utc_kickoff": "2026-12-06T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "short_name": "Atleti",
+            "crest": "https://crests.football-data.org/78.png",
+            "position": 3,
+            "points": 34,
+            "played": 15,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 90,
+            "name": "Real Betis Balompié",
+            "short_name": "Real Betis",
+            "crest": "https://crests.football-data.org/90.png",
+            "position": 4,
+            "points": 27,
+            "played": 14,
+            "form": [
+              "D",
+              "W",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-04T16:52:52.556131+00:00",
+      "source_updated_at": "2026-12-05T01:03:49.504649+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -1742,15 +1742,15 @@
             "W",
             "W",
             "W",
-            "W"
+            "L"
           ],
-          "played": 13,
+          "played": 14,
           "won": 10,
           "draw": 3,
-          "lost": 0,
+          "lost": 1,
           "goals_for": 40,
-          "goals_against": 11,
-          "goal_difference": 29,
+          "goals_against": 12,
+          "goal_difference": 28,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1852,10 +1852,34 @@
           "away": null
         },
         {
+          "team_id": 103,
+          "team_name": "Bologna FC 1909",
+          "crest": "https://crests.football-data.org/103.png",
+          "position": 7,
+          "points": 22,
+          "form": [
+            "W",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "played": 14,
+          "won": 6,
+          "draw": 4,
+          "lost": 4,
+          "goals_for": 18,
+          "goals_against": 15,
+          "goal_difference": 3,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 109,
           "team_name": "Juventus FC",
           "crest": "https://crests.football-data.org/109.png",
-          "position": 7,
+          "position": 8,
           "points": 21,
           "form": [
             "L",
@@ -1879,7 +1903,7 @@
           "team_id": 113,
           "team_name": "SSC Napoli",
           "crest": "https://crests.football-data.org/113.png",
-          "position": 8,
+          "position": 9,
           "points": 19,
           "form": [
             "W",
@@ -1895,30 +1919,6 @@
           "goals_for": 19,
           "goals_against": 14,
           "goal_difference": 5,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 103,
-          "team_name": "Bologna FC 1909",
-          "crest": "https://crests.football-data.org/103.png",
-          "position": 9,
-          "points": 19,
-          "form": [
-            "W",
-            "W",
-            "W",
-            "D",
-            "D"
-          ],
-          "played": 13,
-          "won": 5,
-          "draw": 4,
-          "lost": 4,
-          "goals_for": 17,
-          "goals_against": 15,
-          "goal_difference": 2,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -2190,55 +2190,6 @@
       ],
       "matches": [
         {
-          "id": "fd-558502",
-          "league": "Serie A",
-          "utc_kickoff": "2026-12-04T19:45:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 14,
-          "venue": null,
-          "home": {
-            "id": 103,
-            "name": "Bologna FC 1909",
-            "short_name": "Bologna",
-            "crest": "https://crests.football-data.org/103.png",
-            "position": 9,
-            "points": 19,
-            "played": 13,
-            "form": [
-              "W",
-              "W",
-              "W",
-              "D",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 100,
-            "name": "AS Roma",
-            "short_name": "Roma",
-            "crest": "https://crests.football-data.org/100.png",
-            "position": 2,
-            "points": 33,
-            "played": 13,
-            "form": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-558507",
           "league": "Serie A",
           "utc_kickoff": "2026-12-05T14:00:00Z",
@@ -2328,7 +2279,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 6,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 6
+          },
           "source": "football-data.org"
         },
         {
@@ -2343,7 +2299,7 @@
             "name": "SSC Napoli",
             "short_name": "Napoli",
             "crest": "https://crests.football-data.org/113.png",
-            "position": 8,
+            "position": 9,
             "points": 19,
             "played": 13,
             "form": [
@@ -2475,7 +2431,7 @@
             "name": "Juventus FC",
             "short_name": "Juventus",
             "crest": "https://crests.football-data.org/109.png",
-            "position": 7,
+            "position": 8,
             "points": 21,
             "played": 13,
             "form": [
@@ -2550,19 +2506,87 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-558506",
+          "league": "Serie A",
+          "utc_kickoff": "2026-12-07T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 14,
+          "venue": null,
+          "home": {
+            "id": 454,
+            "name": "Venezia FC",
+            "short_name": "Venezia FC",
+            "crest": "https://crests.football-data.org/454.png",
+            "position": 20,
+            "points": 7,
+            "played": 13,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 471,
+            "name": "US Sassuolo Calcio",
+            "short_name": "Sassuolo",
+            "crest": "https://crests.football-data.org/471.png",
+            "position": 18,
+            "points": 9,
+            "played": 13,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-04T16:52:52.556131+00:00",
+      "source_updated_at": "2026-12-05T01:03:49.504649+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
       "competition_code": "BL1",
       "table": [
         {
+          "team_id": 5,
+          "team_name": "FC Bayern München",
+          "crest": "https://crests.football-data.org/5.png",
+          "position": 1,
+          "points": 26,
+          "form": [
+            "D",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "played": 12,
+          "won": 7,
+          "draw": 5,
+          "lost": 0,
+          "goals_for": 31,
+          "goals_against": 10,
+          "goal_difference": 21,
+          "total_teams": 18,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 4,
           "team_name": "Borussia Dortmund",
           "crest": "https://crests.football-data.org/4.png",
-          "position": 1,
+          "position": 2,
           "points": 24,
           "form": [
             "W",
@@ -2578,30 +2602,6 @@
           "goals_for": 18,
           "goals_against": 9,
           "goal_difference": 9,
-          "total_teams": 18,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 5,
-          "team_name": "FC Bayern München",
-          "crest": "https://crests.football-data.org/5.png",
-          "position": 2,
-          "points": 23,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "D",
-            "D"
-          ],
-          "played": 11,
-          "won": 6,
-          "draw": 5,
-          "lost": 0,
-          "goals_for": 30,
-          "goals_against": 10,
-          "goal_difference": 20,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -2805,19 +2805,19 @@
           "position": 11,
           "points": 13,
           "form": [
-            "W",
             "D",
             "D",
             "L",
-            "W"
+            "W",
+            "L"
           ],
-          "played": 11,
+          "played": 12,
           "won": 3,
           "draw": 4,
-          "lost": 4,
+          "lost": 5,
           "goals_for": 16,
-          "goals_against": 16,
-          "goal_difference": 0,
+          "goals_against": 17,
+          "goal_difference": -1,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -2993,55 +2993,6 @@
       ],
       "matches": [
         {
-          "id": "fd-565882",
-          "league": "Bundesliga",
-          "utc_kickoff": "2026-12-04T19:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 12,
-          "venue": null,
-          "home": {
-            "id": 5,
-            "name": "FC Bayern München",
-            "short_name": "Bayern",
-            "crest": "https://crests.football-data.org/5.png",
-            "position": 2,
-            "points": 23,
-            "played": 11,
-            "form": [
-              "W",
-              "D",
-              "W",
-              "D",
-              "D"
-            ],
-            "table_size": 18
-          },
-          "away": {
-            "id": 29,
-            "name": "SC Paderborn 07",
-            "short_name": "SC Paderborn",
-            "crest": "https://crests.football-data.org/29.png",
-            "position": 11,
-            "points": 13,
-            "played": 11,
-            "form": [
-              "W",
-              "D",
-              "D",
-              "L",
-              "W"
-            ],
-            "table_size": 18
-          },
-          "h2h": {
-            "matches": 6,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 6
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-565875",
           "league": "Bundesliga",
           "utc_kickoff": "2026-12-05T14:30:00Z",
@@ -3131,7 +3082,12 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -3339,7 +3295,7 @@
             "name": "Borussia Dortmund",
             "short_name": "Dortmund",
             "crest": "https://crests.football-data.org/4.png",
-            "position": 1,
+            "position": 2,
             "points": 24,
             "played": 11,
             "form": [
@@ -3353,9 +3309,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-565880",
+          "league": "Bundesliga",
+          "utc_kickoff": "2026-12-06T16:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 12,
+          "venue": null,
+          "home": {
+            "id": 719,
+            "name": "SV 07 Elversberg",
+            "short_name": "Elversberg",
+            "crest": "https://crests.football-data.org/719.png",
+            "position": 13,
+            "points": 13,
+            "played": 11,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 10,
+            "name": "VfB Stuttgart",
+            "short_name": "Stuttgart",
+            "crest": "https://crests.football-data.org/10.png",
+            "position": 9,
+            "points": 14,
+            "played": 11,
+            "form": [
+              "L",
+              "W",
+              "W",
+              "D",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-04T16:52:52.556131+00:00",
+      "source_updated_at": "2026-12-05T01:03:49.504649+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3366,7 +3366,7 @@
           "team_name": "Paris Saint-Germain FC",
           "crest": "https://crests.football-data.org/524.png",
           "position": 1,
-          "points": 29,
+          "points": 32,
           "form": [
             "W",
             "W",
@@ -3374,13 +3374,13 @@
             "W",
             "W"
           ],
-          "played": 12,
-          "won": 9,
+          "played": 13,
+          "won": 10,
           "draw": 2,
           "lost": 1,
-          "goals_for": 27,
+          "goals_for": 29,
           "goals_against": 12,
-          "goal_difference": 15,
+          "goal_difference": 17,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -3584,19 +3584,19 @@
           "position": 10,
           "points": 17,
           "form": [
-            "D",
             "L",
             "W",
             "D",
-            "W"
+            "W",
+            "L"
           ],
-          "played": 12,
+          "played": 13,
           "won": 4,
           "draw": 5,
-          "lost": 3,
+          "lost": 4,
           "goals_for": 19,
-          "goals_against": 17,
-          "goal_difference": 2,
+          "goals_against": 19,
+          "goal_difference": 0,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -3796,55 +3796,6 @@
       ],
       "matches": [
         {
-          "id": "fd-559609",
-          "league": "Ligue 1",
-          "utc_kickoff": "2026-12-04T19:45:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 13,
-          "venue": null,
-          "home": {
-            "id": 511,
-            "name": "Toulouse FC",
-            "short_name": "Toulouse",
-            "crest": "https://crests.football-data.org/511.png",
-            "position": 10,
-            "points": 17,
-            "played": 12,
-            "form": [
-              "D",
-              "L",
-              "W",
-              "D",
-              "W"
-            ],
-            "table_size": 18
-          },
-          "away": {
-            "id": 524,
-            "name": "Paris Saint-Germain FC",
-            "short_name": "PSG",
-            "crest": "https://crests.football-data.org/524.png",
-            "position": 1,
-            "points": 29,
-            "played": 12,
-            "form": [
-              "W",
-              "W",
-              "W",
-              "W",
-              "W"
-            ],
-            "table_size": 18
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-559606",
           "league": "Ligue 1",
           "utc_kickoff": "2026-12-05T16:15:00Z",
@@ -3934,7 +3885,12 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -4156,9 +4112,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-559607",
+          "league": "Ligue 1",
+          "utc_kickoff": "2026-12-06T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 13,
+          "venue": null,
+          "home": {
+            "id": 516,
+            "name": "Olympique de Marseille",
+            "short_name": "Marseille",
+            "crest": "https://crests.football-data.org/516.png",
+            "position": 3,
+            "points": 21,
+            "played": 12,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 522,
+            "name": "OGC Nice",
+            "short_name": "Nice",
+            "crest": "https://crests.football-data.org/522.png",
+            "position": 6,
+            "points": 20,
+            "played": 12,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-04T16:52:52.556131+00:00",
+      "source_updated_at": "2026-12-05T01:03:49.504649+00:00",
       "source_status": "fresh"
     }
   }
