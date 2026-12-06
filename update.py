@@ -791,6 +791,89 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any], cutoff: dt.datetime) ->
     return output
 
 
+ATHLETIC_PODCAST_EXPERTS = ("David Ornstein", "James Pearce", "Laurie Whitwell", "Sam Lee")
+ROMANO_CHANNEL_ID = "UCX1em-uaFMS02Rrk_Bowyng"
+ATOM = "{http://www.w3.org/2005/Atom}"
+YOUTUBE = "{http://www.youtube.com/xml/schemas/2015}"
+
+
+def original_expert_item(title: str, link: str, published: dt.datetime, publisher: str,
+                         experts: list[str], kind: str, item_id: str) -> dict[str, Any]:
+    src = {"name": publisher, "url": link}
+    return {
+        "id": item_id, "title": title,
+        "summary": ("Lyssna på The Athletics originalavsnitt." if kind == "podcast"
+                    else "Se Fabrizio Romanos egen transferuppdatering på YouTube."),
+        "published_at": published.isoformat(), "updated_at": published.isoformat(),
+        "category": ["Experter"], "status": "Originalkälla", "content_format": kind,
+        "experts": experts, "main_source": src, "sources": [src], "confirmed_by": [],
+        "language": "en"
+    }
+
+
+def parse_expert_feed(raw: bytes, kind: str, cutoff: dt.datetime) -> list[dict[str, Any]]:
+    root = ET.fromstring(raw)
+    if kind == "athletic_podcast":
+        items = root.findall("./channel/item")[:40]
+    elif kind == "romano_youtube":
+        if root.findtext(YOUTUBE + "channelId") not in {ROMANO_CHANNEL_ID, ROMANO_CHANNEL_ID[2:]}:
+            return []
+        items = root.findall(ATOM + "entry")
+    else:
+        return []
+    output = []
+    for item in items:
+        if kind == "athletic_podcast":
+            title = clean_headline(item.findtext("title", ""))
+            published = parse_date(item.findtext("pubDate", ""))
+            link = item.findtext("link", "")
+            parsed = urllib.parse.urlsplit(link)
+            episode = re.fullmatch(r"/the-athletic-fc-podcast/episodes/([a-z0-9-]+)", parsed.path)
+            if parsed.scheme != "https" or parsed.netloc != "shows.acast.com" or not episode:
+                continue
+            # A mention in the headline or description is not a contributor credit.
+            desc = html.unescape(item.findtext("description", ""))
+            credits = re.findall(r"<p[^>]*>\s*(?:Panelists?|Guests?|Co-hosts?|Featuring)\s*:\s*(.*?)</p>",
+                                 desc, flags=re.I | re.S)
+            credited_names = {name.strip().casefold() for part in credits
+                              for name in re.split(r"\s*(?:,|&|\band\b)\s*", clean_text(part), flags=re.I)}
+            experts = [name for name in ATHLETIC_PODCAST_EXPERTS if name.casefold() in credited_names]
+            publisher, fmt, item_id = "The Athletic FC Podcast", "podcast", f"acast-{episode[1]}"
+        else:
+            title = clean_headline(item.findtext(ATOM + "title", "")).lstrip("🚨💣😳🔥🔴⚪🟢❗️ ")
+            published = parse_date(item.findtext(ATOM + "published", ""))
+            video_id = item.findtext(YOUTUBE + "videoId", "")
+            if item.findtext(YOUTUBE + "channelId") != ROMANO_CHANNEL_ID or not re.fullmatch(r"[A-Za-z0-9_-]{11}", video_id):
+                continue
+            link = f"https://www.youtube.com/watch?v={video_id}"
+            experts = ["Fabrizio Romano"]
+            publisher, fmt, item_id = "Fabrizio Romano på YouTube", "video", f"youtube-{video_id}"
+        if not title or not published or not experts or not cutoff <= published <= NOW:
+            continue
+        output.append(original_expert_item(title, link, published, publisher, experts, fmt, item_id))
+    return output
+
+
+def load_original_experts(feeds: list[dict[str, Any]], cutoff: dt.datetime) -> list[dict[str, Any]]:
+    def collect(source: dict[str, Any]) -> list[dict[str, Any]]:
+        try:
+            return parse_expert_feed(fetch(source["url"], timeout=10), source["type"], cutoff)
+        except (OSError, ValueError, ET.ParseError) as exc:
+            print(f"WARN original expert feed {source['type']}: {exc}")
+            return []
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        items = [item for group in pool.map(collect, feeds) for item in group]
+    # Keep the mix useful: max three fresh original posts per lead expert.
+    selected: dict[str, dict[str, Any]] = {}
+    counts: dict[str, int] = {}
+    for item in sorted(items, key=lambda x: x["published_at"], reverse=True):
+        lead = item["experts"][0]
+        if counts.get(lead, 0) < 3 and item["id"] not in selected:
+            selected[item["id"]] = item
+            counts[lead] = counts.get(lead, 0) + 1
+    return list(selected.values())
+
+
 def same_story(first: dict[str, Any], second: dict[str, Any]) -> bool:
     ratio = similarity(first["title"], second["title"])
     if ratio >= 0.62:
@@ -1006,8 +1089,10 @@ def main() -> int:
         except Exception as exc:
             print(f"WARN {source['name']}: {exc}")
 
+    expert_items = load_original_experts(config.get("expert_feeds", []), cutoff)
+
     if not collected:
-        print("No fresh stories fetched; keeping the existing news.json unchanged.")
+        print("No fresh news fetched; keeping the existing news.json unchanged.")
         return 0
 
     for item in collected:
@@ -1015,13 +1100,16 @@ def main() -> int:
 
     merged = merge_stories(collected)
 
-    selected = select_stories(merged, int(config.get("max_items", 75)))
+    max_items = int(config.get("max_items", 75))
+    expert_items = expert_items[: max(0, max_items // 3)]
+    selected = select_stories(merged, max_items - len(expert_items))
 
     if not selected:
         print("No acceptable stories remained; keeping the existing news.json unchanged.")
         return 0
 
     enrich_selected(selected)
+    selected = sorted([*selected, *expert_items], key=lambda x: x["published_at"], reverse=True)
 
     payload = {"updated_at": NOW.isoformat(), "items": selected}
     OUTPUT_PATH.write_text(

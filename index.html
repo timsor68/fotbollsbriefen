@@ -191,6 +191,8 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
   .match-teams { grid-template-columns: 1fr auto 1fr; gap: 6px; }
   .match-team .team-name { font-size: 13px; }
 }
+.expert-credit{display:flex;align-items:center;gap:8px;margin:6px 0;font-size:.875rem}
+.expert-portrait{width:34px;height:34px;object-fit:cover;border-radius:50%;flex:none}
 </style>
 </head>
 <body>
@@ -298,13 +300,6 @@ function imgCandidates(x){
    }
  }
 
- const journalist = newsCategories(x).includes("Experter") ? x.byline : "";
- if(journalist) {
-   for(const ext of ["jpg","jpeg","png","webp"]) {
-     out.push(`images/journalists/${slug(journalist)}.${ext}`);
-   }
- }
-
  const idx = getDeterministicImageIndex(x.id);
  for(const ext of ["jpg","jpeg","png","webp"]) {
    out.push(`images/generic/${idx}.${ext}`);
@@ -343,8 +338,27 @@ function renderFilters(){const n=document.getElementById("filters");n.innerHTML=
 
 // Bygger HTML för ett enskilt nyhetskort. Används både i det vanliga flödet
 // och i den liga-grupperade Skador-vyn, så all kortlogik finns på ett ställe.
+const EXPERT_PORTRAITS = new Set([
+ "David Ornstein", "Fabrizio Romano", "Gianluca Di Marzio", "Guillem Balagué",
+ "James Pearce", "Laurie Whitwell", "Paul Joyce", "Sam Lee", "Simon Stone"
+]);
+let renderedPortraits = new Set();
+function expertCredit(x){
+ if(!newsCategories(x).includes("Experter")) return "";
+ const names = Array.isArray(x.experts) && x.experts.length ? x.experts : (x.byline ? [x.byline] : []);
+ if(!names.length) return "";
+ const person = names.find(name=>EXPERT_PORTRAITS.has(name));
+ let portrait = "";
+ if (active==="Experter" && person && !renderedPortraits.has(person)){
+   renderedPortraits.add(person);
+   portrait = `<img class="expert-portrait" src="images/journalists/${encodeURIComponent(person)}.jpg" alt="" width="34" height="34" loading="lazy">`;
+ }
+ const label = x.content_format==="podcast" ? "Medverkande: " : x.content_format==="video" ? "Av: " : "Byline: ";
+ return `<div class="expert-credit">${portrait}<span>${label}${names.map(esc).join(", ")}</span></div>`;
+}
 function cardHTML(x,q){
  const targetUrl = x.main_source?.url||x.sources?.[0]?.url||"#";
+ const mediaBadge = x.content_format==="podcast" ? "Podd" : x.content_format==="video" ? "Video" : "";
 
  const rawCategories = newsCategories(x).map(c => c === "Sverige" ? "Svenska källor" : c);
  const hasInjury = rawCategories.includes("Injury");
@@ -352,9 +366,9 @@ function cardHTML(x,q){
  if (displayCategories.includes("Experter")) displayCategories.unshift(...displayCategories.splice(displayCategories.indexOf("Experter"),1));
 
  // Skadenyheter får ett eget rött märke, alltid synligt (inspirerat av skade-piller i NFL-briefen)
- return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status === "Confirmed by multiple sources" ? "Reported by several outlets" : x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
+ return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${mediaBadge?`<span class="badge">${mediaBadge}</span>`:""}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status === "Confirmed by multiple sources" ? "Reported by several outlets" : x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
  <h3><a href="${esc(targetUrl)}" target="_blank" rel="noopener">${highlight(x.title, q)}</a></h3><p>${highlight(x.summary, q)}</p>
- <div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}${x.byline?` · ${esc(x.byline)}`:""}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
+ ${expertCredit(x)}<div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}${x.byline&&!newsCategories(x).includes("Experter")?` · ${esc(x.byline)}`:""}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
  <button class="share-btn" onclick="shareStory('${esc(x.title.replace(/'/g, "\\'"))}', '${esc(targetUrl)}', this)" title="Share story">📤</button>
  <span class="share-tooltip">Kopierad!</span>
  </div></div>`;
@@ -401,7 +415,7 @@ function renderInjuriesGrouped(items, grid, q){
 
 function render(){
  const q=document.getElementById("search").value.trim().toLowerCase(),grid=document.getElementById("grid");
- grid.innerHTML="";grid.classList.remove("stacked");
+ grid.innerHTML="";grid.classList.remove("stacked");renderedPortraits=new Set();
 
  const filterTarget = active === "Svenska källor" ? "Sverige" : (active === "Skador" ? "Injury" : active);
 
@@ -411,7 +425,7 @@ function render(){
    if (cats.includes("Sverige")) itemCategories.push("Svenska källor");
 
    return (active === "All" || itemCategories.includes(filterTarget)) &&
-          (!q || (x.title+" "+x.summary+" "+(x.entity||"")+" "+(x.club||"")+" "+(x.byline||"")+" "+itemCategories.join(" ")+" "+(x.sources||[]).map(s=>s.name).join(" ")).toLowerCase().includes(q));
+          (!q || (x.title+" "+x.summary+" "+(x.entity||"")+" "+(x.club||"")+" "+(x.byline||"")+" "+itemCategories.join(" ")+" "+(x.experts||[]).join(" ")+" "+(x.sources||[]).map(s=>s.name).join(" ")).toLowerCase().includes(q));
  });
 
  const isFallback = (summary) => {

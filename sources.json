@@ -91,5 +91,15 @@
       "priority": 93,
       "league": "Bundesliga"
     }
+  ],
+  "expert_feeds": [
+    {
+      "type": "athletic_podcast",
+      "url": "https://feeds.acast.com/public/shows/the-athletic-fc-podcast"
+    },
+    {
+      "type": "romano_youtube",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCX1em-uaFMS02Rrk_Bowyng"
+    }
   ]
 }
