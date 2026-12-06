@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:26:06.738496+00:00",
+  "updated_at": "2026-12-06T12:09:59.545715+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
+      "source_updated_at": "2026-12-06T12:09:59.545715+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
+      "source_updated_at": "2026-12-06T12:09:59.545715+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -1762,11 +1762,11 @@
           "position": 3,
           "points": 33,
           "form": [
-            "W",
             "L",
             "W",
             "D",
-            "W"
+            "W",
+            "D"
           ],
           "played": 14,
           "won": 10,
@@ -1811,10 +1811,10 @@
           "points": 29,
           "form": [
             "W",
-            "W",
             "L",
             "W",
-            "W"
+            "W",
+            "L"
           ],
           "played": 14,
           "won": 9,
@@ -1835,10 +1835,10 @@
           "points": 24,
           "form": [
             "W",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "W"
+            "D"
           ],
           "played": 14,
           "won": 7,
@@ -1906,11 +1906,11 @@
           "position": 9,
           "points": 19,
           "form": [
-            "W",
             "L",
             "D",
             "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 14,
           "won": 5,
@@ -1952,7 +1952,7 @@
           "team_name": "Genoa CFC",
           "crest": "https://crests.football-data.org/107.png",
           "position": 11,
-          "points": 16,
+          "points": 17,
           "form": [
             "W",
             "W",
@@ -1960,12 +1960,12 @@
             "W",
             "L"
           ],
-          "played": 13,
+          "played": 14,
           "won": 5,
-          "draw": 1,
+          "draw": 2,
           "lost": 7,
-          "goals_for": 13,
-          "goals_against": 20,
+          "goals_for": 14,
+          "goals_against": 21,
           "goal_difference": -7,
           "total_teams": 20,
           "home": null,
@@ -2000,7 +2000,7 @@
           "team_name": "Torino FC",
           "crest": "https://crests.football-data.org/586.png",
           "position": 13,
-          "points": 14,
+          "points": 15,
           "form": [
             "L",
             "L",
@@ -2008,12 +2008,12 @@
             "L",
             "L"
           ],
-          "played": 13,
+          "played": 14,
           "won": 4,
-          "draw": 2,
+          "draw": 3,
           "lost": 7,
-          "goals_for": 16,
-          "goals_against": 20,
+          "goals_for": 17,
+          "goals_against": 21,
           "goal_difference": -4,
           "total_teams": 20,
           "home": null,
@@ -2028,9 +2028,9 @@
           "form": [
             "L",
             "L",
-            "L",
             "W",
-            "L"
+            "L",
+            "W"
           ],
           "played": 14,
           "won": 4,
@@ -2051,10 +2051,10 @@
           "points": 13,
           "form": [
             "L",
-            "L",
             "D",
             "L",
-            "L"
+            "L",
+            "W"
           ],
           "played": 14,
           "won": 4,
@@ -2190,55 +2190,6 @@
       ],
       "matches": [
         {
-          "id": "fd-558499",
-          "league": "Serie A",
-          "utc_kickoff": "2026-12-06T11:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 14,
-          "venue": null,
-          "home": {
-            "id": 107,
-            "name": "Genoa CFC",
-            "short_name": "Genoa",
-            "crest": "https://crests.football-data.org/107.png",
-            "position": 11,
-            "points": 16,
-            "played": 13,
-            "form": [
-              "W",
-              "W",
-              "L",
-              "W",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 586,
-            "name": "Torino FC",
-            "short_name": "Torino",
-            "crest": "https://crests.football-data.org/586.png",
-            "position": 13,
-            "points": 14,
-            "played": 13,
-            "form": [
-              "L",
-              "L",
-              "D",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-558504",
           "league": "Serie A",
           "utc_kickoff": "2026-12-06T14:00:00Z",
@@ -2328,7 +2279,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -2497,10 +2453,10 @@
             "played": 14,
             "form": [
               "W",
+              "L",
+              "L",
               "W",
-              "L",
-              "L",
-              "W"
+              "D"
             ],
             "table_size": 20
           },
@@ -2550,9 +2506,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-558492",
+          "league": "Serie A",
+          "utc_kickoff": "2026-12-12T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 5890,
+            "name": "US Lecce",
+            "short_name": "Lecce",
+            "crest": "https://crests.football-data.org/5890.png",
+            "position": 15,
+            "points": 13,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 471,
+            "name": "US Sassuolo Calcio",
+            "short_name": "Sassuolo",
+            "crest": "https://crests.football-data.org/471.png",
+            "position": 18,
+            "points": 9,
+            "played": 13,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
+      "source_updated_at": "2026-12-06T12:09:59.545715+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -2590,7 +2590,7 @@
           "points": 25,
           "form": [
             "L",
-            "L",
+            "W",
             "W",
             "W",
             "W"
@@ -2613,10 +2613,10 @@
           "position": 3,
           "points": 24,
           "form": [
-            "L",
             "W",
             "W",
             "W",
+            "D",
             "D"
           ],
           "played": 12,
@@ -2664,8 +2664,8 @@
             "W",
             "W",
             "W",
-            "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 12,
           "won": 7,
@@ -2686,10 +2686,10 @@
           "points": 19,
           "form": [
             "W",
-            "W",
             "L",
             "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 12,
           "won": 5,
@@ -2709,11 +2709,11 @@
           "position": 7,
           "points": 19,
           "form": [
-            "L",
             "W",
             "D",
             "W",
-            "D"
+            "D",
+            "W"
           ],
           "played": 12,
           "won": 5,
@@ -2733,9 +2733,9 @@
           "position": 8,
           "points": 18,
           "form": [
-            "D",
             "L",
             "L",
+            "W",
             "W",
             "W"
           ],
@@ -2760,7 +2760,7 @@
             "L",
             "L",
             "L",
-            "L",
+            "W",
             "W"
           ],
           "played": 12,
@@ -2782,10 +2782,10 @@
           "points": 16,
           "form": [
             "L",
-            "L",
             "W",
             "L",
-            "D"
+            "D",
+            "W"
           ],
           "played": 12,
           "won": 5,
@@ -2830,10 +2830,10 @@
           "points": 13,
           "form": [
             "D",
-            "D",
             "L",
             "D",
-            "W"
+            "W",
+            "L"
           ],
           "played": 12,
           "won": 3,
@@ -2877,11 +2877,11 @@
           "position": 14,
           "points": 13,
           "form": [
-            "W",
             "L",
             "W",
             "L",
-            "L"
+            "L",
+            "D"
           ],
           "played": 12,
           "won": 4,
@@ -2950,7 +2950,7 @@
           "points": 7,
           "form": [
             "D",
-            "D",
+            "L",
             "L",
             "L",
             "L"
@@ -2973,11 +2973,11 @@
           "position": 18,
           "points": 5,
           "form": [
-            "W",
             "D",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 12,
           "won": 1,
@@ -3102,10 +3102,10 @@
             "played": 12,
             "form": [
               "L",
-              "L",
               "W",
               "L",
-              "D"
+              "D",
+              "W"
             ],
             "table_size": 18
           },
@@ -3207,7 +3207,7 @@
             "played": 12,
             "form": [
               "D",
-              "D",
+              "L",
               "L",
               "L",
               "L"
@@ -3250,9 +3250,9 @@
             "points": 18,
             "played": 12,
             "form": [
-              "D",
               "L",
               "L",
+              "W",
               "W",
               "W"
             ],
@@ -3278,10 +3278,10 @@
             "played": 12,
             "form": [
               "D",
-              "D",
               "L",
               "D",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 18
           },
@@ -3297,8 +3297,8 @@
               "W",
               "W",
               "W",
-              "W",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 18
           },
@@ -3321,11 +3321,11 @@
             "points": 5,
             "played": 12,
             "form": [
-              "W",
               "D",
               "L",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 18
           },
@@ -3338,11 +3338,11 @@
             "points": 19,
             "played": 12,
             "form": [
-              "L",
               "W",
               "D",
               "W",
-              "D"
+              "D",
+              "W"
             ],
             "table_size": 18
           },
@@ -3350,7 +3350,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
+      "source_updated_at": "2026-12-06T12:09:59.545715+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3647,7 +3647,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "position": 13,
           "points": 15,
           "form": [
@@ -4153,7 +4153,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
+      "source_updated_at": "2026-12-06T12:09:59.545715+00:00",
       "source_status": "fresh"
     }
   }
