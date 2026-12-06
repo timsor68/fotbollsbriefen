@@ -52,3 +52,38 @@ class OriginalExpertTests(unittest.TestCase):
     def test_broken_endpoint_does_not_abort_news(self):
         with patch.object(update, "fetch", side_effect=TimeoutError):
             self.assertEqual(update.load_original_experts([{"type": "athletic_podcast", "url": "https://example.test/"}], self.cutoff), [])
+
+    def test_outage_retains_only_good_recent_originals(self):
+        day = self.now - dt.timedelta(days=1)
+        good = update.original_expert_item(
+            "Verified podcast", "https://shows.acast.com/the-athletic-fc-podcast/episodes/good",
+            day, "The Athletic FC Podcast", ["David Ornstein"], "podcast", "acast-good"
+        )
+        invalid = [
+            {**good, "published_at": (self.cutoff-dt.timedelta(seconds=1)).isoformat()},
+            {**good, "experts": ["Unverified Name"]},
+            {**good, "id": "acast-different"},
+            {**good, "main_source": {"name": "The Athletic FC Podcast", "url": "https://example.test/good"}},
+            {**good, "status": "Confirmed"},
+            {**good, "confirmed_by": [{"name": "Other outlet"}]},
+        ]
+        feed = [{"type": "athletic_podcast", "url": "https://example.test/feed"}]
+        with patch.object(update, "fetch", side_effect=TimeoutError):
+            self.assertEqual(update.load_original_experts(feed, self.cutoff, [*invalid, good]), [good])
+        with patch.object(update, "fetch", return_value=b"<rss><channel/></rss>"):
+            self.assertEqual(update.load_original_experts(feed, self.cutoff, [good]), [good])
+        newer = {**good, "title": "New verified source item"}
+        with patch.object(update, "parse_expert_feed", return_value=[newer]), patch.object(update, "fetch", return_value=b""):
+            self.assertEqual(update.load_original_experts(feed, self.cutoff, [good]), [newer])
+
+    def test_video_outage_cap_and_mixed_source(self):
+        recent = self.now - dt.timedelta(hours=1)
+        video_items = [update.original_expert_item(
+            f"Video {n}", f"https://www.youtube.com/watch?v=abcdefghi_{n}",
+            recent - dt.timedelta(hours=n), "Fabrizio Romano på YouTube",
+            ["Fabrizio Romano"], "video", f"youtube-abcdefghi_{n}"
+        ) for n in range(5)]
+        feeds = [{"type": "athletic_podcast", "url": "https://example.test/pod"},
+                 {"type": "romano_youtube", "url": "https://example.test/video"}]
+        with patch.object(update, "fetch", side_effect=TimeoutError):
+            self.assertEqual(update.load_original_experts(feeds, self.cutoff, video_items), video_items[:3])
