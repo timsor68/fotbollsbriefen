@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T20:40:06.906752+00:00",
+  "updated_at": "2026-12-06T02:26:06.738496+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -36,17 +36,17 @@
           "points": 27,
           "form": [
             "L",
-            "L",
             "D",
             "D",
-            "W"
+            "W",
+            "D"
           ],
           "played": 14,
           "won": 8,
           "draw": 3,
           "lost": 3,
-          "goals_for": 26,
-          "goals_against": 16,
+          "goals_for": 27,
+          "goals_against": 17,
           "goal_difference": 10,
           "total_teams": 20,
           "home": null,
@@ -59,11 +59,11 @@
           "position": 3,
           "points": 25,
           "form": [
-            "L",
             "W",
             "W",
             "D",
-            "W"
+            "W",
+            "L"
           ],
           "played": 14,
           "won": 7,
@@ -84,9 +84,9 @@
           "points": 24,
           "form": [
             "W",
-            "W",
             "L",
             "L",
+            "D",
             "D"
           ],
           "played": 14,
@@ -107,11 +107,11 @@
           "position": 5,
           "points": 23,
           "form": [
+            "W",
+            "W",
+            "W",
             "L",
-            "W",
-            "W",
-            "W",
-            "L"
+            "W"
           ],
           "played": 14,
           "won": 6,
@@ -131,18 +131,18 @@
           "position": 6,
           "points": 22,
           "form": [
-            "W",
             "L",
             "W",
             "W",
+            "D",
             "D"
           ],
           "played": 14,
           "won": 5,
           "draw": 7,
           "lost": 2,
-          "goals_for": 25,
-          "goals_against": 12,
+          "goals_for": 26,
+          "goals_against": 13,
           "goal_difference": 13,
           "total_teams": 20,
           "home": null,
@@ -155,10 +155,10 @@
           "position": 7,
           "points": 22,
           "form": [
+            "L",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "L",
             "W"
           ],
           "played": 14,
@@ -182,8 +182,8 @@
             "W",
             "W",
             "W",
-            "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 14,
           "won": 6,
@@ -203,11 +203,11 @@
           "position": 9,
           "points": 21,
           "form": [
-            "D",
             "L",
             "W",
             "W",
-            "D"
+            "D",
+            "W"
           ],
           "played": 14,
           "won": 5,
@@ -278,8 +278,8 @@
             "D",
             "D",
             "D",
-            "D",
-            "W"
+            "W",
+            "D"
           ],
           "played": 14,
           "won": 4,
@@ -323,11 +323,11 @@
           "position": 14,
           "points": 15,
           "form": [
-            "W",
             "L",
             "W",
             "L",
-            "W"
+            "W",
+            "L"
           ],
           "played": 14,
           "won": 5,
@@ -347,10 +347,10 @@
           "position": 15,
           "points": 14,
           "form": [
-            "L",
             "W",
             "L",
             "W",
+            "D",
             "D"
           ],
           "played": 14,
@@ -395,10 +395,10 @@
           "position": 17,
           "points": 12,
           "form": [
-            "D",
             "L",
             "L",
             "D",
+            "L",
             "L"
           ],
           "played": 14,
@@ -419,11 +419,11 @@
           "position": 18,
           "points": 11,
           "form": [
-            "L",
             "D",
             "L",
             "L",
-            "L"
+            "L",
+            "W"
           ],
           "played": 14,
           "won": 2,
@@ -471,7 +471,7 @@
             "L",
             "L",
             "L",
-            "L"
+            "D"
           ],
           "played": 14,
           "won": 2,
@@ -644,10 +644,10 @@
             "points": 12,
             "played": 14,
             "form": [
-              "D",
               "L",
               "L",
               "D",
+              "L",
               "L"
             ],
             "table_size": 20
@@ -688,11 +688,11 @@
             "points": 25,
             "played": 14,
             "form": [
-              "L",
               "W",
               "W",
               "D",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -705,11 +705,11 @@
             "points": 23,
             "played": 14,
             "form": [
+              "W",
+              "W",
+              "W",
               "L",
-              "W",
-              "W",
-              "W",
-              "L"
+              "W"
             ],
             "table_size": 20
           },
@@ -749,10 +749,10 @@
             "points": 22,
             "played": 14,
             "form": [
-              "W",
               "L",
               "W",
               "W",
+              "D",
               "D"
             ],
             "table_size": 20
@@ -777,10 +777,10 @@
             "played": 14,
             "form": [
               "L",
-              "L",
               "D",
               "D",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -793,10 +793,10 @@
             "points": 22,
             "played": 14,
             "form": [
+              "L",
+              "L",
+              "L",
               "W",
-              "L",
-              "L",
-              "L",
               "W"
             ],
             "table_size": 20
@@ -837,10 +837,10 @@
             "points": 14,
             "played": 14,
             "form": [
-              "L",
               "W",
               "L",
               "W",
+              "D",
               "D"
             ],
             "table_size": 20
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-05T20:40:06.906752+00:00",
+      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -861,7 +861,7 @@
           "team_name": "FC Barcelona",
           "crest": "https://crests.football-data.org/81.png",
           "position": 1,
-          "points": 43,
+          "points": 45,
           "form": [
             "W",
             "W",
@@ -870,12 +870,12 @@
             "W"
           ],
           "played": 16,
-          "won": 14,
-          "draw": 1,
+          "won": 15,
+          "draw": 0,
           "lost": 1,
-          "goals_for": 58,
-          "goals_against": 17,
-          "goal_difference": 41,
+          "goals_for": 62,
+          "goals_against": 18,
+          "goal_difference": 44,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1197,21 +1197,21 @@
           "team_name": "RC Celta de Vigo",
           "crest": "https://crests.football-data.org/558.png",
           "position": 15,
-          "points": 14,
+          "points": 13,
           "form": [
-            "D",
             "L",
             "D",
+            "L",
             "L",
             "L"
           ],
           "played": 15,
           "won": 2,
-          "draw": 8,
-          "lost": 5,
-          "goals_for": 12,
-          "goals_against": 14,
-          "goal_difference": -2,
+          "draw": 7,
+          "lost": 6,
+          "goals_for": 13,
+          "goals_against": 18,
+          "goal_difference": -5,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-05T20:40:06.906752+00:00",
+      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-05T20:40:06.906752+00:00",
+      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3350,7 +3350,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-05T20:40:06.906752+00:00",
+      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3387,11 +3387,11 @@
           "position": 2,
           "points": 24,
           "form": [
+            "W",
+            "W",
+            "W",
             "L",
-            "W",
-            "W",
-            "W",
-            "L"
+            "D"
           ],
           "played": 13,
           "won": 7,
@@ -3405,10 +3405,34 @@
           "away": null
         },
         {
+          "team_id": 548,
+          "team_name": "AS Monaco FC",
+          "crest": "https://crests.football-data.org/548.png",
+          "position": 3,
+          "points": 23,
+          "form": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "W"
+          ],
+          "played": 13,
+          "won": 6,
+          "draw": 5,
+          "lost": 2,
+          "goals_for": 19,
+          "goals_against": 14,
+          "goal_difference": 5,
+          "total_teams": 18,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 521,
           "team_name": "Lille OSC",
           "crest": "https://crests.football-data.org/521.png",
-          "position": 3,
+          "position": 4,
           "points": 22,
           "form": [
             "W",
@@ -3432,7 +3456,7 @@
           "team_id": 516,
           "team_name": "Olympique de Marseille",
           "crest": "https://crests.football-data.org/516.png",
-          "position": 4,
+          "position": 5,
           "points": 21,
           "form": [
             "W",
@@ -3456,7 +3480,7 @@
           "team_id": 512,
           "team_name": "Stade Brestois 29",
           "crest": "https://crests.football-data.org/512.png",
-          "position": 5,
+          "position": 6,
           "points": 21,
           "form": [
             "L",
@@ -3472,30 +3496,6 @@
           "goals_for": 20,
           "goals_against": 12,
           "goal_difference": 8,
-          "total_teams": 18,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 548,
-          "team_name": "AS Monaco FC",
-          "crest": "https://crests.football-data.org/548.png",
-          "position": 6,
-          "points": 21,
-          "form": [
-            "D",
-            "L",
-            "D",
-            "D",
-            "W"
-          ],
-          "played": 13,
-          "won": 5,
-          "draw": 6,
-          "lost": 2,
-          "goals_for": 18,
-          "goals_against": 14,
-          "goal_difference": 4,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -3549,17 +3549,41 @@
           "away": null
         },
         {
+          "team_id": 525,
+          "team_name": "FC Lorient",
+          "crest": "https://crests.football-data.org/525.png",
+          "position": 9,
+          "points": 19,
+          "form": [
+            "L",
+            "W",
+            "D",
+            "L",
+            "W"
+          ],
+          "played": 13,
+          "won": 5,
+          "draw": 4,
+          "lost": 4,
+          "goals_for": 12,
+          "goals_against": 11,
+          "goal_difference": 1,
+          "total_teams": 18,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 546,
           "team_name": "Racing Club de Lens",
           "crest": "https://crests.football-data.org/546.png",
-          "position": 9,
+          "position": 10,
           "points": 17,
           "form": [
-            "W",
             "L",
             "L",
             "D",
-            "W"
+            "W",
+            "L"
           ],
           "played": 13,
           "won": 5,
@@ -3576,7 +3600,7 @@
           "team_id": 511,
           "team_name": "Toulouse FC",
           "crest": "https://crests.football-data.org/511.png",
-          "position": 10,
+          "position": 11,
           "points": 17,
           "form": [
             "L",
@@ -3600,7 +3624,7 @@
           "team_id": 529,
           "team_name": "Stade Rennais FC 1901",
           "crest": "https://crests.football-data.org/529.png",
-          "position": 11,
+          "position": 12,
           "points": 17,
           "form": [
             "W",
@@ -3621,41 +3645,17 @@
           "away": null
         },
         {
-          "team_id": 525,
-          "team_name": "FC Lorient",
-          "crest": "https://crests.football-data.org/525.png",
-          "position": 12,
-          "points": 17,
-          "form": [
-            "D",
-            "L",
-            "W",
-            "D",
-            "L"
-          ],
-          "played": 13,
-          "won": 4,
-          "draw": 5,
-          "lost": 4,
-          "goals_for": 10,
-          "goals_against": 11,
-          "goal_difference": -1,
-          "total_teams": 18,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 535,
           "team_name": "Le Mans FC",
           "crest": "https://crests.football-data.org/535.png",
           "position": 13,
           "points": 15,
           "form": [
-            "D",
             "L",
             "D",
             "W",
-            "W"
+            "W",
+            "D"
           ],
           "played": 13,
           "won": 3,
@@ -3673,21 +3673,21 @@
           "team_name": "RC Strasbourg Alsace",
           "crest": "https://crests.football-data.org/576.png",
           "position": 14,
-          "points": 14,
+          "points": 13,
           "form": [
-            "L",
             "W",
             "L",
             "L",
-            "W"
+            "W",
+            "L"
           ],
           "played": 13,
           "won": 4,
-          "draw": 2,
-          "lost": 7,
+          "draw": 1,
+          "lost": 8,
           "goals_for": 21,
-          "goals_against": 24,
-          "goal_difference": -3,
+          "goals_against": 26,
+          "goal_difference": -5,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -3745,9 +3745,9 @@
           "team_name": "Angers SCO",
           "crest": "https://crests.football-data.org/532.png",
           "position": 17,
-          "points": 9,
+          "points": 8,
           "form": [
-            "D",
+            "L",
             "L",
             "L",
             "L",
@@ -3755,11 +3755,11 @@
           ],
           "played": 13,
           "won": 2,
-          "draw": 3,
-          "lost": 8,
+          "draw": 2,
+          "lost": 9,
           "goals_for": 12,
-          "goals_against": 29,
-          "goal_difference": -17,
+          "goals_against": 30,
+          "goal_difference": -18,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -3775,7 +3775,7 @@
             "L",
             "L",
             "L",
-            "L"
+            "W"
           ],
           "played": 13,
           "won": 1,
@@ -3851,7 +3851,7 @@
             "name": "Stade Rennais FC 1901",
             "short_name": "Stade Rennais",
             "crest": "https://crests.football-data.org/529.png",
-            "position": 11,
+            "position": 12,
             "points": 17,
             "played": 12,
             "form": [
@@ -3868,7 +3868,7 @@
             "name": "Stade Brestois 29",
             "short_name": "Brest",
             "crest": "https://crests.football-data.org/512.png",
-            "position": 5,
+            "position": 6,
             "points": 21,
             "played": 12,
             "form": [
@@ -3900,7 +3900,7 @@
             "name": "Olympique de Marseille",
             "short_name": "Marseille",
             "crest": "https://crests.football-data.org/516.png",
-            "position": 4,
+            "position": 5,
             "points": 21,
             "played": 12,
             "form": [
@@ -3961,7 +3961,7 @@
             "name": "Toulouse FC",
             "short_name": "Toulouse",
             "crest": "https://crests.football-data.org/511.png",
-            "position": 10,
+            "position": 11,
             "points": 17,
             "played": 13,
             "form": [
@@ -4009,11 +4009,11 @@
             "points": 24,
             "played": 13,
             "form": [
+              "W",
+              "W",
+              "W",
               "L",
-              "W",
-              "W",
-              "W",
-              "L"
+              "D"
             ],
             "table_size": 18
           },
@@ -4049,15 +4049,15 @@
             "name": "Racing Club de Lens",
             "short_name": "RC Lens",
             "crest": "https://crests.football-data.org/546.png",
-            "position": 9,
+            "position": 10,
             "points": 17,
             "played": 13,
             "form": [
-              "W",
               "L",
               "L",
               "D",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 18
           },
@@ -4077,10 +4077,10 @@
             "short_name": "Angers SCO",
             "crest": "https://crests.football-data.org/532.png",
             "position": 17,
-            "points": 9,
+            "points": 8,
             "played": 13,
             "form": [
-              "D",
+              "L",
               "L",
               "L",
               "L",
@@ -4094,14 +4094,14 @@
             "short_name": "Strasbourg",
             "crest": "https://crests.football-data.org/576.png",
             "position": 14,
-            "points": 14,
+            "points": 13,
             "played": 13,
             "form": [
-              "L",
               "W",
               "L",
               "L",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 18
           },
@@ -4120,7 +4120,7 @@
             "name": "Stade Brestois 29",
             "short_name": "Brest",
             "crest": "https://crests.football-data.org/512.png",
-            "position": 5,
+            "position": 6,
             "points": 21,
             "played": 12,
             "form": [
@@ -4153,7 +4153,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-05T20:40:06.906752+00:00",
+      "source_updated_at": "2026-12-06T02:26:06.738496+00:00",
       "source_status": "fresh"
     }
   }
