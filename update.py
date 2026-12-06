@@ -854,13 +854,59 @@ def parse_expert_feed(raw: bytes, kind: str, cutoff: dt.datetime) -> list[dict[s
     return output
 
 
-def load_original_experts(feeds: list[dict[str, Any]], cutoff: dt.datetime) -> list[dict[str, Any]]:
+def saved_original_experts(previous: list[dict[str, Any]], kind: str,
+                           cutoff: dt.datetime) -> list[dict[str, Any]]:
+    """Reuse only an attributable, unexpired original in a known source format."""
+    kept = []
+    for item in previous:
+        if not isinstance(item, dict):
+            continue
+        src = item.get("main_source")
+        link = src.get("url") if isinstance(src, dict) else None
+        title = item.get("title")
+        ts = item.get("published_at")
+        date = parse_date(ts) if isinstance(ts, str) else None
+        names = item.get("experts")
+        if not isinstance(link, str) or not isinstance(title, str) or not title.strip() or not date:
+            continue
+        if not cutoff <= date <= NOW or not isinstance(names, list) or not names:
+            continue
+        if kind == "athletic_podcast":
+            episode = re.fullmatch(r"https://shows\.acast\.com/the-athletic-fc-podcast/episodes/([a-z0-9-]+)", link)
+            if not episode or any(name not in ATHLETIC_PODCAST_EXPERTS for name in names):
+                continue
+            publisher, fmt, item_id = "The Athletic FC Podcast", "podcast", f"acast-{episode[1]}"
+        elif kind == "romano_youtube":
+            video = re.fullmatch(r"https://www\.youtube\.com/watch\?v=([A-Za-z0-9_-]{11})", link)
+            if not video or names != ["Fabrizio Romano"]:
+                continue
+            publisher, fmt, item_id = "Fabrizio Romano på YouTube", "video", f"youtube-{video[1]}"
+        else:
+            continue
+        if (src.get("name") != publisher or item.get("id") != item_id
+                or item.get("content_format") != fmt or item.get("status") != "Originalkälla"
+                or item.get("category") != ["Experter"] or item.get("sources") != [src]
+                or item.get("confirmed_by") != []):
+            continue
+        kept.append(original_expert_item(title, link, date, publisher, list(dict.fromkeys(names)), fmt, item_id))
+    return kept
+
+
+def load_original_experts(feeds: list[dict[str, Any]], cutoff: dt.datetime,
+                          previous: list[dict[str, Any]] | None = None) -> list[dict[str, Any]]:
     def collect(source: dict[str, Any]) -> list[dict[str, Any]]:
+        kind = source["type"]
         try:
-            return parse_expert_feed(fetch(source["url"], timeout=10), source["type"], cutoff)
+            fresh = parse_expert_feed(fetch(source["url"], timeout=10), kind, cutoff)
         except (OSError, ValueError, ET.ParseError) as exc:
-            print(f"WARN original expert feed {source['type']}: {exc}")
-            return []
+            print(f"WARN original expert feed {kind}: {exc}")
+            fresh = []
+        if fresh:
+            return fresh
+        saved = saved_original_experts(previous or [], kind, cutoff)
+        if saved:
+            print(f"INFO original expert feed {kind}: keeping {len(saved)} verified items within cutoff")
+        return saved
     with ThreadPoolExecutor(max_workers=2) as pool:
         items = [item for group in pool.map(collect, feeds) for item in group]
     # Keep the mix useful: max three fresh original posts per lead expert.
@@ -1089,7 +1135,13 @@ def main() -> int:
         except Exception as exc:
             print(f"WARN {source['name']}: {exc}")
 
-    expert_items = load_original_experts(config.get("expert_feeds", []), cutoff)
+    try:
+        previous_payload = json.loads(OUTPUT_PATH.read_text(encoding="utf-8"))
+        previous = previous_payload.get("items", []) if isinstance(previous_payload, dict) else []
+    except (OSError, ValueError):
+        previous = []
+    expert_items = load_original_experts(config.get("expert_feeds", []), cutoff,
+                                         previous if isinstance(previous, list) else [])
 
     if not collected:
         print("No fresh news fetched; keeping the existing news.json unchanged.")
