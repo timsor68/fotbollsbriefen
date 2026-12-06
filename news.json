@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T13:16:23.093474+00:00",
+  "updated_at": "2026-12-06T13:17:35.986758+00:00",
   "items": [
     {
       "published_at": "2026-12-06T11:21:24+00:00",
@@ -1423,34 +1423,6 @@
       "id": "pl-predictions-sunderland-can-stall-newcastle-s-revenge-mission"
     },
     {
-      "published_at": "2026-12-03T16:18:11+00:00",
-      "updated_at": "2026-12-03T16:18:11+00:00",
-      "title": "Klart: Chambers skriver långt kontrakt med Liverpool",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
-      },
-      "confirmed_by": [],
-      "id": "klart-chambers-skriver-l-ngt-kontrakt-med-liverpool"
-    },
-    {
       "published_at": "2026-12-03T15:42:26+00:00",
       "updated_at": "2026-12-03T15:42:26+00:00",
       "title": "From plastic pitch to PSG - Askou's transformational year",
@@ -2103,6 +2075,42 @@
       "byline": "Andy Brassell",
       "confirmed_by": [],
       "id": "hamburg-zombie-mario-vuskovic-finally-returns-from-doping-ban-to-deny-bayern"
+    },
+    {
+      "published_at": "2026-11-30T10:48:53+00:00",
+      "updated_at": "2026-11-30T10:48:53+00:00",
+      "title": "Hammarby kan inte vinna",
+      "summary": "Det brukar skämtas om att måndagar är jobbiga på vissa arbetsplatser, och det för att man har en hel arbetsvecka framför sig innan det blir helg. Idag är det verkligen måndag, och det jag pratar om är, förstås, inte en arbetsplats utan livet som Hammarbysupporter. Det jag känner idag är en blandning av sorg, tomhet och ilska.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+        },
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/hammarby-kan-inte-vinna-703978"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://lh3.googleusercontent.com/-DR60l-K8vnyi99NZovm9HlXyZwQ85GMDxiwJWzoasZYCUrPuUM_P_4Rb7ei03j-0nRs0c4F=w16"
+      },
+      "confirmed_by": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/hammarby-kan-inte-vinna-703978"
+        }
+      ],
+      "id": "hammarby-kan-inte-vinna"
     },
     {
       "published_at": "2026-11-29T22:12:33+00:00",
