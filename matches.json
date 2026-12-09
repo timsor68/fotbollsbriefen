@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T05:54:13.200218+00:00",
+  "updated_at": "2026-12-09T21:18:32.443523+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-09T05:54:13.200218+00:00",
+      "source_updated_at": "2026-12-09T21:18:32.443523+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -977,10 +977,34 @@
           "away": null
         },
         {
+          "team_id": 77,
+          "team_name": "Athletic Club",
+          "crest": "https://crests.football-data.org/77.png",
+          "position": 6,
+          "points": 23,
+          "form": [
+            "D",
+            "L",
+            "W",
+            "D",
+            "W"
+          ],
+          "played": 15,
+          "won": 6,
+          "draw": 5,
+          "lost": 4,
+          "goals_for": 25,
+          "goals_against": 16,
+          "goal_difference": 9,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 92,
           "team_name": "Real Sociedad de Fútbol",
           "crest": "https://crests.football-data.org/92.png",
-          "position": 6,
+          "position": 7,
           "points": 22,
           "form": [
             "W",
@@ -1004,7 +1028,7 @@
           "team_id": 94,
           "team_name": "Villarreal CF",
           "crest": "https://crests.football-data.org/94.png",
-          "position": 7,
+          "position": 8,
           "points": 21,
           "form": [
             "L",
@@ -1019,30 +1043,6 @@
           "lost": 6,
           "goals_for": 24,
           "goals_against": 20,
-          "goal_difference": 4,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 77,
-          "team_name": "Athletic Club",
-          "crest": "https://crests.football-data.org/77.png",
-          "position": 8,
-          "points": 20,
-          "form": [
-            "W",
-            "D",
-            "L",
-            "W",
-            "D"
-          ],
-          "played": 14,
-          "won": 5,
-          "draw": 5,
-          "lost": 4,
-          "goals_for": 20,
-          "goals_against": 16,
           "goal_difference": 4,
           "total_teams": 20,
           "home": null,
@@ -1151,19 +1151,19 @@
           "position": 13,
           "points": 18,
           "form": [
-            "W",
             "L",
             "L",
             "W",
-            "W"
+            "W",
+            "L"
           ],
-          "played": 14,
+          "played": 15,
           "won": 5,
           "draw": 3,
-          "lost": 6,
+          "lost": 7,
           "goals_for": 18,
-          "goals_against": 23,
-          "goal_difference": -5,
+          "goals_against": 28,
+          "goal_difference": -10,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1339,55 +1339,6 @@
       ],
       "matches": [
         {
-          "id": "fd-564698",
-          "league": "La Liga",
-          "utc_kickoff": "2026-12-09T19:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 8,
-          "venue": null,
-          "home": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid",
-            "short_name": "Rayo Vallecano",
-            "crest": "https://crests.football-data.org/87.png",
-            "position": 13,
-            "points": 18,
-            "played": 14,
-            "form": [
-              "W",
-              "L",
-              "L",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 77,
-            "name": "Athletic Club",
-            "short_name": "Athletic",
-            "crest": "https://crests.football-data.org/77.png",
-            "position": 8,
-            "points": 20,
-            "played": 14,
-            "form": [
-              "W",
-              "D",
-              "L",
-              "W",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-564783",
           "league": "La Liga",
           "utc_kickoff": "2026-12-11T20:00:00Z",
@@ -1477,7 +1428,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -1492,7 +1448,7 @@
             "name": "Villarreal CF",
             "short_name": "Villarreal",
             "crest": "https://crests.football-data.org/94.png",
-            "position": 7,
+            "position": 8,
             "points": 21,
             "played": 15,
             "form": [
@@ -1511,13 +1467,13 @@
             "crest": "https://crests.football-data.org/87.png",
             "position": 13,
             "points": 18,
-            "played": 14,
+            "played": 15,
             "form": [
-              "W",
               "L",
               "L",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -1685,15 +1641,59 @@
             "name": "Athletic Club",
             "short_name": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
-            "position": 8,
-            "points": 20,
-            "played": 14,
+            "position": 6,
+            "points": 23,
+            "played": 15,
             "form": [
-              "W",
               "D",
               "L",
               "W",
-              "D"
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564786",
+          "league": "La Liga",
+          "utc_kickoff": "2026-12-13T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 92,
+            "name": "Real Sociedad de Fútbol",
+            "short_name": "Real Sociedad",
+            "crest": "https://crests.football-data.org/92.png",
+            "position": 7,
+            "points": 22,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 82,
+            "name": "Getafe CF",
+            "short_name": "Getafe",
+            "crest": "https://crests.football-data.org/82.png",
+            "position": 17,
+            "points": 13,
+            "played": 15,
+            "form": [
+              "W",
+              "L",
+              "L",
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-09T05:54:13.200218+00:00",
+      "source_updated_at": "2026-12-09T21:18:32.443523+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-09T05:54:13.200218+00:00",
+      "source_updated_at": "2026-12-09T21:18:32.443523+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3355,7 +3355,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-09T05:54:13.200218+00:00",
+      "source_updated_at": "2026-12-09T21:18:32.443523+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -4158,7 +4158,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-09T05:54:13.200218+00:00",
+      "source_updated_at": "2026-12-09T21:18:32.443523+00:00",
       "source_status": "fresh"
     }
   }
