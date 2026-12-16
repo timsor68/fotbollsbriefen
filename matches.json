@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T12:04:42.839957+00:00",
+  "updated_at": "2026-12-16T05:59:41.474582+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-15T12:04:42.839957+00:00",
+      "source_updated_at": "2026-12-16T05:59:41.474582+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-15T12:04:42.839957+00:00",
+      "source_updated_at": "2026-12-16T05:59:41.474582+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -1858,11 +1858,11 @@
           "position": 7,
           "points": 24,
           "form": [
-            "W",
             "D",
             "W",
             "L",
-            "W"
+            "W",
+            "L"
           ],
           "played": 15,
           "won": 7,
@@ -1906,11 +1906,11 @@
           "position": 9,
           "points": 22,
           "form": [
-            "L",
             "W",
             "D",
             "W",
-            "D"
+            "D",
+            "W"
           ],
           "played": 15,
           "won": 6,
@@ -1954,11 +1954,11 @@
           "position": 11,
           "points": 17,
           "form": [
-            "W",
             "L",
             "W",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 15,
           "won": 5,
@@ -2027,9 +2027,9 @@
           "points": 16,
           "form": [
             "L",
-            "L",
             "W",
             "L",
+            "W",
             "W"
           ],
           "played": 15,
@@ -2408,11 +2408,11 @@
             "points": 24,
             "played": 15,
             "form": [
-              "W",
               "D",
               "W",
               "L",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -2541,9 +2541,9 @@
             "played": 15,
             "form": [
               "L",
-              "L",
               "W",
               "L",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-15T12:04:42.839957+00:00",
+      "source_updated_at": "2026-12-16T05:59:41.474582+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3355,7 +3355,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-15T12:04:42.839957+00:00",
+      "source_updated_at": "2026-12-16T05:59:41.474582+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3795,7 +3795,7 @@
         }
       ],
       "matches": [],
-      "source_updated_at": "2026-12-15T12:04:42.839957+00:00",
+      "source_updated_at": "2026-12-16T05:59:41.474582+00:00",
       "source_status": "fresh"
     }
   }
