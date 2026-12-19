@@ -777,5 +777,8 @@ document.getElementById("refresh").onclick=()=>{currentView==="news"?load():load
 renderFilters();load();
 prefetchMatchesQuietly();
 </script>
+
+<p style="font-size:.875rem;text-align:center;padding:.5rem 1rem">Besöksstatistik: vi räknar sidvisningar per dag utan kakor eller användaridentifierare.</p>
+<script data-brief-counter="fotboll">(()=>{if(window.top!==window||navigator.globalPrivacyControl||navigator.doNotTrack==="1"||window.doNotTrack==="1"||navigator.webdriver||new URLSearchParams(location.search).get("sidvisning")==="av")return;let sent=false;function count(){if(sent||document.visibilityState!=="visible"||document.prerendering)return;sent=true;fetch("https://omvardnadsbriefen.timsor68.chatgpt.site/_sidvisning?b=fotboll",{method:"POST",mode:"cors",credentials:"omit",referrerPolicy:"no-referrer",keepalive:true}).catch(()=>{});}document.addEventListener("visibilitychange",count);document.addEventListener("prerenderingchange",count);count();})();</script>
 </body>
 </html>
