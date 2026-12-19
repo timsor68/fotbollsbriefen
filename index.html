@@ -225,14 +225,14 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
   </div>
   <div id="matchesView" style="display:none">
     <div class="intro"><h2>Kommande matcher <span id="matchesCount" style="font-size:14px;font-weight:normal;color:var(--muted)"></span></h2><div class="updated" id="matchesUpdated"></div></div>
-    <div class="message" id="matchesMessage"></div>
+    <div class="message" id="matchesMessage" role="status"></div>
     <div class="active-league-hint" id="matchesLeagueHint" style="display:none"></div>
     <div class="grid stacked" id="matchesGrid"></div>
     <div class="empty" id="matchesEmpty">No upcoming matches to show yet.</div>
   </div>
   <div id="statsView" style="display:none">
     <div class="intro"><h2>Tabell <span id="statsCount" style="font-size:14px;font-weight:normal;color:var(--muted)"></span></h2><div class="updated" id="statsUpdated"></div></div>
-    <div class="message" id="statsMessage"></div>
+    <div class="message" id="statsMessage" role="status"></div>
     <div class="active-league-hint" id="statsLeagueHint" style="display:none"></div>
     <div class="table-toggle" id="tableToggle">
       <button class="table-toggle-btn active" data-mode="total">Totalt</button>
@@ -528,7 +528,7 @@ function matchCardHTML(m){
    ? kickoff.toLocaleDateString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short"})+" · tid ej fastställd"
    : kickoff.toLocaleString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
  const h=m.h2h;
- const headToHead=h&&Number.isInteger(h.matches)&&h.matches>0
+ const headToHead=h&&Number.isInteger(h.matches)&&h.matches>0&&h.home_wins+h.away_wins>0
    ? `<div class="match-extra-stats">Inbördes möten i källan: ${h.matches}.</div>`:"";
  return `<div class="match-kickoff">
    <span>${esc(kickoffStr)}${m.venue?` · ${esc(m.venue)}`:''}</span>
@@ -572,7 +572,7 @@ function statsTableHTML(rows, mode){
    const gd = statsCellValue(row, mode, "goal_difference");
    const gdText = (gd==null) ? "–" : (gd>0?`+${gd}`:`${gd}`);
    return `<tr>
-     <td class="pos-cell">${row.position ?? "–"}</td>
+     <td class="pos-cell">${statsCellValue(row,mode,"position") ?? "–"}</td>
      <td class="team-cell"><div class="team-name-inline">${row.crest?`<img src="${esc(row.crest)}" alt="" onerror="this.style.display='none'">`:''}${esc(row.team_name||"Okänt lag")}</div></td>
      <td>${statsCellValue(row,mode,"played") ?? "–"}</td>
      <td>${statsCellValue(row,mode,"won") ?? "–"}</td>
@@ -582,7 +582,7 @@ function statsTableHTML(rows, mode){
      <td>${statsCellValue(row,mode,"goals_against") ?? "–"}</td>
      <td>${gdText}</td>
      <td class="points-cell">${statsCellValue(row,mode,"points") ?? "–"}</td>
-     <td><div class="form-dots">${formDotsHTML(row)}</div></td>
+     <td><div class="form-dots">${mode==="total"?formDotsHTML(row):"–"}</div></td>
    </tr>`;
  }).join("");
  return `<div class="stats-table-wrap"><table class="stats-table">
@@ -620,11 +620,21 @@ function renderStats(){
  renderLeagueHint("statsLeagueHint", leagueFilter);
  const leaguesToShow = leagueFilter ? [leagueFilter] : LEAGUE_ORDER;
 
+ const q=document.getElementById("search").value.trim().toLocaleLowerCase("sv-SE");
+ const buttons=[...document.querySelectorAll(".table-toggle-btn")];
+ const selectedTables=leaguesToShow.map(l=>matchesData.leagues?.[l]?.table).filter(rows=>rows?.length);
+ const canShow=mode=>mode==="total"||(selectedTables.length>0&&selectedTables.every(rows=>rows.every(r=>Number.isFinite(r?.[mode]?.points)&&Number.isFinite(r?.[mode]?.position))));
+ if(!canShow(tableMode))tableMode="total";
+ document.getElementById("tableToggle").style.display=buttons.some(b=>b.dataset.mode!=="total"&&canShow(b.dataset.mode))?"":"none";
+ buttons.forEach(b=>{b.style.display=canShow(b.dataset.mode)?"":"none";b.classList.toggle("active",b.dataset.mode===tableMode);b.setAttribute("aria-pressed",b.dataset.mode===tableMode);});
  let leagueCount=0;
  leaguesToShow.forEach(league=>{
    const leagueData=matchesData.leagues&&matchesData.leagues[league];
-   const rows=leagueData?.table;
+   let rows=leagueData?.table;
    if(!rows||!rows.length)return;
+   if(q)rows=rows.filter(r=>`${league} ${r.team_name||""}`.toLocaleLowerCase("sv-SE").includes(q));
+   if(!rows.length)return;
+   if(tableMode!=="total")rows=[...rows].sort((a,b)=>a[tableMode].position-b[tableMode].position);
    leagueCount++;
 
    const section=document.createElement("div");
@@ -642,6 +652,7 @@ function renderStats(){
  });
 
  document.getElementById("statsCount").textContent=`· ${leagueCount} leagues`;
+ document.getElementById("statsEmpty").textContent=q?"Inga lag eller ligor matchar sökningen.":"Ingen tabelldata tillgänglig.";
  document.getElementById("statsEmpty").style.display=leagueCount?"none":"block";
  if(matchesData.updated_at){
    document.getElementById("statsUpdated").textContent="Senaste synk: "+formatMatchStamp(matchesData.updated_at);
@@ -737,13 +748,14 @@ function loadMatchFiles(){
  return matchFilesPending;
 }
 async function loadMatches(){
- const b=document.getElementById("refresh"),msg=document.getElementById("matchesMessage");
- b.disabled=true;b.textContent="↻ Refreshing…";msg.textContent="Hämtar matcher och tabeller…";
+ const b=document.getElementById("refresh"),messages=["matchesMessage","statsMessage"].map(id=>document.getElementById(id));
+ const report=text=>messages.forEach(msg=>msg.textContent=text);
+ b.disabled=true;b.textContent="↻ Refreshing…";report("Hämtar matcher och tabeller…");
  try {
    const ok=await loadMatchFiles();
    renderMatches();renderStats();
    if(currentView==="news"&&active==="Skador")render();
-   msg.textContent=ok?"Matchdata hämtad.":(matchesData?"Kunde inte uppdatera. Visar sparade uppgifter.":"Kunde inte hämta matchdata.");
+   report(ok?"Matchdata hämtad.":(matchesData?"Kunde inte uppdatera. Visar sparade uppgifter.":"Kunde inte hämta matchdata."));
  }finally{b.disabled=false;b.textContent="↻ Refresh"}
 }
 async function prefetchMatchesQuietly(){
@@ -771,7 +783,7 @@ document.querySelectorAll(".table-toggle-btn").forEach(btn=>btn.onclick=()=>{
  renderStats();
 });
 
-document.getElementById("search").oninput=()=>{currentView==="news"?render():currentView==="matches"?renderMatches():null};
+document.getElementById("search").oninput=()=>{currentView==="news"?render():currentView==="matches"?renderMatches():renderStats()};
 document.getElementById("refresh").onclick=()=>{currentView==="news"?load():loadMatches()};
 renderFilters();load();
 prefetchMatchesQuietly();
