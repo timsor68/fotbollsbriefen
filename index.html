@@ -356,8 +356,24 @@ function expertCredit(x){
  const label = x.content_format==="podcast" ? "Medverkande: " : x.content_format==="video" ? "Av: " : "Byline: ";
  return `<div class="expert-credit">${portrait}<span>${label}${names.map(esc).join(", ")}</span></div>`;
 }
+function storyUrl(raw){
+ try {
+   const url=new URL(raw);
+   if(!["https:","http:"].includes(url.protocol)||/(^|\.)googleusercontent\.com$/.test(url.hostname)||/(^|\.)gstatic\.com$/.test(url.hostname)||/\.(?:png|jpe?g|gif|webp|svg|ico)$/i.test(url.pathname)||(/(^|\.)google\.[a-z.]+$/.test(url.hostname)&&["/search","/imgres"].includes(url.pathname)))return "";
+   return url.href;
+ } catch { return ""; }
+}
+function sourceLink(source){
+ const url=storyUrl(source?.url),name=esc(source?.name||"Okänd källa");
+ return url?`<a href="${esc(url)}" target="_blank" rel="noopener">${name}</a>`:name;
+}
 function cardHTML(x,q){
- const targetUrl = x.main_source?.url||x.sources?.[0]?.url||"#";
+ const source=x.main_source??x.sources?.[0];
+ const targetUrl=storyUrl(source?.url);
+ const title=highlight(x.title,q);
+ const headline=targetUrl?`<a href="${esc(targetUrl)}" target="_blank" rel="noopener">${title}</a>`:title;
+ const shownStatus=x.status==="Confirmed"?"Reported":x.status;
+ const related=(x.confirmed_by||[]).filter(s=>storyUrl(s.url));
  const mediaBadge = x.content_format==="podcast" ? "Podd" : x.content_format==="video" ? "Video" : "";
 
  const rawCategories = newsCategories(x).map(c => c === "Sverige" ? "Svenska källor" : c);
@@ -366,10 +382,10 @@ function cardHTML(x,q){
  if (displayCategories.includes("Experter")) displayCategories.unshift(...displayCategories.splice(displayCategories.indexOf("Experter"),1));
 
  // Skadenyheter får ett eget rött märke, alltid synligt (inspirerat av skade-piller i NFL-briefen)
- return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${mediaBadge?`<span class="badge">${mediaBadge}</span>`:""}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(x.status)}">${esc(x.status === "Confirmed by multiple sources" ? "Reported by several outlets" : x.status)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
- <h3><a href="${esc(targetUrl)}" target="_blank" rel="noopener">${highlight(x.title, q)}</a></h3><p>${highlight(x.summary, q)}</p>
- ${expertCredit(x)}<div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${x.main_source?`<a href="${esc(x.main_source.url)}" target="_blank" rel="noopener">${esc(x.main_source.name)}</a>`:"Unknown"}${x.byline&&!newsCategories(x).includes("Experter")?` · ${esc(x.byline)}`:""}</div>${(x.confirmed_by||[]).length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${(x.confirmed_by||[]).map(s=>`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.name)}</a>`).join(" · ")}</div>`:""}
- <button class="share-btn" onclick="shareStory('${esc(x.title.replace(/'/g, "\\'"))}', '${esc(targetUrl)}', this)" title="Share story">📤</button>
+ return `<div class="media"><img alt="${esc(x.entity||x.title)}"></div><div class="body"><div class="meta">${hasInjury?'<span class="badge injury">Skada</span>':''}${mediaBadge?`<span class="badge">${mediaBadge}</span>`:""}${displayCategories.slice(0,2).map(c=>`<span class="badge">${esc(c)}</span>`).join("")}<span class="badge ${statusClass(shownStatus)}">${esc(shownStatus === "Confirmed by multiple sources" ? "Reported by several outlets" : shownStatus)}</span>${isNew(x)?'<span class="badge since">New since last visit</span>':''}${isChanged(x)?'<span class="badge changed">Updated</span>':''}<span class="badge">${fmtDate(x.published_at)}</span></div>
+ <h3>${headline}</h3><p>${highlight(x.summary, q)}</p>
+ ${expertCredit(x)}<div class="sources"><div class="sourceRow"><span class="sourceLabel">Main source:</span> ${sourceLink(source)}${x.byline&&!newsCategories(x).includes("Experter")?` · ${esc(x.byline)}`:""}</div>${related.length?`<div class="sourceRow"><span class="sourceLabel">Också rapporterat av:</span> ${related.map(sourceLink).join(" · ")}</div>`:""}
+ ${targetUrl?'<button class="share-btn" type="button" title="Share story">📤</button>':""}
  <span class="share-tooltip">Kopierad!</span>
  </div></div>`;
 }
@@ -377,6 +393,8 @@ function cardHTML(x,q){
 function buildCard(x,q){
  const e=document.createElement("article");e.className="card";
  e.innerHTML=cardHTML(x,q);
+ const share=e.querySelector(".share-btn");
+ if(share)share.onclick=()=>shareStory(x.title,storyUrl((x.main_source??x.sources?.[0])?.url),share);
  setImage(e.querySelector("img"),e.querySelector(".media"),imgCandidates(x));
  return e;
 }
@@ -484,7 +502,9 @@ async function load(){
   if(!data?.updated_at||Date.parse(next.updated_at)>=Date.parse(data.updated_at))data=next;
   render();
   document.getElementById("updated").textContent="Nyheter senast hämtade: "+formatMatchStamp(data.updated_at);
-  msg.textContent=Date.now()-Date.parse(data.updated_at)>3*3600e3?"Visar senast sparade nyheter.":"Nyheter hämtade.";
+  const unavailable=data.source_health?.failed;
+  msg.textContent=Date.now()-Date.parse(data.updated_at)>3*3600e3?"Visar senast sparade nyheter."
+    : Number.isInteger(unavailable)&&unavailable>0?`Kunde inte hämta ${unavailable} nyhetskällor.`:"Nyheter hämtade.";
   const state={};(data.items||[]).forEach(x=>state[x.id]=fingerprint(x));
   setTimeout(()=>{localStorage.setItem(STATE_KEY,JSON.stringify(state));localStorage.setItem(VISIT_KEY,new Date().toISOString())},4000);
  }catch(e){msg.textContent="Could not load the latest news file. The previous content remains visible."}
