@@ -563,6 +563,21 @@ class MetaExtractor(HTMLParser):
             self.meta[key] = content
 
 
+def is_article_url(url: str) -> bool:
+    try:
+        split = urllib.parse.urlsplit(url)
+        host = (split.hostname or "").lower()
+        if split.scheme not in {"https", "http"} or not host:
+            return False
+        if host in {"googleusercontent.com", "gstatic.com"} or host.endswith((".googleusercontent.com", ".gstatic.com")):
+            return False
+        if host in {"google.com", "www.google.com", "policies.google.com", "support.google.com"}:
+            return False
+        return not re.search(r"\.(?:png|jpe?g|gif|webp|svg|ico)$", split.path, re.I)
+    except ValueError:
+        return False
+
+
 def resolve_article_url(url: str) -> str:
     if "news.google.com" not in url:
         return url
@@ -571,7 +586,7 @@ def resolve_article_url(url: str) -> str:
         with urllib.request.urlopen(request, timeout=15, context=ssl.create_default_context()) as response:
             final = response.geturl()
             if "news.google.com" not in final:
-                return final
+                return final if is_article_url(final) and "image/" not in response.headers.get("Content-Type", "").lower() else url
             page = response.read().decode("utf-8", errors="replace")
     except Exception:
         return url
@@ -580,11 +595,11 @@ def resolve_article_url(url: str) -> str:
         r'<link[^>]+rel=["\']canonical["\'][^>]+href=["\'](https?://[^"\']+)',
         r'<meta[^>]+property=["\']og:url["\'][^>]+content=["\'](https?://[^"\']+)',
         r'data-n-au=["\'](https?://[^"\']+)',
-        r'href=["\'](https?://(?!news\.google\.com|www\.google\.com|policies\.google\.com|support\.google\.com)[^"\']+)',
     ):
-        match = re.search(pattern, page, re.I)
-        if match and "news.google.com" not in match.group(1):
-            return match.group(1)
+        for match in re.finditer(pattern, page, re.I):
+            candidate = html.unescape(match.group(1))
+            if "news.google.com" not in candidate and is_article_url(candidate):
+                return candidate
     return url
 
 
@@ -1125,6 +1140,7 @@ def main() -> int:
     cutoff = NOW - dt.timedelta(days=int(config.get("max_age_days", 7)))
 
     collected: list[dict[str, Any]] = []
+    failed_feeds = 0
     for source in config["feeds"]:
         url = source["url"] if source["type"] == "rss" else google_news_url(
             source["query"],
@@ -1133,6 +1149,7 @@ def main() -> int:
         try:
             collected.extend(parse_feed(fetch(url), source, cutoff))
         except Exception as exc:
+            failed_feeds += 1
             print(f"WARN {source['name']}: {exc}")
 
     try:
@@ -1145,7 +1162,7 @@ def main() -> int:
 
     if not collected:
         print("No fresh news fetched; keeping the existing news.json unchanged.")
-        return 0
+        return 1 if failed_feeds else 0
 
     for item in collected:
         detect_entities_and_clubs(item)
@@ -1163,7 +1180,7 @@ def main() -> int:
     enrich_selected(selected)
     selected = sorted([*selected, *expert_items], key=lambda x: x["published_at"], reverse=True)
 
-    payload = {"updated_at": NOW.isoformat(), "items": selected}
+    payload = {"updated_at": NOW.isoformat(), "source_health": {"failed": failed_feeds, "total": len(config["feeds"])}, "items": selected}
     OUTPUT_PATH.write_text(
         json.dumps(payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
