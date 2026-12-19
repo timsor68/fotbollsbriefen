@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T22:08:31.073303+00:00",
+  "updated_at": "2026-12-19T05:25:46.029252+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-18T22:08:31.073303+00:00",
+      "source_updated_at": "2026-12-19T05:25:46.029252+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-18T22:08:31.073303+00:00",
+      "source_updated_at": "2026-12-19T05:25:46.029252+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-18T22:08:31.073303+00:00",
+      "source_updated_at": "2026-12-19T05:25:46.029252+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3355,7 +3355,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-18T22:08:31.073303+00:00",
+      "source_updated_at": "2026-12-19T05:25:46.029252+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3794,8 +3794,239 @@
           "away": null
         }
       ],
-      "matches": [],
-      "source_updated_at": "2026-12-18T22:08:31.073303+00:00",
+      "matches": [
+        {
+          "id": "fd-559587",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-02T16:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 512,
+            "name": "Stade Brestois 29",
+            "short_name": "Brest",
+            "crest": "https://crests.football-data.org/512.png",
+            "position": 9,
+            "points": 21,
+            "played": 14,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 516,
+            "name": "Olympique de Marseille",
+            "short_name": "Marseille",
+            "crest": "https://crests.football-data.org/516.png",
+            "position": 2,
+            "points": 27,
+            "played": 14,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-559588",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-02T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 531,
+            "name": "ES Troyes AC",
+            "short_name": "Troyes",
+            "crest": "https://crests.football-data.org/531.png",
+            "position": 14,
+            "points": 14,
+            "played": 14,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 529,
+            "name": "Stade Rennais FC 1901",
+            "short_name": "Stade Rennais",
+            "crest": "https://crests.football-data.org/529.png",
+            "position": 6,
+            "points": 23,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-559589",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-02T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 511,
+            "name": "Toulouse FC",
+            "short_name": "Toulouse",
+            "crest": "https://crests.football-data.org/511.png",
+            "position": 12,
+            "points": 18,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 532,
+            "name": "Angers SCO",
+            "short_name": "Angers SCO",
+            "crest": "https://crests.football-data.org/532.png",
+            "position": 17,
+            "points": 11,
+            "played": 14,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-559590",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-02T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 548,
+            "name": "AS Monaco FC",
+            "short_name": "Monaco",
+            "crest": "https://crests.football-data.org/548.png",
+            "position": 5,
+            "points": 23,
+            "played": 14,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "W",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 522,
+            "name": "OGC Nice",
+            "short_name": "Nice",
+            "crest": "https://crests.football-data.org/522.png",
+            "position": 11,
+            "points": 20,
+            "played": 14,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-559592",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-02T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 525,
+            "name": "FC Lorient",
+            "short_name": "Lorient",
+            "crest": "https://crests.football-data.org/525.png",
+            "position": 8,
+            "points": 22,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 519,
+            "name": "AJ Auxerre",
+            "short_name": "Auxerre",
+            "crest": "https://crests.football-data.org/519.png",
+            "position": 16,
+            "points": 13,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "D",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        }
+      ],
+      "source_updated_at": "2026-12-19T05:25:46.029252+00:00",
       "source_status": "fresh"
     }
   }
