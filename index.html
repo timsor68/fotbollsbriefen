@@ -227,6 +227,12 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
       <p id="dailyNews" role="status"></p>
       <a href="https://briefen.eu/tefa/">Slutresultat hos TEFA →</a>
     </section>
+    <details style="border:1px solid var(--border,#ccd2d8);border-radius:12px;padding:12px 16px;margin:12px 0">
+      <summary style="cursor:pointer;font-weight:700">Mitt lag</summary>
+      <p><label for="myClub">Välj ett lag i matchflödet</label><br>
+      <select id="myClub" disabled style="max-width:100%;margin-top:5px;font:inherit"></select></p>
+      <div id="myClubResult" role="status">Hämtar lag…</div>
+    </details>
     <div class="intro"><h2>Senaste nytt <span id="count" style="font-size:14px;font-weight:normal;color:var(--muted)"></span></h2><div class="updated" id="updated"></div></div>
     <div class="message" id="message" role="status"></div>
     <div class="grid" id="grid"></div>
@@ -478,8 +484,59 @@ function renderDaily(){
   .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).slice(0,3);
  document.getElementById("dailyNews").innerHTML=recent.length?"<strong>Senaste nytt i dag</strong><br>"+recent.map(s=>'<a href="'+esc(storyUrl((s.main_source??s.sources?.[0])?.url))+'">'+esc(s.title)+'</a>').join("<br>"):"";
 }
+
+const myClubKey="fotbollsbriefen-mitt-lag";
+let myClubSelected="";
+try { myClubSelected=localStorage.getItem(myClubKey)||""; } catch {}
+const myClubTags={
+ "arsenal fc":"arsenal","manchester united fc":"manchester-united","manchester city fc":"manchester-city",
+ "liverpool fc":"liverpool","chelsea fc":"chelsea","tottenham hotspur fc":"tottenham",
+ "brighton hove albion fc":"brighton","everton fc":"everton","real madrid cf":"real-madrid",
+ "fc barcelona":"barcelona","fc bayern münchen":"bayern-munich","borussia dortmund":"borussia-dortmund",
+ "paris saint germain fc":"psg"
+};
+const clubWords=value=>String(value||"").normalize("NFC").toLocaleLowerCase("sv-SE").replace(/[^\p{L}\p{N}]+/gu," ").trim();
+function myClubStories(team,items){
+ const name=clubWords(team.team_name), tag=myClubTags[name];
+ return items.filter(x=>{
+  const source=x.main_source??x.sources?.[0];
+  return storyUrl(source?.url)&&((tag&&x.club===tag)||(name.includes(" ")&&(" "+clubWords(x.title)+" ").includes(" "+name+" ")));
+ }).sort((a,b)=>(Date.parse(b.published_at)||0)-(Date.parse(a.published_at)||0)).slice(0,3);
+}
+let myClubOptions="";
+function renderMyClub(){
+ const select=document.getElementById("myClub"), result=document.getElementById("myClubResult");
+ const teams=Object.entries(matchesData?.leagues||{}).flatMap(([league,b])=>(b.table||[])
+  .filter(t=>t.team_id!=null&&t.team_name).map(t=>({id:String(t.team_id),name:t.team_name,league,b,t})));
+ const options='<option value="">Inget lag valt</option>'+Object.keys(matchesData?.leagues||{}).map(league=>{
+  const rows=teams.filter(t=>t.league===league).sort((a,b)=>a.name.localeCompare(b.name,"sv"));
+  return rows.length?'<optgroup label="'+esc(league)+'">'+rows.map(t=>'<option value="'+esc(t.id)+'">'+esc(t.name)+'</option>').join("")+'</optgroup>':"";
+ }).join("");
+ if(options!==myClubOptions){select.innerHTML=options;myClubOptions=options;}
+ select.disabled=!teams.length;
+ const chosen=teams.find(t=>t.id===myClubSelected);
+ select.value=chosen?.id||"";
+ if(!chosen){
+  result.textContent=!teams.length?(matchState==="loading"?"Hämtar lag…":"Inga laguppgifter tillgängliga just nu."):myClubSelected?"Det sparade laget finns inte i det aktuella matchflödet.":"";
+  return;
+ }
+ const next=(chosen.b.matches||[]).filter(m=>m.kickoff_confirmed&&Date.parse(m.utc_kickoff)>Date.now()&&[m.home?.id,m.away?.id].some(id=>String(id)===chosen.id)).sort((a,b)=>Date.parse(a.utc_kickoff)-Date.parse(b.utc_kickoff))[0];
+ const stale=matchState==="saved"||matchState==="saved-error"||leagueSnapshotIsOld(chosen.b);
+ const date=chosen.b.source_updated_at||matchesData.updated_at;
+ let html=next?'<p><strong>Nästa match i flödet</strong><br>'+esc(next.home.name+" – "+next.away.name+" · "+formatMatchStamp(next.utc_kickoff)+" svensk tid")+'</p>':'<p>Ingen kommande match med bekräftad tid i flödet.</p>';
+ if(stale&&Number.isFinite(Date.parse(date))) html+='<p>Visar sparade matchuppgifter från '+esc(formatMatchStamp(date))+'.</p>';
+ const stories=myClubStories(chosen.t,data.items||[]);
+ html+=stories.length?'<p><strong>'+(newsState==="saved"?"Om laget i det sparade nyhetsflödet":"Om laget i nyhetsflödet")+'</strong><br>'+stories.map(x=>{const src=x.main_source??x.sources?.[0];return '<a lang="'+esc(storyLang(x,src))+'" href="'+esc(storyUrl(src.url))+'">'+esc(x.title)+'</a>';}).join("<br>")+'</p>':(newsState==="loading"?"<p>Hämtar nyheter…</p>":newsState==="error"?"<p>Nyhetsflödet är inte tillgängligt just nu.</p>":"<p>Inga matchande rubriker i nyhetsflödet.</p>");
+ result.innerHTML=html;
+}
+document.getElementById("myClub").addEventListener("change",e=>{
+ myClubSelected=e.target.value;
+ try { if(myClubSelected) localStorage.setItem(myClubKey,myClubSelected); else localStorage.removeItem(myClubKey); } catch {}
+ renderMyClub();
+});
 function render(){
  renderDaily();
+ renderMyClub();
  const q=document.getElementById("search").value.trim().toLowerCase(),grid=document.getElementById("grid");
  grid.innerHTML="";grid.classList.remove("stacked");renderedPortraits=new Set();
 
@@ -830,6 +887,7 @@ function syncRefreshControl(){
 }
 function reportMatchState(){
  renderDaily();
+ renderMyClub();
  syncRefreshControl();
  const message={loading:"Hämtar matcher och tabeller…",ready:"Matcher och tabeller hämtade.",saved:"Visar senast sparade uppgifter.","saved-error":"Kunde inte uppdatera. Visar tidigare hämtade uppgifter.",error:"Kunde inte hämta matcher och tabeller."}[matchState];
  for(const id of ["matchesMessage","statsMessage"])document.getElementById(id).textContent=message;
