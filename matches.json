@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:15:29.973750+00:00",
+  "updated_at": "2026-12-20T12:34:18.430691+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T05:15:29.973750+00:00",
+      "source_updated_at": "2026-12-20T12:34:18.430691+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T05:15:29.973750+00:00",
+      "source_updated_at": "2026-12-20T12:34:18.430691+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -1876,34 +1876,10 @@
           "away": null
         },
         {
-          "team_id": 103,
-          "team_name": "Bologna FC 1909",
-          "crest": "https://crests.football-data.org/103.png",
-          "position": 8,
-          "points": 22,
-          "form": [
-            "W",
-            "D",
-            "D",
-            "W",
-            "L"
-          ],
-          "played": 15,
-          "won": 6,
-          "draw": 4,
-          "lost": 5,
-          "goals_for": 19,
-          "goals_against": 17,
-          "goal_difference": 2,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 102,
           "team_name": "Atalanta BC",
           "crest": "https://crests.football-data.org/102.png",
-          "position": 9,
+          "position": 8,
           "points": 22,
           "form": [
             "W",
@@ -1918,6 +1894,30 @@
           "lost": 5,
           "goals_for": 28,
           "goals_against": 27,
+          "goal_difference": 1,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
+          "team_id": 103,
+          "team_name": "Bologna FC 1909",
+          "crest": "https://crests.football-data.org/103.png",
+          "position": 9,
+          "points": 22,
+          "form": [
+            "W",
+            "D",
+            "D",
+            "W",
+            "L"
+          ],
+          "played": 16,
+          "won": 6,
+          "draw": 4,
+          "lost": 6,
+          "goals_for": 19,
+          "goals_against": 18,
           "goal_difference": 1,
           "total_teams": 20,
           "home": null,
@@ -2044,10 +2044,34 @@
           "away": null
         },
         {
+          "team_id": 99,
+          "team_name": "ACF Fiorentina",
+          "crest": "https://crests.football-data.org/99.png",
+          "position": 15,
+          "points": 15,
+          "form": [
+            "D",
+            "L",
+            "L",
+            "W",
+            "L"
+          ],
+          "played": 16,
+          "won": 4,
+          "draw": 3,
+          "lost": 9,
+          "goals_for": 21,
+          "goals_against": 31,
+          "goal_difference": -10,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 471,
           "team_name": "US Sassuolo Calcio",
           "crest": "https://crests.football-data.org/471.png",
-          "position": 15,
+          "position": 16,
           "points": 15,
           "form": [
             "L",
@@ -2071,7 +2095,7 @@
           "team_id": 5890,
           "team_name": "US Lecce",
           "crest": "https://crests.football-data.org/5890.png",
-          "position": 16,
+          "position": 17,
           "points": 13,
           "form": [
             "L",
@@ -2087,30 +2111,6 @@
           "goals_for": 15,
           "goals_against": 33,
           "goal_difference": -18,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 99,
-          "team_name": "ACF Fiorentina",
-          "crest": "https://crests.football-data.org/99.png",
-          "position": 17,
-          "points": 12,
-          "form": [
-            "D",
-            "L",
-            "L",
-            "W",
-            "L"
-          ],
-          "played": 15,
-          "won": 3,
-          "draw": 3,
-          "lost": 9,
-          "goals_for": 20,
-          "goals_against": 31,
-          "goal_difference": -11,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -2189,55 +2189,6 @@
         }
       ],
       "matches": [
-        {
-          "id": "fd-558484",
-          "league": "Serie A",
-          "utc_kickoff": "2026-12-20T11:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 16,
-          "venue": null,
-          "home": {
-            "id": 99,
-            "name": "ACF Fiorentina",
-            "short_name": "Fiorentina",
-            "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 15,
-            "form": [
-              "D",
-              "L",
-              "L",
-              "W",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 103,
-            "name": "Bologna FC 1909",
-            "short_name": "Bologna",
-            "crest": "https://crests.football-data.org/103.png",
-            "position": 8,
-            "points": 22,
-            "played": 15,
-            "form": [
-              "W",
-              "D",
-              "D",
-              "W",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
         {
           "id": "fd-558487",
           "league": "Serie A",
@@ -2328,7 +2279,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 6,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 6
+          },
           "source": "football-data.org"
         },
         {
@@ -2387,7 +2343,7 @@
             "name": "Atalanta BC",
             "short_name": "Atalanta",
             "crest": "https://crests.football-data.org/102.png",
-            "position": 9,
+            "position": 8,
             "points": 22,
             "played": 15,
             "form": [
@@ -2519,9 +2475,9 @@
             "name": "ACF Fiorentina",
             "short_name": "Fiorentina",
             "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 15,
+            "position": 15,
+            "points": 15,
+            "played": 16,
             "form": [
               "D",
               "L",
@@ -2550,9 +2506,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-558471",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-02T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 17,
+          "venue": null,
+          "home": {
+            "id": 100,
+            "name": "AS Roma",
+            "short_name": "Roma",
+            "crest": "https://crests.football-data.org/100.png",
+            "position": 4,
+            "points": 33,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 470,
+            "name": "Frosinone Calcio",
+            "short_name": "Frosinone",
+            "crest": "https://crests.football-data.org/470.png",
+            "position": 7,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T05:15:29.973750+00:00",
+      "source_updated_at": "2026-12-20T12:34:18.430691+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3135,7 +3135,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T05:15:29.973750+00:00",
+      "source_updated_at": "2026-12-20T12:34:18.430691+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3938,7 +3938,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T05:15:29.973750+00:00",
+      "source_updated_at": "2026-12-20T12:34:18.430691+00:00",
       "source_status": "fresh"
     }
   }
