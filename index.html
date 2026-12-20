@@ -220,6 +220,13 @@ footer { text-align: center; color: var(--muted); font-size: 13px; padding: 32px
 </div>
 <main>
   <div id="newsView">
+    <section aria-labelledby="dailyTitle" style="border:1px solid var(--border,#ccd2d8);border-radius:12px;padding:16px;margin:12px 0">
+      <h2 id="dailyTitle" style="margin-top:0">Dagens fotboll</h2>
+      <p id="dailyDate"></p>
+      <p id="dailyMatches" role="status">Hämtar dagens matchprogram…</p>
+      <p id="dailyNews" role="status"></p>
+      <a href="https://briefen.eu/tefa/">Slutresultat hos TEFA →</a>
+    </section>
     <div class="intro"><h2>Senaste nytt <span id="count" style="font-size:14px;font-weight:normal;color:var(--muted)"></span></h2><div class="updated" id="updated"></div></div>
     <div class="message" id="message" role="status"></div>
     <div class="grid" id="grid"></div>
@@ -450,7 +457,29 @@ function renderInjuriesGrouped(items, grid, q){
  });
 }
 
+const dailyZone="Europe/Stockholm";
+const dailyDay=new Intl.DateTimeFormat("sv-SE",{timeZone:dailyZone,year:"numeric",month:"2-digit",day:"2-digit"});
+const dailyHour=new Intl.DateTimeFormat("sv-SE",{timeZone:dailyZone,hour:"2-digit",minute:"2-digit"});
+function renderDaily(){
+ const today=dailyDay.format(new Date());
+ document.getElementById("dailyDate").textContent=new Intl.DateTimeFormat("sv-SE",{dateStyle:"full",timeZone:dailyZone}).format(new Date());
+ const rows=Object.values(matchesData?.leagues||{}).flatMap(l=>l.matches||[])
+  .filter(m=>m.kickoff_confirmed&&Number.isFinite(Date.parse(m.utc_kickoff))&&dailyDay.format(new Date(m.utc_kickoff))===today)
+  .sort((a,b)=>Date.parse(a.utc_kickoff)-Date.parse(b.utc_kickoff));
+ const match=document.getElementById("dailyMatches");
+ if(rows.length){
+  match.innerHTML="<strong>Matchprogram · svensk tid</strong><br>"+ rows.slice(0,5).map(m=>esc(dailyHour.format(new Date(m.utc_kickoff))+" · "+m.home.name+" – "+m.away.name+" · "+m.league)).join("<br>")
+   +(rows.length>5?"<br>Och "+(rows.length-5)+" till under Matcher.":"")
+   +(matchState==="ready"?"":"<br>Visar sparat matchprogram.");
+ } else {
+  match.textContent=matchState==="loading"?"Hämtar dagens matchprogram…":matchState==="ready"?"Inga matcher för i dag i briefens matchflöde.":"Inget aktuellt matchprogram tillgängligt.";
+ }
+ const recent=(data.items||[]).filter(s=>Number.isFinite(Date.parse(s.published_at))&&dailyDay.format(new Date(s.published_at))===today&&storyUrl((s.main_source??s.sources?.[0])?.url))
+  .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).slice(0,3);
+ document.getElementById("dailyNews").innerHTML=recent.length?"<strong>Senaste nytt i dag</strong><br>"+recent.map(s=>'<a href="'+esc(storyUrl((s.main_source??s.sources?.[0])?.url))+'">'+esc(s.title)+'</a>').join("<br>"):"";
+}
 function render(){
+ renderDaily();
  const q=document.getElementById("search").value.trim().toLowerCase(),grid=document.getElementById("grid");
  grid.innerHTML="";grid.classList.remove("stacked");renderedPortraits=new Set();
 
@@ -800,6 +829,7 @@ function syncRefreshControl(){
  refresh.textContent=loading?"↻ Uppdaterar…":"↻ Uppdatera";
 }
 function reportMatchState(){
+ renderDaily();
  syncRefreshControl();
  const message={loading:"Hämtar matcher och tabeller…",ready:"Matcher och tabeller hämtade.",saved:"Visar senast sparade uppgifter.","saved-error":"Kunde inte uppdatera. Visar tidigare hämtade uppgifter.",error:"Kunde inte hämta matcher och tabeller."}[matchState];
  for(const id of ["matchesMessage","statsMessage"])document.getElementById(id).textContent=message;
