@@ -1,10 +1,562 @@
 {
-  "updated_at": "2026-12-20T18:24:55.891859+00:00",
+  "updated_at": "2026-12-20T22:25:26.126916+00:00",
   "source_health": {
     "failed": 2,
     "total": 14
   },
   "items": [
+    {
+      "published_at": "2026-12-20T22:18:55+00:00",
+      "updated_at": "2026-12-20T22:18:55+00:00",
+      "title": "How La Liga, Bundesliga, Serie A and Ligue 1 stand at winter break",
+      "summary": "Read the full report at BBC Sport.",
+      "category": [
+        "La Liga",
+        "Serie A",
+        "Bundesliga",
+        "Ligue 1"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdDdDdEJxMWpUeDhBazg0QXlWS0hLSUVDQlZMUG1Fdjd3Rm4tTFhIa3A3S2w2eUthbWdqcjZGeXZ6OUtKSFNabVNwbDA2aDBOdVhzc3RXUFZNUHA3QWNDVXh3Q05DeHhi?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UdDdDdEJxMWpUeDhBazg0QXlWS0hLSUVDQlZMUG1Fdjd3Rm4tTFhIa3A3S2w2eUthbWdqcjZGeXZ6OUtKSFNabVNwbDA2aDBOdVhzc3RXUFZNUHA3QWNDVXh3Q05DeHhi?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "how-la-liga-bundesliga-serie-a-and-ligue-1-stand-at-winter-break"
+    },
+    {
+      "published_at": "2026-12-20T21:38:38+00:00",
+      "updated_at": "2026-12-20T21:38:38+00:00",
+      "title": "Everton’s Hikaru Kitagawa out of hospital after neck injury scare in WSL",
+      "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester City in the Women’s Super League. Everton later confirmed that she had been discharged with no serious problems and that the defender will be monitored by the club’s medical team over the Christmas break. The match was paused for just over 10 minutes while the Japan international received treatment on the pitch.",
+      "category": [
+        "Premier League",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "everton",
+      "image": "https://i.guim.co.uk/img/media/4676574e32bd47f56d08ad89b4b7c882f3e257a6/646_0_6456_5165/master/6456.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ce0d101a4065acf1fb43f5911752c6fe",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
+      },
+      "byline": "Tom Garry",
+      "confirmed_by": [],
+      "id": "everton-s-hikaru-kitagawa-out-of-hospital-after-neck-injury-scare-in-wsl"
+    },
+    {
+      "published_at": "2026-12-20T20:46:00+00:00",
+      "updated_at": "2026-12-20T20:46:00+00:00",
+      "title": "Frankfurt enquire about Sporting defender ahead of January window",
+      "summary": "Eintracht Frankfurt have reportedly made an approach to sign Greece international Georgios Vagiannidis on loan from Sporting CP during the January transfer window",
+      "category": [
+        "Bundesliga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/23207.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis?bn_feed_preview=1797799560.a68347747a8005ff8d4ae091d659bbc951db1348f593ae57e2300c2685494cf3"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis?bn_feed_preview=1797799560.a68347747a8005ff8d4ae091d659bbc951db1348f593ae57e2300c2685494cf3"
+      },
+      "byline": "Regan Horn",
+      "confirmed_by": [],
+      "id": "frankfurt-enquire-about-sporting-defender-ahead-of-january-window"
+    },
+    {
+      "published_at": "2026-12-20T20:40:39+00:00",
+      "updated_at": "2026-12-20T20:40:39+00:00",
+      "title": "'The team is alive' - Pochettino on Arsenal defeat",
+      "summary": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "the-team-is-alive-pochettino-on-arsenal-defeat"
+    },
+    {
+      "published_at": "2026-12-20T20:33:00+00:00",
+      "updated_at": "2026-12-20T20:33:00+00:00",
+      "title": "Mönchengladbach fast som jumbo - föll i bottenmöte",
+      "summary": "Mönchengladbach fast som jumbo - föll i bottenmöte Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlpHWGJCZWtqLXI5N3pucDBUYWgwTFN2S0dsOUppU1pOc1V6OUlZOENXNFpXdkoxUEs1WjVwei0xUU1RZHpVdFFYN2VQOEF3YnJrRkJkZENXeEgwMS1BbEs4RW5oUjVuVGxxT0UwQmI0Nm53eHdIZlIxX19NODBKaWFqZ3ozaFBqaEMtQUxVU29KZXk2eEtBZkViOXZuV3pDQVlr?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWlpHWGJCZWtqLXI5N3pucDBUYWgwTFN2S0dsOUppU1pOc1V6OUlZOENXNFpXdkoxUEs1WjVwei0xUU1RZHpVdFFYN2VQOEF3YnJrRkJkZENXeEgwMS1BbEs4RW5oUjVuVGxxT0UwQmI0Nm53eHdIZlIxX19NODBKaWFqZ3ozaFBqaEMtQUxVU29KZXk2eEtBZkViOXZuV3pDQVlr?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "m-nchengladbach-fast-som-jumbo-f-ll-i-bottenm-te"
+    },
+    {
+      "published_at": "2026-12-20T20:18:17+00:00",
+      "updated_at": "2026-12-20T20:18:17+00:00",
+      "title": "Ipswich sack manager O'Neil after just six months",
+      "summary": "Ipswich without a win in 10 matches Garcia, Pereira and Corberán among contenders Ipswich have sacked Gary O’Neil after six months in the wake of a nosedive in form that has left the relegation strugglers without a win in their past 10 games. O’Neil departs after a spell that started brightly, with Ipswich appearing to adapt quickly to life in the Premier League after returning last season by winning three of their first six games. But they have not won since a 2-1 victory over Fulham on 10 October and dropped to 19th on Sunday after a disastrous 4-0 defeat at Brighton , a fourth consecutive l",
+      "category": [
+        "Coach",
+        "Premier League"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2927/live/85424d60-fcae-11f1-83aa-1be806eb3ef7.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cx8dvz2yeprdo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/20/ipswich-gary-oneil-sacked-manager"
+        }
+      ],
+      "id": "ipswich-sack-manager-o-neil-after-just-six-months"
+    },
+    {
+      "published_at": "2026-12-20T20:15:00+00:00",
+      "updated_at": "2026-12-20T20:15:00+00:00",
+      "title": "Uppgifter: Barcelona vill värva Gvardiol",
+      "summary": "Uppgifter: Barcelona vill värva Gvardiol Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "La Liga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "barcelona",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGNWenpLOGhWckJiVF9wRGFmMjFzb2gxYjEwZG9JY2xleXlueHhBUkxoRWpLRE9EN3U4elluVWZZVW9OcVQwWjJPTk1NV2c4NF9TVFhBNlRrRGFHclliQi0zV05wMlROVWZnMFNROTNlSUx1Z1FrRUlueGFpNXczak5LTGVIREszZkp2anlmX0pqblpZMEE?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGNWenpLOGhWckJiVF9wRGFmMjFzb2gxYjEwZG9JY2xleXlueHhBUkxoRWpLRE9EN3U4elluVWZZVW9OcVQwWjJPTk1NV2c4NF9TVFhBNlRrRGFHclliQi0zV05wMlROVWZnMFNROTNlSUx1Z1FrRUlueGFpNXczak5LTGVIREszZkp2anlmX0pqblpZMEE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-barcelona-vill-v-rva-gvardiol"
+    },
+    {
+      "published_at": "2026-12-20T20:10:00+00:00",
+      "updated_at": "2026-12-20T20:10:00+00:00",
+      "title": "Rashford debate: EVERY word of Keane and Richards' heated exchange",
+      "summary": "Roy Keane and Micah Richards had a heated debate about Marcus Rashford following the Manchester United player’s performance in their 3-2 defeat to Arsenal on Sunday",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-marcus-rashford-arsenal_7438857.jpg?20261220202753&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626292/marcus-rashford-debate-every-word-of-roy-keane-and-micah-richards-heated-exchange-about-the-man-utd-player"
+      },
+      "confirmed_by": [],
+      "id": "rashford-debate-every-word-of-keane-and-richards-heated-exchange"
+    },
+    {
+      "published_at": "2026-12-20T20:09:00+00:00",
+      "updated_at": "2026-12-20T20:09:00+00:00",
+      "title": "Ipswich latest: Three candidates in running for manager's job",
+      "summary": "Ipswich transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+      "category": [
+        "Coach"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-ipswich-news-rumours_7331921.jpg?20260826153921&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13279317/ipswich-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+      },
+      "confirmed_by": [],
+      "id": "ipswich-latest-three-candidates-in-running-for-manager-s-job"
+    },
+    {
+      "published_at": "2026-12-20T20:03:21+00:00",
+      "updated_at": "2026-12-20T20:03:21+00:00",
+      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas",
+      "category": [
+        "Premier League",
+        "Bundesliga"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/2-bundesliga-topspiel-magdeburg-edge-bochum-five-goal-thriller-extend-unbeaten-run?bn_feed_preview=1797715920.e5798a2de9c2ea8d7e7c13595e319508d34fdcf31cbbd9fd12903dcec34624a0"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/2-bundesliga-topspiel-magdeburg-edge-bochum-five-goal-thriller-extend-unbeaten-run?bn_feed_preview=1797715920.e5798a2de9c2ea8d7e7c13595e319508d34fdcf31cbbd9fd12903dcec34624a0"
+        }
+      ],
+      "id": "arsenal-edge-five-goal-contest-to-leave-man-utd-bottom-at-christmas"
+    },
+    {
+      "published_at": "2026-12-20T19:55:00+00:00",
+      "updated_at": "2026-12-20T19:55:00+00:00",
+      "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
+      "summary": "Ipswich's 4-0 loss at Brighton proved to be Gary O'Neil's final game in charge as Town boss after he was sacked just hours following the defeat",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "brighton",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-diego-gomez-brighton_7438324.jpg?20261220144447&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+      },
+      "confirmed_by": [],
+      "id": "brighton-thrash-ipswich-to-increase-pressure-on-o-neil"
+    },
+    {
+      "published_at": "2026-12-20T19:50:01+00:00",
+      "updated_at": "2026-12-20T19:50:01+00:00",
+      "title": "Uppgifter: Mäenpää klar för Seinäjoen",
+      "summary": "Uppgifter: Mäenpää klar för Seinäjoen Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTk5JejlMZV9EaFNBa3Q1RGRDOVhNbUt5Z1RhbEluakZJQ2F1eUZKM2hROUZ6SVFIeTVaOFJNYmdIQWdZb2JfU2ZaOEFfWXpXZjhGSWhjXzVqdm9YR1V3dVFHZXVTd1JaUnpvYW11dXVpNDRUdHJGUWxCNTlsQ2o0RkRDLWdaOVplRmRQV05aSmwwQQ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTk5JejlMZV9EaFNBa3Q1RGRDOVhNbUt5Z1RhbEluakZJQ2F1eUZKM2hROUZ6SVFIeTVaOFJNYmdIQWdZb2JfU2ZaOEFfWXpXZjhGSWhjXzVqdm9YR1V3dVFHZXVTd1JaUnpvYW11dXVpNDRUdHJGUWxCNTlsQ2o0RkRDLWdaOVplRmRQV05aSmwwQQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-m-enp-klar-f-r-sein-joen"
+    },
+    {
+      "published_at": "2026-12-20T19:31:02+00:00",
+      "updated_at": "2026-12-20T19:31:02+00:00",
+      "title": "Manna: ‘Napoli need players 100 per cent focused’ as Rrahmani and De Bruyne absent",
+      "summary": "Napoli director Giovanni Manna won’t comment on Max Allegri’s situation, but hints at Amir Rrahmani,",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Giovanni-Manna-bench.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/manna-napoli-need-players-100-per-cent-focused/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/manna-napoli-need-players-100-per-cent-focused/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "manna-napoli-need-players-100-per-cent-focused-as-rrahmani-and-de-bruyne-absent"
+    },
+    {
+      "published_at": "2026-12-20T19:13:16+00:00",
+      "updated_at": "2026-12-20T19:13:16+00:00",
+      "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
+      "summary": "Crystal Palace suffer yet another late blow in their fight for survival, conceding a late equaliser at Sunderland and losing striker Jean-Philippe Mateta to injury",
+      "category": [
+        "Injury"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/450a/live/9aebd100-fcb2-11f1-83aa-1be806eb3ef7.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22nxnnl0eo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "another-collapse-and-a-worrying-injury-palace-rue-latest-costly-finale"
+    },
+    {
+      "published_at": "2026-12-20T18:52:30+00:00",
+      "updated_at": "2026-12-20T18:52:30+00:00",
+      "title": "Atalanta vs. Napoli: Serie A official Week 16 line-ups",
+      "summary": "Max Allegri has perhaps his last chance at Napoli with Rasmus Hojlund and Scott McTominay,",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YRnRkN2dUY1djNnNnTFRmcDYyZW9lYnlJcXI0WTlheGhNWmRmWGJzNzQ3aG5KY1FRWGhobEV4WVZGaE5OMnZNeHp2NHFHZzBpcFJMbUJhaTA3Vy16bjUzT0NJNGNDR2hSWGxiOXB5S1R4ZHVYVzl4UWRnRkF5UQ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9YRnRkN2dUY1djNnNnTFRmcDYyZW9lYnlJcXI0WTlheGhNWmRmWGJzNzQ3aG5KY1FRWGhobEV4WVZGaE5OMnZNeHp2NHFHZzBpcFJMbUJhaTA3Vy16bjUzT0NJNGNDR2hSWGxiOXB5S1R4ZHVYVzl4UWRnRkF5UQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "atalanta-vs-napoli-serie-a-official-week-16-line-ups"
+    },
+    {
+      "published_at": "2026-12-20T18:51:00+00:00",
+      "updated_at": "2026-12-20T18:51:00+00:00",
+      "title": "'Relegation WON'T happen to Man Utd' - Keane reacts to Bruno's bold statement",
+      "summary": "Manchester United captain Bruno Fernandes insists the club will not be relegated, despite sitting bottom of the Premier League. Sky Sports' Roy Keane shares his thoughts on Fernandes' statement and believes United can still turn it around",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-bruno-keane_7438748.jpg?20261220185701&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/watch/video/13626264/bruno-fernandes-insists-manchester-united-wont-go-down-roy-keane-agrees"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/watch/video/13626264/bruno-fernandes-insists-manchester-united-wont-go-down-roy-keane-agrees"
+      },
+      "confirmed_by": [],
+      "id": "relegation-won-t-happen-to-man-utd-keane-reacts-to-bruno-s-bold-statement"
+    },
+    {
+      "published_at": "2026-12-20T18:36:00+00:00",
+      "updated_at": "2026-12-20T18:36:00+00:00",
+      "title": "Schuster praises Freiburg’s resilience after dramatic victory over Stuttgart",
+      "summary": "SC Freiburg head coach Julian Schuster praised his side’s character and growing confidence after they secured a dramatic 2-1 victory over VfB Stuttgart, with Keisuke Goto scoring a stoppage-time winner to send his team into the winter break in second place",
+      "category": [
+        "Bundesliga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/22729.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/schuster-praises-freiburg-resilience-after-dramatic-victory-over-stuttgart?bn_feed_preview=1797791760.8c72b20d318b71a4206568167acd912b0e938ea21dde67375eb3da97d4c328a1"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/schuster-praises-freiburg-resilience-after-dramatic-victory-over-stuttgart?bn_feed_preview=1797791760.8c72b20d318b71a4206568167acd912b0e938ea21dde67375eb3da97d4c328a1"
+      },
+      "byline": "Regan Horn",
+      "confirmed_by": [],
+      "id": "schuster-praises-freiburg-s-resilience-after-dramatic-victory-over-stuttgart"
+    },
+    {
+      "id": "youtube-82iShHVMLu0",
+      "title": "🤯 UNITED 20TH! 😳 SIGNINGS PRIORITY, BUDGET, PLAN! BASSEY, BALDE, DE BRUYNE, MATETA, RENATO VEIGA…",
+      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
+      "published_at": "2026-12-20T18:24:50+00:00",
+      "updated_at": "2026-12-20T18:24:50+00:00",
+      "category": [
+        "Experter"
+      ],
+      "status": "Originalkälla",
+      "content_format": "video",
+      "experts": [
+        "Fabrizio Romano"
+      ],
+      "main_source": {
+        "name": "Fabrizio Romano på YouTube",
+        "url": "https://www.youtube.com/watch?v=82iShHVMLu0"
+      },
+      "sources": [
+        {
+          "name": "Fabrizio Romano på YouTube",
+          "url": "https://www.youtube.com/watch?v=82iShHVMLu0"
+        }
+      ],
+      "confirmed_by": [],
+      "language": "en"
+    },
+    {
+      "published_at": "2026-12-20T18:24:49+00:00",
+      "updated_at": "2026-12-20T18:24:49+00:00",
+      "title": "Manchester United sist i Premier League efter förlust mot Arsenal",
+      "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United were some of the greatest entertainment Sunday night TV has delivered in the UK. Who needs Antiques Roadshow or Ski Sunday (RIP) when you’re offered a variety of Palace players kicking the ball as far as they can in no particular direction? At how much will one of those nice old men with a moustache value this Jacobean armoire belonging to a middle-aged coupl",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.37/0a48df5f10e8862b4431d6da043267cefa040d5ff0c6323d2044b5bd0ddf2c8a",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
+        }
+      ],
+      "id": "manchester-united-sist-i-premier-league-efter-f-rlust-mot-arsenal"
+    },
     {
       "published_at": "2026-12-20T18:05:58+00:00",
       "updated_at": "2026-12-20T18:05:58+00:00",
@@ -33,41 +585,77 @@
       "id": "man-city-put-five-past-everton-to-keep-pressure-on-leaders-chelsea"
     },
     {
-      "published_at": "2026-12-20T18:00:04+00:00",
-      "updated_at": "2026-12-20T18:00:04+00:00",
-      "title": "'Things are just not going our way' - Frank on Sunderland draw",
-      "summary": "Crystal Palace manager Thomas Frank admits conceding another late equaliser is \"tough to take\" but insists his side will \"stand up and face\" adversity after letting a two-goal lead slip in a 2-2 draw with relegation rivals Sunderland",
+      "published_at": "2026-12-20T18:05:00+00:00",
+      "updated_at": "2026-12-20T18:05:00+00:00",
+      "title": "Uppgifter: Real Madrid överväger Rodrygo-försäljning",
+      "summary": "Read the full report at Fotbollskanalen.",
       "category": [
-        "Football"
+        "Sverige",
+        "La Liga"
       ],
-      "status": "Confirmed",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1e96/live/8d20b490-fc9a-11f1-857b-116d6e26972c.jpg",
+      "club": "real-madrid",
+      "image": "",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHRxU3VyWDdheUVNdEZhallsaFhIa2lnUWJCaUlLZEt6eDNoYkl1Yk1BMmVLRThyc1ZQZ2pqTFl4M3p0SnRxRnByVkFfT1d3MVdPRl9WU3hER1ZvZ0dOTl8zVnRwNTJWT3JRR2dzNkQ0RHEyUl95RHpNcTVrVnktNTlNbTRIV3NOQWRMV2NPdWIyMDUyOVNTZ0JCZWwyai0tVUJiQVdn?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmd99dlx3enzo?at_medium=RSS&at_campaign=rss"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNeHRxU3VyWDdheUVNdEZhallsaFhIa2lnUWJCaUlLZEt6eDNoYkl1Yk1BMmVLRThyc1ZQZ2pqTFl4M3p0SnRxRnByVkFfT1d3MVdPRl9WU3hER1ZvZ0dOTl8zVnRwNTJWT3JRR2dzNkQ0RHEyUl95RHpNcTVrVnktNTlNbTRIV3NOQWRMV2NPdWIyMDUyOVNTZ0JCZWwyai0tVUJiQVdn?oc=5"
       },
       "confirmed_by": [],
-      "id": "things-are-just-not-going-our-way-frank-on-sunderland-draw"
+      "id": "uppgifter-real-madrid-verv-ger-rodrygo-f-rs-ljning"
     },
     {
-      "published_at": "2026-12-20T17:53:00+00:00",
-      "updated_at": "2026-12-20T17:53:00+00:00",
-      "title": "Uppgifter: Roma trycker på för Gittens-värvning",
-      "summary": "Uppgifter: Roma trycker på för Gittens-värvning Fotbollskanalen",
+      "published_at": "2026-12-20T18:00:00+00:00",
+      "updated_at": "2026-12-20T18:00:00+00:00",
+      "title": "Sutton: Rangers the team to beat in title race",
+      "summary": "Albeit nobody was willing to admit it, this was the result that ends Hearts’ hopes of ending a four-decade wait for a non‑Old Firm side to be crowned champions of Scotland. Derek McInnes is presiding over a relentless, powerful Rangers side who are now the legitimate favourites for the title. Similarities between this Rangers team and the Hearts side that McInnes guided to within minutes of the championship in May are obvious.",
       "category": [
-        "Sverige",
+        "Football"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-rangers-ryan-naderi_7438672.jpg?20261220175720&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
+        }
+      ],
+      "id": "sutton-rangers-the-team-to-beat-in-title-race"
+    },
+    {
+      "published_at": "2026-12-20T17:58:08+00:00",
+      "updated_at": "2026-12-20T17:58:08+00:00",
+      "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
+      "summary": "Sunday’s reports claim that Milan are considering a January move for Napoli centre-back Amir Rrahmani",
+      "category": [
         "Serie A",
-        "Transfer"
+        "Injury"
       ],
       "status": "Reported",
       "entity": "",
@@ -76,44 +664,17 @@
       "image": "",
       "sources": [
         {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmdULVZDeDRvby1hbG4zeWFEUDlvdlJXbHNheWVianFad0ZEYmRQclNpVG1hNExUb0IzbC1BWG53cG9KOTlOS3hUZXZoVWdZTllQTVNQZ0RZVmVzQ3JneDhRZ2tYV280YkZWTGxJQ0syWE9xZkhXVUgzNTlZTzZPNUFrcmhMb19IeVBTM0ZoQWcyQlF1NTQ4S0oxVGthMFE?oc=5"
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSVFINEVWNnNyM003SVZpS1RVaElDcGEzR21kRXAwUmlzNDJfX2pVQkhxNTd6QnZQYkNIY1RKZFVPSDFiVFdJRTd6QVhXaGdVeEZ2Vnp0Zkp1bWZMSU40MDNZMzd0LU0tVlFvX1hGS2M1VlVBNzdvZlQ2d0pTdmY4UdIBhgFBVV95cUxPMk1DTzN1MXd2aHlrRGdYY2pfZEgzR1paOVJqRlJESnhLRkFIei1qY3FmTXpuU3JEYmlzUW42Y2xJZzdnUkNpWmlTOUZlcERtUDdscm9jNEc2UzlDbzZ0V3FpSEFmbDdLblpveVB3YXFSUWhieWlMRmlBODZNdE5yV1JLUVktUQ?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmdULVZDeDRvby1hbG4zeWFEUDlvdlJXbHNheWVianFad0ZEYmRQclNpVG1hNExUb0IzbC1BWG53cG9KOTlOS3hUZXZoVWdZTllQTVNQZ0RZVmVzQ3JneDhRZ2tYV280YkZWTGxJQ0syWE9xZkhXVUgzNTlZTzZPNUFrcmhMb19IeVBTM0ZoQWcyQlF1NTQ4S0oxVGthMFE?oc=5"
+        "name": "Football Italia",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSVFINEVWNnNyM003SVZpS1RVaElDcGEzR21kRXAwUmlzNDJfX2pVQkhxNTd6QnZQYkNIY1RKZFVPSDFiVFdJRTd6QVhXaGdVeEZ2Vnp0Zkp1bWZMSU40MDNZMzd0LU0tVlFvX1hGS2M1VlVBNzdvZlQ2d0pTdmY4UdIBhgFBVV95cUxPMk1DTzN1MXd2aHlrRGdYY2pfZEgzR1paOVJqRlJESnhLRkFIei1qY3FmTXpuU3JEYmlzUW42Y2xJZzdnUkNpWmlTOUZlcERtUDdscm9jNEc2UzlDbzZ0V3FpSEFmbDdLblpveVB3YXFSUWhieWlMRmlBODZNdE5yV1JLUVktUQ?oc=5"
       },
       "confirmed_by": [],
-      "id": "uppgifter-roma-trycker-p-f-r-gittens-v-rvning"
-    },
-    {
-      "published_at": "2026-12-20T17:50:12+00:00",
-      "updated_at": "2026-12-20T17:50:12+00:00",
-      "title": "'Proud that we kept believing' - Le Bris on late Palace draw",
-      "summary": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/0214/live/70ac61d0-fc98-11f1-83aa-1be806eb3ef7.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "proud-that-we-kept-believing-le-bris-on-late-palace-draw"
+      "id": "milan-eyeing-napoli-s-rrahmani-and-three-other-targets-after-gila-injury"
     },
     {
       "published_at": "2026-12-20T17:50:00+00:00",
@@ -142,89 +703,6 @@
       "byline": "Regan Horn",
       "confirmed_by": [],
       "id": "hoene-and-mittelst-dt-left-frustrated-after-stuttgart-s-late-defeat-to-freiburg"
-    },
-    {
-      "published_at": "2026-12-20T17:47:00+00:00",
-      "updated_at": "2026-12-20T17:47:00+00:00",
-      "title": "Bruno silences the Emirates with his second goal of the game",
-      "summary": "Bruno Fernandes silences the Emirates with his second goal of the game in Arsenal vs Manchester United",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-bruno-man-utd_7438655.jpg?20261220174542&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13626229/goal-b-fernandes-52-arsenal-3-2-manchester-utd"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/watch/video/13626229/goal-b-fernandes-52-arsenal-3-2-manchester-utd"
-      },
-      "confirmed_by": [],
-      "id": "bruno-silences-the-emirates-with-his-second-goal-of-the-game"
-    },
-    {
-      "published_at": "2026-12-20T17:43:33+00:00",
-      "updated_at": "2026-12-20T17:43:33+00:00",
-      "title": "Milan eyeing Napoli’s Rrahmani and three other targets after Gila injury",
-      "summary": "Como midfielder Maxence Caqueret has been dealing with death threats after apologising to Milan defender",
-      "category": [
-        "Serie A",
-        "Injury"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/ssc-napoli-v-ac-milan-serie-a-20.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/milan-eyeing-napolis-rrahmani-and-three-others/"
-      },
-      "byline": "Peter Young",
-      "confirmed_by": [],
-      "id": "milan-eyeing-napoli-s-rrahmani-and-three-other-targets-after-gila-injury"
-    },
-    {
-      "published_at": "2026-12-20T17:42:00+00:00",
-      "updated_at": "2026-12-20T17:42:00+00:00",
-      "title": "Havertz finally scores against Man Utd in mad start to second half",
-      "summary": "Kai Havertz finally gets his first goal against Manchester United",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-arsenal_7438654.jpg?20261220174444&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13626225/goal-k-havertz-49-arsenal-3-1-manchester-utd"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/watch/video/13626225/goal-k-havertz-49-arsenal-3-1-manchester-utd"
-      },
-      "confirmed_by": [],
-      "id": "havertz-finally-scores-against-man-utd-in-mad-start-to-second-half"
     },
     {
       "published_at": "2026-12-20T17:34:00+00:00",
@@ -281,35 +759,6 @@
       "byline": "Editorial",
       "confirmed_by": [],
       "id": "the-guardian-view-on-gianni-infantino-s-re-election-campaign-football-deserves-better-but-"
-    },
-    {
-      "published_at": "2026-12-20T17:21:13+00:00",
-      "updated_at": "2026-12-20T17:21:13+00:00",
-      "title": "Everton’s Hikaru Kitagawa taken to hospital for tests on neck injury in WSL",
-      "summary": "Match against Manchester City paused for 10 minutes Manchester United’s unbeaten run ends against Spurs Hikaru Kitagawa was taken to hospital for further tests on a neck injury sustained during the second half of Everton’s 5-1 defeat at Manchester City in the Women’s Super League. The match was paused for just over 10 minutes while the Japan defender received treatment on the pitch. “Unfortunately she’s suffered a neck injury or an injury around that area,” Everton’s head coach, Scott Phelan, told the club’s media channels.",
-      "category": [
-        "Premier League",
-        "Injury"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "everton",
-      "image": "https://i.guim.co.uk/img/media/4676574e32bd47f56d08ad89b4b7c882f3e257a6/646_0_6456_5165/master/6456.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ce0d101a4065acf1fb43f5911752c6fe",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/20/everton-manchester-city-tottenham-united-arsenal-wsl"
-      },
-      "byline": "Tom Garry",
-      "confirmed_by": [],
-      "id": "everton-s-hikaru-kitagawa-taken-to-hospital-for-tests-on-neck-injury-in-wsl"
     },
     {
       "published_at": "2026-12-20T17:16:00+00:00",
@@ -369,33 +818,6 @@
       "id": "h-r-utg-r-carl-starfelt-skadad-sl-pper-in-m-l-sekunder-senare"
     },
     {
-      "published_at": "2026-12-20T16:56:00+00:00",
-      "updated_at": "2026-12-20T16:56:00+00:00",
-      "title": "Officiellt: Kristiansson tar över Värnamo",
-      "summary": "Officiellt: Kristiansson tar över Värnamo Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWppdXl2N2YxRU5WUll2N21iTXZDeGlheTUwMk1EWVA2ZFlIbWUxVmlCSGxmODlSY2JQd2ZPdlY1S1g1aEVrZm5UNHNlRkJldXZtdkZ0Ql9KVkl6SnZuZFdlOHNSX1pJbE01U0FmckttUE50cXFBMjlQMUhtUXBBUFFiNFA0MG1uVTRzTzRrNWJJNlhLTUE?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOcWppdXl2N2YxRU5WUll2N21iTXZDeGlheTUwMk1EWVA2ZFlIbWUxVmlCSGxmODlSY2JQd2ZPdlY1S1g1aEVrZm5UNHNlRkJldXZtdkZ0Ql9KVkl6SnZuZFdlOHNSX1pJbE01U0FmckttUE50cXFBMjlQMUhtUXBBUFFiNFA0MG1uVTRzTzRrNWJJNlhLTUE?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "officiellt-kristiansson-tar-ver-v-rnamo"
-    },
-    {
       "published_at": "2026-12-20T16:44:51+00:00",
       "updated_at": "2026-12-20T16:44:51+00:00",
       "title": "Milan confirm successful Gila surgery as Inter send well wishes",
@@ -422,42 +844,6 @@
       "byline": "Peter Young",
       "confirmed_by": [],
       "id": "milan-confirm-successful-gila-surgery-as-inter-send-well-wishes"
-    },
-    {
-      "published_at": "2026-12-20T16:37:22+00:00",
-      "updated_at": "2026-12-20T16:37:22+00:00",
-      "title": "Rangers thump Hearts at home to render title race a strictly Glasgow affair",
-      "summary": "It is to the credit of Rangers that this all felt rather routine. Hearts arrived in Glasgow with hopes of involvement in a three-way title tussle for a second season in succession but left comprehensively beaten. Rangers maintain their position at the summit of Scotland’s Premiership with Hearts, now 10 adrift, surely out of contention.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-rangers-ryan-naderi_7438672.jpg?20261220175720&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13626222/rangers-are-the-team-to-beat-in-scottish-premiership-title-race-says-chris-sutton"
-      },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/20/rangers-hearts-scottish-premiership-match-report"
-        }
-      ],
-      "id": "rangers-thump-hearts-at-home-to-render-title-race-a-strictly-glasgow-affair"
     },
     {
       "published_at": "2026-12-20T16:29:19+00:00",
@@ -518,7 +904,7 @@
       "published_at": "2026-12-20T16:18:12+00:00",
       "updated_at": "2026-12-20T16:18:12+00:00",
       "title": "Sunderland snatch last-gasp draw as Palace edge off bottom despite squandering lead",
-      "summary": "It is only a matter of weeks ago that everything seemed to be going wrong for Kevin Danso. Sunderland’s central defensive summer signing from Tottenham was responsible for a series of goal conceding errors and even his manager, Régis Le Bris, admitted that he had a severe case of fractured confidence. Here, though, Danso moved into a different world.",
+      "summary": "It is only a matter of weeks ago that everything seemed to be going wrong for Kevin Danso. Sunderland’s central defensive summer signing from Tottenham was responsible for a series of goal-conceding errors and even his manager, Régis Le Bris, admitted that he had a severe case of fractured confidence. Here, though, Danso moved into a different world.",
       "category": [
         "Football"
       ],
@@ -526,8 +912,12 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-kevin-danso-sunderland_7438483.jpg?20261220160218&outputformat=webp",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d967/live/91664720-fc92-11f1-857b-116d6e26972c.jpg",
       "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss"
+        },
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603"
@@ -539,10 +929,14 @@
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603"
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cr4gn88p23xno?at_medium=RSS&at_campaign=rss"
       },
       "confirmed_by": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/sunderland-vs-crystal-palace/report/559603"
+        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/20/sunderland-crystal-palace-premier-league-match-report"
@@ -551,46 +945,38 @@
       "id": "sunderland-snatch-last-gasp-draw-as-palace-edge-off-bottom-despite-squandering-lead"
     },
     {
-      "published_at": "2026-12-20T16:00:00+00:00",
-      "updated_at": "2026-12-20T16:00:00+00:00",
-      "title": "Brighton thrash Ipswich to increase pressure on O'Neil",
-      "summary": "Earlier this week, Ipswich’s chief executive Mark Ashton was given the opportunity to offer public support to the club’s besieged manager, Gary O’Neil. His choice of words – “We’re not afraid to make difficult decisions when we need to” – were widely interpreted as doing the precise opposite, seemingly laying the foundations for O’Neil’s imminent departure. It was immediately after Diego Gómez scored the second of Brighton’s four unanswered goals that Ipswich’s travelling supporters chose to make their feelings known on a truly dismal Sunday outing.",
+      "published_at": "2026-12-20T16:12:41+00:00",
+      "updated_at": "2026-12-20T16:12:41+00:00",
+      "title": "Ndoye and Delap on target as Nottingham Forest hold on to defeat Everton",
+      "summary": "For David Moyes, a 500th Premier League match in charge of Everton ended in exasperation. Defeat at Nottingham Forest extended an alarming run to six league matches without a win and Everton’s manager could only drag his fingers down his cheeks when, in the final minute of normal time, Thierno Barry failed to feast on the rebound of a powerful Tyrique George effort. By that point, Forest were clinging on and Everton trying to make up for lost time.",
       "category": [
-        "Football"
+        "Premier League"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "brighton",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-diego-gomez-brighton_7438324.jpg?20261220144447&outputformat=webp",
+      "club": "everton",
+      "image": "https://i.guim.co.uk/img/media/62304a46ad355ac06288f59744750ade7113d161/406_111_2807_2245/master/2807.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=bed69ad13e2e3c905c7042fc36ecadc3",
       "sources": [
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
-        },
-        {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report"
+          "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/brighton-and-hove-albion-vs-ipswich-town/report/559597"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/20/nottingham-forest-everton-premier-league-match-report"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/20/brighton-ipswich-premier-league-match-report"
-        }
-      ],
-      "id": "brighton-thrash-ipswich-to-increase-pressure-on-o-neil"
+      "byline": "Ben Fisher at the City Ground",
+      "confirmed_by": [],
+      "id": "ndoye-and-delap-on-target-as-nottingham-forest-hold-on-to-defeat-everton"
     },
     {
       "published_at": "2026-12-20T15:37:00+00:00",
       "updated_at": "2026-12-20T15:37:00+00:00",
       "title": "Confirmed lineups: 1. FC Union Berlin vs. TSG Hoffenheim",
-      "summary": "Here are the confirmed starting XIs for this evening’s Bundesliga clash between Union Berlin and Hoffenheim at the Stadion An der Alten Försterei",
+      "summary": "Union Berlin captain Christopher Trimmel admitted that his milestone appearance was overshadowed by the team’s disappointing performance after they suffered a heavy 5-1 defeat to Hoffenheim on Sunday",
       "category": [
         "Bundesliga"
       ],
@@ -613,6 +999,34 @@
       "byline": "Regan Horn",
       "confirmed_by": [],
       "id": "confirmed-lineups-1-fc-union-berlin-vs-tsg-hoffenheim"
+    },
+    {
+      "published_at": "2026-12-20T15:15:00+00:00",
+      "updated_at": "2026-12-20T15:15:00+00:00",
+      "title": "Starfelt tillbaka i elvan - skadade sig igen",
+      "summary": "Starfelt tillbaka i elvan - skadade sig igen Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkFDNlFoTzI1NkpYRVBqaG14ajBHRGQzQkZPTlVMOHRqY3pLYTFCa0g0c2ZicXh2M0x4bkVmNXh6OEl0ZXkwN242c0FERm0tSUlkNHNhWnU4NXNiSF9zN0ZvM1FXTWEzYzdIWDU3X0VfU2w4VHBSUjRwdkhiUnlUUkZuZjNGbV8tdk53UnlpTGdBQ21KellIeA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkFDNlFoTzI1NkpYRVBqaG14ajBHRGQzQkZPTlVMOHRqY3pLYTFCa0g0c2ZicXh2M0x4bkVmNXh6OEl0ZXkwN242c0FERm0tSUlkNHNhWnU4NXNiSF9zN0ZvM1FXTWEzYzdIWDU3X0VfU2w4VHBSUjRwdkhiUnlUUkZuZjNGbV8tdk53UnlpTGdBQ21KellIeA?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "starfelt-tillbaka-i-elvan-skadade-sig-igen"
     },
     {
       "published_at": "2026-12-20T15:03:39+00:00",
@@ -670,33 +1084,6 @@
       "language": "en"
     },
     {
-      "published_at": "2026-12-20T14:46:00+00:00",
-      "updated_at": "2026-12-20T14:46:00+00:00",
-      "title": "Starfelts första ligaminuter - på tre månader",
-      "summary": "Starfelts första ligaminuter - på tre månader Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkFDNlFoTzI1NkpYRVBqaG14ajBHRGQzQkZPTlVMOHRqY3pLYTFCa0g0c2ZicXh2M0x4bkVmNXh6OEl0ZXkwN242c0FERm0tSUlkNHNhWnU4NXNiSF9zN0ZvM1FXTWEzYzdIWDU3X0VfU2w4VHBSUjRwdkhiUnlUUkZuZjNGbV8tdk53UnlpTGdBQ21KellIeA?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQNkFDNlFoTzI1NkpYRVBqaG14ajBHRGQzQkZPTlVMOHRqY3pLYTFCa0g0c2ZicXh2M0x4bkVmNXh6OEl0ZXkwN242c0FERm0tSUlkNHNhWnU4NXNiSF9zN0ZvM1FXTWEzYzdIWDU3X0VfU2w4VHBSUjRwdkhiUnlUUkZuZjNGbV8tdk53UnlpTGdBQ21KellIeA?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "starfelts-f-rsta-ligaminuter-p-tre-m-nader"
-    },
-    {
       "published_at": "2026-12-20T14:40:00+00:00",
       "updated_at": "2026-12-20T14:40:00+00:00",
       "title": "Bayern reportedly set to join race for Bournemouth striker Kroupi",
@@ -751,33 +1138,6 @@
       "byline": "Susy Campanale",
       "confirmed_by": [],
       "id": "fiorentina-fans-stage-angry-protest-after-3-1-defeat"
-    },
-    {
-      "published_at": "2026-12-20T13:50:00+00:00",
-      "updated_at": "2026-12-20T13:50:00+00:00",
-      "title": "Duran stars as Celtic cruise to win at Aberdeen",
-      "summary": "In-form Camilo Duran struck again as Celtic won 3-0 at Aberdeen to keep the pressure on Rangers in the race for the Scottish Premiership title",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-celtic-aberdeen-camilo_7438159.jpg?20261220123829&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/aberdeen-vs-celtic/report/558441"
-      },
-      "confirmed_by": [],
-      "id": "duran-stars-as-celtic-cruise-to-win-at-aberdeen"
     },
     {
       "published_at": "2026-12-20T13:45:16+00:00",
@@ -867,7 +1227,7 @@
       "published_at": "2026-12-20T13:25:39+00:00",
       "updated_at": "2026-12-20T13:25:39+00:00",
       "title": "Juventus eye move for Atalanta left-back Bernasconi",
-      "summary": "Juventus have identified Atalanta’s Lorenzo Bernasconi as a potential January target as they look to",
+      "summary": "Read the full report at Football Italia.",
       "category": [
         "Serie A",
         "Transfer"
@@ -890,6 +1250,34 @@
       },
       "confirmed_by": [],
       "id": "juventus-eye-move-for-atalanta-left-back-bernasconi"
+    },
+    {
+      "published_at": "2026-12-20T13:25:00+00:00",
+      "updated_at": "2026-12-20T13:25:00+00:00",
+      "title": "Uppgifter: Bayern München prioriterar Rio Ngumoha",
+      "summary": "Uppgifter: Bayern München överväger Havertz-bud Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Bundesliga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "bayern-munich",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXNiS0t5WVFXZk1UU3JuRTBlbGZRTUI3U3VCWFBfcHBzb2RLcjFiSWE2cE9wNFNsNGtQR1F2UEUycTJCNFRNSGdYaXNkZFRmYklLRFhsdVRoUVkydGZyZnJ0N1RSMVdpbjE2Rk9jbndYTmdCT3M3U2VkRWdoVnoyVVE4V2IzZE5CYUp5d3VSZUhidnE1X2ZaSGRSUVQ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOXNiS0t5WVFXZk1UU3JuRTBlbGZRTUI3U3VCWFBfcHBzb2RLcjFiSWE2cE9wNFNsNGtQR1F2UEUycTJCNFRNSGdYaXNkZFRmYklLRFhsdVRoUVkydGZyZnJ0N1RSMVdpbjE2Rk9jbndYTmdCT3M3U2VkRWdoVnoyVVE4V2IzZE5CYUp5d3VSZUhidnE1X2ZaSGRSUVQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-bayern-m-nchen-prioriterar-rio-ngumoha"
     },
     {
       "id": "youtube-VRCWuvmzyGc",
@@ -917,91 +1305,6 @@
       ],
       "confirmed_by": [],
       "language": "en"
-    },
-    {
-      "published_at": "2026-12-20T12:50:00+00:00",
-      "updated_at": "2026-12-20T12:50:00+00:00",
-      "title": "RB Leipzig open talks over potential transfer of Ryan Augusto",
-      "summary": "RB Leipzig have reportedly opened discussions over a potential move for Brazilian right-back Ryan Augusto, with the Bundesliga side identifying the teenager as a concrete transfer target ahead of the summer window",
-      "category": [
-        "Bundesliga",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://bulinews.com/i/1280/23194.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/leipzig-open-talks-over-potential-transfer-ryan-augusto?bn_feed_preview=1797771000.f86a7efe425cd0f7169be7a7b94d892011b84ecf81741bd9404ea3f64fa25e11"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/leipzig-open-talks-over-potential-transfer-ryan-augusto?bn_feed_preview=1797771000.f86a7efe425cd0f7169be7a7b94d892011b84ecf81741bd9404ea3f64fa25e11"
-      },
-      "byline": "Regan Horn",
-      "confirmed_by": [],
-      "id": "rb-leipzig-open-talks-over-potential-transfer-of-ryan-augusto"
-    },
-    {
-      "published_at": "2026-12-20T12:14:35+00:00",
-      "updated_at": "2026-12-20T12:14:35+00:00",
-      "title": "Uppgifter: AIK har erbjudit Thelin kontrakt",
-      "summary": "Uppgifter: AIK har erbjudit Thelin kontrakt Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGU3c1pLSVY0WWwyUTBkS3dNT3J1bU8zOVJscTBGQ2o1Smg3TXExWW1EYjRsUEhmTGtXN01TUzZEZTRYdE9kNkFUdUZHRkdnSXZfQ3RRSXFTcTdybS1nalBGd1NRUWdrZjJ1ZzF4Vkx1LXp0NEpyallRQ2Y2dW01NEY2dkJSMTBVeTFocFk3dEswRXZiRE5CcmlR?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGU3c1pLSVY0WWwyUTBkS3dNT3J1bU8zOVJscTBGQ2o1Smg3TXExWW1EYjRsUEhmTGtXN01TUzZEZTRYdE9kNkFUdUZHRkdnSXZfQ3RRSXFTcTdybS1nalBGd1NRUWdrZjJ1ZzF4Vkx1LXp0NEpyallRQ2Y2dW01NEY2dkJSMTBVeTFocFk3dEswRXZiRE5CcmlR?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-aik-har-erbjudit-thelin-kontrakt"
-    },
-    {
-      "published_at": "2026-12-20T11:57:00+00:00",
-      "updated_at": "2026-12-20T11:57:00+00:00",
-      "title": "Bayern ready to target Liverpool youngster Rio Ngumoha",
-      "summary": "FC Bayern are reportedly ready to swoop for the highly-rated Rio Ngumoha, should his contract negotiations with Liverpool fall through",
-      "category": [
-        "Premier League",
-        "Bundesliga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "https://bulinews.com/i/1280/21988.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/bayern-munich-ready-target-liverpool-youngster-rio-ngumoha?bn_feed_preview=1797767820.99ce8112286d801a0c5ae0852cc1156660badb3119ed9f8701e948b797d1c076"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/bayern-munich-ready-target-liverpool-youngster-rio-ngumoha?bn_feed_preview=1797767820.99ce8112286d801a0c5ae0852cc1156660badb3119ed9f8701e948b797d1c076"
-      },
-      "byline": "Regan Horn",
-      "confirmed_by": [],
-      "id": "bayern-ready-to-target-liverpool-youngster-rio-ngumoha"
     },
     {
       "published_at": "2026-12-20T11:54:00+00:00",
@@ -1033,37 +1336,37 @@
       "id": "mainz-star-reveals-he-rejected-poland-approach-as-he-eyes-germany-call-up-under-klopp"
     },
     {
-      "published_at": "2026-12-20T11:02:58+00:00",
-      "updated_at": "2026-12-20T11:02:58+00:00",
-      "title": "Cleverley leaves Plymouth to take over at Rosenborg",
-      "summary": "Tom Cleverley leaves his role as head coach at League One side Plymouth Argyle to take over Norwegian club Rosenborg",
+      "published_at": "2026-12-20T11:45:00+00:00",
+      "updated_at": "2026-12-20T11:45:00+00:00",
+      "title": "Uppgifter: AIK har erbjudit Thelin kontrakt",
+      "summary": "Uppgifter: AIK har erbjudit Thelin kontrakt Fotbollskanalen",
       "category": [
-        "Football"
+        "Sverige"
       ],
-      "status": "Confirmed",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/16a2/live/60fd8af0-fbb4-11f1-9e45-9b61e08bd868.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGU3c1pLSVY0WWwyUTBkS3dNT3J1bU8zOVJscTBGQ2o1Smg3TXExWW1EYjRsUEhmTGtXN01TUzZEZTRYdE9kNkFUdUZHRkdnSXZfQ3RRSXFTcTdybS1nalBGd1NRUWdrZjJ1ZzF4Vkx1LXp0NEpyallRQ2Y2dW01NEY2dkJSMTBVeTFocFk3dEswRXZiRE5CcmlR?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cw8dvd0yj970o?at_medium=RSS&at_campaign=rss"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQeGU3c1pLSVY0WWwyUTBkS3dNT3J1bU8zOVJscTBGQ2o1Smg3TXExWW1EYjRsUEhmTGtXN01TUzZEZTRYdE9kNkFUdUZHRkdnSXZfQ3RRSXFTcTdybS1nalBGd1NRUWdrZjJ1ZzF4Vkx1LXp0NEpyallRQ2Y2dW01NEY2dkJSMTBVeTFocFk3dEswRXZiRE5CcmlR?oc=5"
       },
       "confirmed_by": [],
-      "id": "cleverley-leaves-plymouth-to-take-over-at-rosenborg"
+      "id": "uppgifter-aik-har-erbjudit-thelin-kontrakt"
     },
     {
       "published_at": "2026-12-20T10:34:19+00:00",
       "updated_at": "2026-12-20T10:34:19+00:00",
       "title": "Serie A official line-ups: Fiorentina vs. Bologna",
-      "summary": "Pedro Gonçalves and Wilfried Gnonto start either side of Mateo Pellegrino for Fiorentina, with no",
+      "summary": "Fiorentina crumbled after Mateo Pellegrino’s opener and a Christ Inao Oulai red card, as Bologna",
       "category": [
         "Serie A"
       ],
@@ -1085,35 +1388,6 @@
       },
       "confirmed_by": [],
       "id": "serie-a-official-line-ups-fiorentina-vs-bologna"
-    },
-    {
-      "published_at": "2026-12-20T09:40:00+00:00",
-      "updated_at": "2026-12-20T09:40:00+00:00",
-      "title": "Milan coach Amorim reveals what has changed since he left Man Utd",
-      "summary": "Rúben Amorim believes his difficult spell at Manchester United has made him a better coach,",
-      "category": [
-        "Serie A",
-        "Coach"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Amorim-sad.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/milan-coach-amorim-reveals-what-has-changed/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/milan-coach-amorim-reveals-what-has-changed/"
-      },
-      "byline": "Sam Wilson",
-      "confirmed_by": [],
-      "id": "milan-coach-amorim-reveals-what-has-changed-since-he-left-man-utd"
     },
     {
       "published_at": "2026-12-20T08:10:00+00:00",
@@ -1175,33 +1449,6 @@
       "id": "how-the-guardian-ranked-the-100-best-male-footballers-in-the-world-2026"
     },
     {
-      "published_at": "2026-12-20T07:45:20+00:00",
-      "updated_at": "2026-12-20T07:45:20+00:00",
-      "title": "Why Real Madrid are thriving in Europe but stumbling in La Liga",
-      "summary": "Real Madrid have enjoyed a perfect Champions League run this season, but are misfiring in La Liga. BBC Sport looks at why they appear like two different sides",
-      "category": [
-        "La Liga"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/5a92/live/2961ca70-fbf5-11f1-ab31-c5e803a2e951.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/crq5v57611yzo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "why-real-madrid-are-thriving-in-europe-but-stumbling-in-la-liga"
-    },
-    {
       "published_at": "2026-12-20T07:43:20+00:00",
       "updated_at": "2026-12-20T07:43:20+00:00",
       "title": "Vilt firande i Ungern – efter målvakten Peter Szappanos kvittering",
@@ -1227,88 +1474,6 @@
       },
       "confirmed_by": [],
       "id": "vilt-firande-i-ungern-efter-m-lvakten-peter-szappanos-kvittering"
-    },
-    {
-      "id": "youtube-xfyy96Fe8Tg",
-      "title": "RIO BOMBA TRUTH! RICHARLISON & RAUM BIDS! THAT UNITED DREAM?! LEAVING IN 2027! GIGIO & KOFANE…",
-      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
-      "published_at": "2026-12-20T01:42:40+00:00",
-      "updated_at": "2026-12-20T01:42:40+00:00",
-      "category": [
-        "Experter"
-      ],
-      "status": "Originalkälla",
-      "content_format": "video",
-      "experts": [
-        "Fabrizio Romano"
-      ],
-      "main_source": {
-        "name": "Fabrizio Romano på YouTube",
-        "url": "https://www.youtube.com/watch?v=xfyy96Fe8Tg"
-      },
-      "sources": [
-        {
-          "name": "Fabrizio Romano på YouTube",
-          "url": "https://www.youtube.com/watch?v=xfyy96Fe8Tg"
-        }
-      ],
-      "confirmed_by": [],
-      "language": "en"
-    },
-    {
-      "published_at": "2026-12-19T22:44:58+00:00",
-      "updated_at": "2026-12-19T22:44:58+00:00",
-      "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
-      "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "thief-of-our-own-wallets-again-reedijk-bemoans-hibs-collapse"
-    },
-    {
-      "published_at": "2026-12-19T22:30:48+00:00",
-      "updated_at": "2026-12-19T22:30:48+00:00",
-      "title": "‘I am very grateful’: no seven-year itch for Arsenal’s milestone man Mikel Arteta",
-      "summary": "Sunday against Manchester United will be exactly seven years since he arrived, but the Basque still has plenty left in the tank Over the past couple of years, Mikel Arteta has developed an early-morning habit to help provide some clarity before his day begins. “Today I woke up at 5.30am, no alarm. I was fresh,” says the Arsenal manager on the eve of his seventh anniversary in charge.",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "mikel-arteta",
-      "entity_type": "coaches",
-      "club": "arsenal",
-      "image": "https://i.guim.co.uk/img/media/bfdd5bc96169cf55e2ea429a99f15e3883481fb1/417_0_4170_3336/master/4170.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e2e70afc1b3c9df442c645b9adcfc435",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/19/mikel-arteta-arsenal-seven-years"
-      },
-      "byline": "Ed Aarons",
-      "confirmed_by": [],
-      "id": "i-am-very-grateful-no-seven-year-itch-for-arsenal-s-milestone-man-mikel-arteta"
     },
     {
       "published_at": "2026-12-19T22:05:07+00:00",
@@ -1346,16 +1511,12 @@
       "category": [
         "Premier League"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "liverpool",
-      "image": "https://static.files.bbci.co.uk/core/website/assets/static/sport/images/metadata/poster-1024x576.146fae5646.png",
+      "image": "https://i.guim.co.uk/img/media/970c14047b5e5cce5cb68f41e2539f3d2a41a155/264_0_3600_2880/master/3600.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=119a2cb00dd1888c1ee676ead7bd34a6",
       "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
@@ -1363,35 +1524,27 @@
       ],
       "language": "en",
       "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/programmes/p0pv6rqq?at_medium=RSS&at_campaign=rss"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/19/unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
-        }
-      ],
+      "byline": "Andy Hunter at Anfield",
+      "confirmed_by": [],
       "id": "unhappy-de-zerbi-says-spurs-denied-clear-penalty-in-defeat-at-liverpool"
     },
     {
-      "published_at": "2026-12-19T20:35:02+00:00",
-      "updated_at": "2026-12-19T20:35:02+00:00",
-      "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
+      "published_at": "2026-12-19T21:28:20+00:00",
+      "updated_at": "2026-12-19T21:28:20+00:00",
+      "title": "Ex-England manager Steve McClaren takes interim charge at League Two’s bottom club",
       "summary": "Rotherham turn to McClaren after sacking Alex Bruce 65-year-old manager is club’s head of football Steve McClaren, the former England manager, is returning to the dugout on an interim basis, tasked with helping steer League Two’s bottom club, Rotherham, to safety. McClaren, Rotherham’s head of football since May this year, stepped in after the club dismissed their manager, Alex Bruce, and his assistant, Steve Agnew, in the wake of a 3-1 defeat at Port Vale. The Millers have suffered two relegations in three seasons, and have recorded three wins this season from 19 games.",
       "category": [
         "Coach"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
+      "image": "https://i.guim.co.uk/img/media/872d785542bf19fc935f7a2e483cc8684b819590/57_0_1879_1503/master/1879.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=aad8354df2e6ac65a604f37d2647acb2",
       "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
-        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
@@ -1399,70 +1552,12 @@
       ],
       "language": "en",
       "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/19/ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-twos-bottom-club"
-        }
-      ],
-      "id": "mcclaren-takes-interim-charge-of-rotherham-after-bruce-sacking"
-    },
-    {
-      "published_at": "2026-12-19T19:25:00+00:00",
-      "updated_at": "2026-12-19T19:25:00+00:00",
-      "title": "Gakpo hits double to haunt Spurs again as Liverpool go third",
-      "summary": "Cody Gakpo's double ensured Liverpool moved up to third in the Premier League after a 2-1 victory over Tottenham at Anfield",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-cody-gakpo-liverpool_7437890.jpg?20261219195047&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/liverpool-vs-tottenham-hotspur/report/559600"
-      },
+      "byline": "Press Association",
       "confirmed_by": [],
-      "id": "gakpo-hits-double-to-haunt-spurs-again-as-liverpool-go-third"
-    },
-    {
-      "published_at": "2026-12-19T18:47:12+00:00",
-      "updated_at": "2026-12-19T18:47:12+00:00",
-      "title": "AC Milan vs. Como: Serie A official Week 16 line-ups",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5peXBEcHo3ZnBjZnNaanYtZURvR3JGWXFZamtBREJpTVNfNk1iRW15UFpEM1p2U1NiSlBRLUppM1RnOE1ReDhsX1JMLU5KV3lYR21ZZzZmdTV4b3hDNDVhdVpEQktqeVhuQjlTWEtQOXlOX2pvYnhiRGR0SlZxQQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5peXBEcHo3ZnBjZnNaanYtZURvR3JGWXFZamtBREJpTVNfNk1iRW15UFpEM1p2U1NiSlBRLUppM1RnOE1ReDhsX1JMLU5KV3lYR21ZZzZmdTV4b3hDNDVhdVpEQktqeVhuQjlTWEtQOXlOX2pvYnhiRGR0SlZxQQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "ac-milan-vs-como-serie-a-official-week-16-line-ups"
+      "id": "ex-england-manager-steve-mcclaren-takes-interim-charge-at-league-two-s-bottom-club"
     },
     {
       "published_at": "2026-12-19T15:42:34+00:00",
@@ -1602,34 +1697,6 @@
       "id": "ollie-watkins-sj-lviska-agerande-s-gas-i-fotbollsv-rlden"
     },
     {
-      "published_at": "2026-12-18T19:45:27+00:00",
-      "updated_at": "2026-12-18T19:45:27+00:00",
-      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5ad49750ec9ef104976fa4631e09af38",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job"
-      },
-      "byline": "Leander Schaerlaeckens",
-      "confirmed_by": [],
-      "id": "roberto-mart-nez-is-polite-pleasant-and-an-uninspiring-choice-to-lead-the-usmnt"
-    },
-    {
       "published_at": "2026-12-18T18:56:50+00:00",
       "updated_at": "2026-12-18T18:56:50+00:00",
       "title": "Serie A: Lecce vs. Inter – Confirmed line-ups",
@@ -1721,61 +1788,6 @@
       "id": "ytterbacken-med-k-nsliga-v-nsterfoten-f-rl-nger"
     },
     {
-      "published_at": "2026-12-18T13:04:40+00:00",
-      "updated_at": "2026-12-18T13:04:40+00:00",
-      "title": "Hammarbys Nahir Besara avslutar fotbollskarriären",
-      "summary": "Nahir Besara har fattat sitt beslut. Hammarby-kaptenen avslutar sin karriär. – Det gör ont i mig att veta att jag inte kommer gå ut på Söderstadion igen, säger han via klubbens kanaler",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.3/0.28/76f296c1e2d7aa970cdc4298c752ae50e219caf4aa4599159f8f92caae88bead",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/nahir-besara-avslutar-karriaren"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/nahir-besara-avslutar-karriaren"
-      },
-      "confirmed_by": [],
-      "id": "hammarbys-nahir-besara-avslutar-fotbollskarri-ren"
-    },
-    {
-      "published_at": "2026-12-17T17:00:43+00:00",
-      "updated_at": "2026-12-17T17:00:43+00:00",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "summary": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/ebff8d4bdbd61144f8e82ab3f125b9a3eb5022f0/856_452_4753_3802/master/4753.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=40a30fbb42497991b847588387dc4f2b",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-      },
-      "byline": "Sam Dalling",
-      "confirmed_by": [],
-      "id": "football-was-the-one-that-i-was-willing-to-take-all-the-risks-for-brad-friedel-on-his-long"
-    },
-    {
       "published_at": "2026-12-17T07:18:30+00:00",
       "updated_at": "2026-12-17T07:18:30+00:00",
       "title": "Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run",
@@ -1832,6 +1844,34 @@
       "id": "oro-f-r-hjulmand-efter-skada"
     },
     {
+      "published_at": "2026-12-16T10:20:00+00:00",
+      "updated_at": "2026-12-16T10:20:00+00:00",
+      "title": "Officiellt: Timber förlänger med Arsenal",
+      "summary": "Officiellt: Jacob Murphy förlänger med Newcastle Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV93NU54LTQ5S0l4UG5HQVRkM2NhVHNJYjdTM0cxU3JiZ0RJVEZlWU9MbEtjakZ2VlpoUWRScWVORHZQLWEwUXdmVmE2cXdQdXNvNDVZelF2TGJ6UFN1RERKNXdoZmNiVGVuVlE2RVNBOHZSdndMU3IxdUpOVG51V1BTUXNwa01KNkQ3ZDlyS0x2cGIwbjZ5UmFR?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV93NU54LTQ5S0l4UG5HQVRkM2NhVHNJYjdTM0cxU3JiZ0RJVEZlWU9MbEtjakZ2VlpoUWRScWVORHZQLWEwUXdmVmE2cXdQdXNvNDVZelF2TGJ6UFN1RERKNXdoZmNiVGVuVlE2RVNBOHZSdndMU3IxdUpOVG51V1BTUXNwa01KNkQ3ZDlyS0x2cGIwbjZ5UmFR?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "officiellt-timber-f-rl-nger-med-arsenal"
+    },
+    {
       "id": "acast-are-bayern-munich-in-crisis",
       "title": "Ornstein latest: Are Bayern Munich in crisis?",
       "summary": "Lyssna på The Athletics originalavsnitt.",
@@ -1857,34 +1897,6 @@
       ],
       "confirmed_by": [],
       "language": "en"
-    },
-    {
-      "published_at": "2026-12-15T12:37:00+00:00",
-      "updated_at": "2026-12-15T12:37:00+00:00",
-      "title": "Officiellt: Jacob Murphy förlänger med Newcastle",
-      "summary": "Officiellt: Jacob Murphy förlänger med Newcastle Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFlRQ1dPdTVkVUVSenZCU0RUcUhrcWZjNy1ySDBoQzR3b3lFZ1BQZnZYc1RJc3pxMFhOY0hYOTJBeENGQnB5VXo0QkZ4cVJwUHkzSUdhWGpjSWdMR2dBYUZKZlFsdWNVeFVjZGhjdVRZNDA3azRIUFR5emotRnZKNW05OU1qeFIxSU1ySDRwSFZGUFRGOVJ2YTRLUUNFbzcw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFlRQ1dPdTVkVUVSenZCU0RUcUhrcWZjNy1ySDBoQzR3b3lFZ1BQZnZYc1RJc3pxMFhOY0hYOTJBeENGQnB5VXo0QkZ4cVJwUHkzSUdhWGpjSWdMR2dBYUZKZlFsdWNVeFVjZGhjdVRZNDA3azRIUFR5emotRnZKNW05OU1qeFIxSU1ySDRwSFZGUFRGOVJ2YTRLUUNFbzcw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "officiellt-jacob-murphy-f-rl-nger-med-newcastle"
     },
     {
       "published_at": "2026-12-15T09:19:45+00:00",
@@ -2083,6 +2095,42 @@
       "id": "psg-ease-to-victory-against-paris-fc-in-a-derby-that-does-not-yet-really-matter"
     },
     {
+      "published_at": "2026-12-14T08:00:00+00:00",
+      "updated_at": "2026-12-14T08:00:00+00:00",
+      "title": "Juventus vs Monza: Italian Serie A stats & head-to-head",
+      "summary": "Read the full report at BBC Sport.",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpem44MnZvYUNNanF2LW9uRWZzUDJxTlR4ak5PTU9YTjNCbVYxREJSRTNGRzdNQURFM0l1akRtSjVPWTNQUWszQlBfbHVHaEswT0Vtd015SGFwSWpoSlpXYTRZWQ?oc=5"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYVd6UGVmZndYVXNJN1pabnI4eDhSNDRmQUQ0MTZBMGRMdzU2c2hBVVo1WnBZZ1VVRW1JRHVvQjdfdEQ3Q3VHbjFtc0MwVVFPOF9MRF9EcVVwOE9WTTZZTTJMRXdYWEtCR2ltQ3MyWkRDTl9HVDc5UUVBd2dWeXh6Wg?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpem44MnZvYUNNanF2LW9uRWZzUDJxTlR4ak5PTU9YTjNCbVYxREJSRTNGRzdNQURFM0l1akRtSjVPWTNQUWszQlBfbHVHaEswT0Vtd015SGFwSWpoSlpXYTRZWQ?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYVd6UGVmZndYVXNJN1pabnI4eDhSNDRmQUQ0MTZBMGRMdzU2c2hBVVo1WnBZZ1VVRW1JRHVvQjdfdEQ3Q3VHbjFtc0MwVVFPOF9MRF9EcVVwOE9WTTZZTTJMRXdYWEtCR2ltQ3MyWkRDTl9HVDc5UUVBd2dWeXh6Wg?oc=5"
+        }
+      ],
+      "id": "juventus-vs-monza-italian-serie-a-stats-head-to-head"
+    },
+    {
       "published_at": "2026-12-13T22:58:55+00:00",
       "updated_at": "2026-12-13T22:58:55+00:00",
       "title": "European football: Leaders Lazio win fiery Rome derby while Bayern Munich lose",
@@ -2110,33 +2158,6 @@
       "byline": "Reuters",
       "confirmed_by": [],
       "id": "european-football-leaders-lazio-win-fiery-rome-derby-while-bayern-munich-lose"
-    },
-    {
-      "published_at": "2026-12-13T18:35:00+00:00",
-      "updated_at": "2026-12-13T18:35:00+00:00",
-      "title": "Officiellt: Barrow klar för Växjö Norra",
-      "summary": "Officiellt: Barrow klar för Växjö Norra Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjdKNTRBbFozT3pvVXdGcUlmZG10TjZQdmV5WkxqSjdqazUta0RSbUdNUE5YMzd0VWVhV3ZJN3ZGZ2NiLUxmYkZYbDZ4TGZGbEs4V25WSGF0YnUtMDNIcm0yZmZ4TW9yMGRFZlNCWm9yVUVRc3BVS3NCZVlUaVNmeGJscmhXdEZt?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOYjdKNTRBbFozT3pvVXdGcUlmZG10TjZQdmV5WkxqSjdqazUta0RSbUdNUE5YMzd0VWVhV3ZJN3ZGZ2NiLUxmYkZYbDZ4TGZGbEs4V25WSGF0YnUtMDNIcm0yZmZ4TW9yMGRFZlNCWm9yVUVRc3BVS3NCZVlUaVNmeGJscmhXdEZt?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "officiellt-barrow-klar-f-r-v-xj-norra"
     }
   ]
 }
