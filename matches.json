@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T19:23:53.837366+00:00",
+  "updated_at": "2026-12-21T00:29:13.563285+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T19:23:53.837366+00:00",
+      "source_updated_at": "2026-12-21T00:29:13.563285+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -885,21 +885,21 @@
           "team_name": "Real Madrid CF",
           "crest": "https://crests.football-data.org/86.png",
           "position": 2,
-          "points": 40,
+          "points": 43,
           "form": [
-            "W",
             "L",
             "W",
             "D",
+            "W",
             "W"
           ],
-          "played": 17,
-          "won": 13,
+          "played": 18,
+          "won": 14,
           "draw": 1,
           "lost": 3,
-          "goals_for": 44,
+          "goals_for": 47,
           "goals_against": 14,
-          "goal_difference": 30,
+          "goal_difference": 33,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1055,11 +1055,11 @@
           "position": 9,
           "points": 24,
           "form": [
-            "D",
             "W",
             "W",
             "D",
-            "D"
+            "D",
+            "W"
           ],
           "played": 17,
           "won": 6,
@@ -1151,19 +1151,19 @@
           "position": 13,
           "points": 19,
           "form": [
-            "D",
             "L",
             "L",
             "W",
-            "D"
+            "D",
+            "L"
           ],
-          "played": 16,
+          "played": 17,
           "won": 4,
           "draw": 7,
-          "lost": 5,
+          "lost": 6,
           "goals_for": 20,
-          "goals_against": 24,
-          "goal_difference": -4,
+          "goals_against": 27,
+          "goal_difference": -7,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1217,10 +1217,34 @@
           "away": null
         },
         {
+          "team_id": 82,
+          "team_name": "Getafe CF",
+          "crest": "https://crests.football-data.org/82.png",
+          "position": 16,
+          "points": 16,
+          "form": [
+            "L",
+            "D",
+            "L",
+            "L",
+            "W"
+          ],
+          "played": 17,
+          "won": 4,
+          "draw": 4,
+          "lost": 9,
+          "goals_for": 9,
+          "goals_against": 26,
+          "goal_difference": -17,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 558,
           "team_name": "RC Celta de Vigo",
           "crest": "https://crests.football-data.org/558.png",
-          "position": 16,
+          "position": 17,
           "points": 14,
           "form": [
             "L",
@@ -1244,46 +1268,22 @@
           "team_id": 88,
           "team_name": "Levante UD",
           "crest": "https://crests.football-data.org/88.png",
-          "position": 17,
-          "points": 14,
-          "form": [
-            "D",
-            "D",
-            "L",
-            "L",
-            "D"
-          ],
-          "played": 17,
-          "won": 2,
-          "draw": 8,
-          "lost": 7,
-          "goals_for": 22,
-          "goals_against": 30,
-          "goal_difference": -8,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 82,
-          "team_name": "Getafe CF",
-          "crest": "https://crests.football-data.org/82.png",
           "position": 18,
-          "points": 14,
+          "points": 13,
           "form": [
+            "D",
             "L",
             "L",
             "D",
-            "L",
             "L"
           ],
           "played": 17,
-          "won": 3,
-          "draw": 5,
-          "lost": 9,
-          "goals_for": 8,
-          "goals_against": 26,
-          "goal_difference": -18,
+          "won": 2,
+          "draw": 7,
+          "lost": 8,
+          "goals_for": 22,
+          "goals_against": 31,
+          "goal_difference": -9,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1295,11 +1295,11 @@
           "position": 19,
           "points": 12,
           "form": [
-            "L",
             "D",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 17,
           "won": 2,
@@ -1338,55 +1338,6 @@
         }
       ],
       "matches": [
-        {
-          "id": "fd-564796",
-          "league": "La Liga",
-          "utc_kickoff": "2026-12-20T20:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 17,
-          "venue": null,
-          "home": {
-            "id": 560,
-            "name": "RC Deportivo La Coruña",
-            "short_name": "Deportivo",
-            "crest": "https://crests.football-data.org/560.png",
-            "position": 13,
-            "points": 19,
-            "played": 16,
-            "form": [
-              "D",
-              "L",
-              "L",
-              "W",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 86,
-            "name": "Real Madrid CF",
-            "short_name": "Real Madrid",
-            "crest": "https://crests.football-data.org/86.png",
-            "position": 2,
-            "points": 40,
-            "played": 17,
-            "form": [
-              "W",
-              "L",
-              "W",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
         {
           "id": "fd-564788",
           "league": "La Liga",
@@ -1477,7 +1428,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -1492,15 +1448,15 @@
             "name": "Levante UD",
             "short_name": "Levante",
             "crest": "https://crests.football-data.org/88.png",
-            "position": 17,
-            "points": 14,
+            "position": 18,
+            "points": 13,
             "played": 17,
             "form": [
               "D",
+              "L",
+              "L",
               "D",
-              "L",
-              "L",
-              "D"
+              "L"
             ],
             "table_size": 20
           },
@@ -1669,13 +1625,13 @@
             "short_name": "Real Madrid",
             "crest": "https://crests.football-data.org/86.png",
             "position": 2,
-            "points": 40,
-            "played": 17,
+            "points": 43,
+            "played": 18,
             "form": [
-              "W",
               "L",
               "W",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -1685,15 +1641,59 @@
             "name": "Getafe CF",
             "short_name": "Getafe",
             "crest": "https://crests.football-data.org/82.png",
-            "position": 18,
-            "points": 14,
+            "position": 16,
+            "points": 16,
             "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564801",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-03T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 5335,
+            "name": "Real Racing Club de Santander",
+            "short_name": "Santander",
+            "crest": "https://crests.football-data.org/5335.png",
+            "position": 12,
+            "points": 21,
+            "played": 17,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "D",
               "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 77,
+            "name": "Athletic Club",
+            "short_name": "Athletic",
+            "crest": "https://crests.football-data.org/77.png",
+            "position": 8,
+            "points": 24,
+            "played": 16,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T19:23:53.837366+00:00",
+      "source_updated_at": "2026-12-21T00:29:13.563285+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -1882,11 +1882,11 @@
           "position": 8,
           "points": 25,
           "form": [
-            "W",
             "D",
             "D",
             "W",
-            "L"
+            "L",
+            "W"
           ],
           "played": 16,
           "won": 7,
@@ -1904,20 +1904,20 @@
           "team_name": "Atalanta BC",
           "crest": "https://crests.football-data.org/102.png",
           "position": 9,
-          "points": 22,
+          "points": 23,
           "form": [
-            "W",
             "D",
             "W",
             "D",
-            "W"
+            "W",
+            "D"
           ],
-          "played": 15,
+          "played": 16,
           "won": 6,
-          "draw": 4,
+          "draw": 5,
           "lost": 5,
-          "goals_for": 28,
-          "goals_against": 27,
+          "goals_for": 30,
+          "goals_against": 29,
           "goal_difference": 1,
           "total_teams": 20,
           "home": null,
@@ -1928,20 +1928,20 @@
           "team_name": "SSC Napoli",
           "crest": "https://crests.football-data.org/113.png",
           "position": 10,
-          "points": 20,
+          "points": 21,
           "form": [
-            "D",
             "W",
             "D",
             "L",
+            "D",
             "D"
           ],
-          "played": 15,
+          "played": 16,
           "won": 5,
-          "draw": 5,
+          "draw": 6,
           "lost": 5,
-          "goals_for": 20,
-          "goals_against": 16,
+          "goals_for": 22,
+          "goals_against": 18,
           "goal_difference": 4,
           "total_teams": 20,
           "home": null,
@@ -1954,11 +1954,11 @@
           "position": 11,
           "points": 19,
           "form": [
-            "D",
             "L",
             "L",
             "D",
-            "D"
+            "D",
+            "W"
           ],
           "played": 16,
           "won": 5,
@@ -1978,9 +1978,9 @@
           "position": 12,
           "points": 19,
           "form": [
-            "L",
             "W",
             "L",
+            "W",
             "W",
             "W"
           ],
@@ -2002,11 +2002,11 @@
           "position": 13,
           "points": 17,
           "form": [
-            "W",
             "L",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 16,
           "won": 5,
@@ -2026,10 +2026,10 @@
           "position": 14,
           "points": 17,
           "form": [
-            "L",
             "W",
             "L",
             "D",
+            "L",
             "L"
           ],
           "played": 16,
@@ -2098,10 +2098,10 @@
           "position": 17,
           "points": 12,
           "form": [
-            "D",
             "L",
             "L",
             "W",
+            "L",
             "L"
           ],
           "played": 16,
@@ -2122,11 +2122,11 @@
           "position": 18,
           "points": 12,
           "form": [
-            "L",
             "D",
             "W",
             "L",
-            "L"
+            "L",
+            "W"
           ],
           "played": 16,
           "won": 3,
@@ -2146,11 +2146,11 @@
           "position": 19,
           "points": 11,
           "form": [
-            "W",
             "L",
             "D",
             "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 16,
           "won": 3,
@@ -2190,55 +2190,6 @@
       ],
       "matches": [
         {
-          "id": "fd-558483",
-          "league": "Serie A",
-          "utc_kickoff": "2026-12-20T19:45:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 16,
-          "venue": null,
-          "home": {
-            "id": 102,
-            "name": "Atalanta BC",
-            "short_name": "Atalanta",
-            "crest": "https://crests.football-data.org/102.png",
-            "position": 9,
-            "points": 22,
-            "played": 15,
-            "form": [
-              "W",
-              "D",
-              "W",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 113,
-            "name": "SSC Napoli",
-            "short_name": "Napoli",
-            "crest": "https://crests.football-data.org/113.png",
-            "position": 10,
-            "points": 20,
-            "played": 15,
-            "form": [
-              "D",
-              "W",
-              "D",
-              "L",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-558473",
           "league": "Serie A",
           "utc_kickoff": "2027-01-02T11:30:00Z",
@@ -2254,11 +2205,11 @@
             "points": 17,
             "played": 16,
             "form": [
-              "W",
               "L",
               "L",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -2271,10 +2222,10 @@
             "points": 17,
             "played": 16,
             "form": [
-              "L",
               "W",
               "L",
               "D",
+              "L",
               "L"
             ],
             "table_size": 20
@@ -2303,11 +2254,11 @@
             "points": 19,
             "played": 16,
             "form": [
-              "D",
               "L",
               "L",
               "D",
-              "D"
+              "D",
+              "W"
             ],
             "table_size": 20
           },
@@ -2320,15 +2271,20 @@
             "points": 11,
             "played": 16,
             "form": [
-              "W",
               "L",
               "D",
               "W",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -2347,10 +2303,10 @@
             "points": 12,
             "played": 16,
             "form": [
-              "D",
               "L",
               "L",
               "W",
+              "L",
               "L"
             ],
             "table_size": 20
@@ -2435,9 +2391,9 @@
             "points": 19,
             "played": 16,
             "form": [
-              "L",
               "W",
               "L",
+              "W",
               "W",
               "W"
             ],
@@ -2523,11 +2479,11 @@
             "points": 12,
             "played": 16,
             "form": [
-              "L",
               "D",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -2537,14 +2493,58 @@
             "short_name": "Atalanta",
             "crest": "https://crests.football-data.org/102.png",
             "position": 9,
-            "points": 22,
-            "played": 15,
+            "points": 23,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558470",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-03T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 17,
+          "venue": null,
+          "home": {
+            "id": 7397,
+            "name": "Como 1907",
+            "short_name": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "position": 5,
+            "points": 33,
+            "played": 16,
             "form": [
               "W",
-              "D",
               "W",
-              "D",
-              "W"
+              "L",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 5890,
+            "name": "US Lecce",
+            "short_name": "Lecce",
+            "crest": "https://crests.football-data.org/5890.png",
+            "position": 16,
+            "points": 13,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
             ],
             "table_size": 20
           },
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T19:23:53.837366+00:00",
+      "source_updated_at": "2026-12-21T00:29:13.563285+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -2925,18 +2925,18 @@
           "position": 16,
           "points": 13,
           "form": [
-            "L",
             "D",
             "L",
             "L",
+            "W",
             "W"
           ],
           "played": 14,
           "won": 3,
           "draw": 4,
           "lost": 7,
-          "goals_for": 10,
-          "goals_against": 21,
+          "goals_for": 11,
+          "goals_against": 22,
           "goal_difference": -11,
           "total_teams": 18,
           "home": null,
@@ -2974,17 +2974,17 @@
           "points": 6,
           "form": [
             "L",
-            "L",
             "D",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 14,
           "won": 1,
           "draw": 3,
           "lost": 10,
-          "goals_for": 18,
-          "goals_against": 35,
+          "goals_for": 19,
+          "goals_against": 36,
           "goal_difference": -17,
           "total_teams": 18,
           "home": null,
@@ -2992,7 +2992,7 @@
         }
       ],
       "matches": [],
-      "source_updated_at": "2026-12-20T19:23:53.837366+00:00",
+      "source_updated_at": "2026-12-21T00:29:13.563285+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3289,7 +3289,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "position": 13,
           "points": 15,
           "form": [
@@ -3795,7 +3795,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-20T19:23:53.837366+00:00",
+      "source_updated_at": "2026-12-21T00:29:13.563285+00:00",
       "source_status": "fresh"
     }
   }
