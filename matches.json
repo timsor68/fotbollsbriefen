@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T21:09:09.243852+00:00",
+  "updated_at": "2026-12-22T02:43:29.676782+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -156,9 +156,9 @@
           "points": 25,
           "form": [
             "D",
-            "D",
             "W",
             "D",
+            "W",
             "W"
           ],
           "played": 16,
@@ -228,10 +228,10 @@
           "points": 23,
           "form": [
             "L",
-            "L",
             "W",
             "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 16,
           "won": 7,
@@ -503,9 +503,9 @@
             "played": 16,
             "form": [
               "D",
-              "D",
               "W",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -838,10 +838,10 @@
             "played": 16,
             "form": [
               "L",
-              "L",
               "W",
               "W",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-21T21:09:09.243852+00:00",
+      "source_updated_at": "2026-12-22T02:43:29.676782+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -933,21 +933,21 @@
           "team_name": "Real Betis Balompié",
           "crest": "https://crests.football-data.org/90.png",
           "position": 4,
-          "points": 34,
+          "points": 31,
           "form": [
-            "W",
             "D",
             "L",
             "W",
-            "D"
+            "D",
+            "L"
           ],
           "played": 17,
-          "won": 10,
+          "won": 9,
           "draw": 4,
-          "lost": 3,
+          "lost": 4,
           "goals_for": 29,
-          "goals_against": 23,
-          "goal_difference": 6,
+          "goals_against": 25,
+          "goal_difference": 4,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -977,10 +977,34 @@
           "away": null
         },
         {
+          "team_id": 77,
+          "team_name": "Athletic Club",
+          "crest": "https://crests.football-data.org/77.png",
+          "position": 6,
+          "points": 27,
+          "form": [
+            "W",
+            "D",
+            "W",
+            "D",
+            "W"
+          ],
+          "played": 17,
+          "won": 7,
+          "draw": 6,
+          "lost": 4,
+          "goals_for": 28,
+          "goals_against": 18,
+          "goal_difference": 10,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 94,
           "team_name": "Villarreal CF",
           "crest": "https://crests.football-data.org/94.png",
-          "position": 6,
+          "position": 7,
           "points": 27,
           "form": [
             "L",
@@ -1004,7 +1028,7 @@
           "team_id": 92,
           "team_name": "Real Sociedad de Fútbol",
           "crest": "https://crests.football-data.org/92.png",
-          "position": 7,
+          "position": 8,
           "points": 25,
           "form": [
             "L",
@@ -1020,30 +1044,6 @@
           "goals_for": 28,
           "goals_against": 37,
           "goal_difference": -9,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 77,
-          "team_name": "Athletic Club",
-          "crest": "https://crests.football-data.org/77.png",
-          "position": 8,
-          "points": 24,
-          "form": [
-            "L",
-            "W",
-            "D",
-            "W",
-            "D"
-          ],
-          "played": 17,
-          "won": 6,
-          "draw": 6,
-          "lost": 5,
-          "goals_for": 26,
-          "goals_against": 18,
-          "goal_difference": 8,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1448,7 +1448,7 @@
             "name": "Real Sociedad de Fútbol",
             "short_name": "Real Sociedad",
             "crest": "https://crests.football-data.org/92.png",
-            "position": 7,
+            "position": 8,
             "points": 25,
             "played": 18,
             "form": [
@@ -1536,7 +1536,7 @@
             "name": "Villarreal CF",
             "short_name": "Villarreal",
             "crest": "https://crests.football-data.org/94.png",
-            "position": 6,
+            "position": 7,
             "points": 27,
             "played": 17,
             "form": [
@@ -1641,15 +1641,15 @@
             "name": "Athletic Club",
             "short_name": "Athletic",
             "crest": "https://crests.football-data.org/77.png",
-            "position": 8,
-            "points": 24,
+            "position": 6,
+            "points": 27,
             "played": 17,
             "form": [
-              "L",
               "W",
               "D",
               "W",
-              "D"
+              "D",
+              "W"
             ],
             "table_size": 20
           },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-21T21:09:09.243852+00:00",
+      "source_updated_at": "2026-12-22T02:43:29.676782+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-21T21:09:09.243852+00:00",
+      "source_updated_at": "2026-12-22T02:43:29.676782+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -2992,7 +2992,7 @@
         }
       ],
       "matches": [],
-      "source_updated_at": "2026-12-21T21:09:09.243852+00:00",
+      "source_updated_at": "2026-12-22T02:43:29.676782+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3795,7 +3795,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-21T21:09:09.243852+00:00",
+      "source_updated_at": "2026-12-22T02:43:29.676782+00:00",
       "source_status": "fresh"
     }
   }
