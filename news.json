@@ -1,10 +1,433 @@
 {
-  "updated_at": "2026-12-21T18:59:17.940488+00:00",
+  "updated_at": "2026-12-22T01:28:02.188870+00:00",
   "source_health": {
     "failed": 2,
     "total": 14
   },
   "items": [
+    {
+      "published_at": "2026-12-21T23:11:28+00:00",
+      "updated_at": "2026-12-21T23:11:28+00:00",
+      "title": "'We could have done better' - Alonso on Chelsea defeat to Villa",
+      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Confirmed",
+      "entity": "xabi-alonso",
+      "entity_type": "coaches",
+      "club": "chelsea",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6d9f/live/b283fbd0-fd93-11f1-b462-6bbda1ac84cb.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "we-could-have-done-better-alonso-on-chelsea-defeat-to-villa"
+    },
+    {
+      "published_at": "2026-12-21T22:40:58+00:00",
+      "updated_at": "2026-12-21T22:40:58+00:00",
+      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
+      "summary": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment.",
+      "category": [
+        "Premier League",
+        "Football"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-city",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626456/man-city-premier-league-charges-what-happens-now-appeal-hearing-has-come-to-an-end"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
+        }
+      ],
+      "id": "manchester-city-s-appeal-hearing-all-finished-with-verdict-expected-in-january"
+    },
+    {
+      "published_at": "2026-12-21T22:31:00+00:00",
+      "updated_at": "2026-12-21T22:31:00+00:00",
+      "title": "'Erratic, immature and inconsistent' - Chelsea's issues laid bare after Villa loss",
+      "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "chelsea",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-morgan-rogers-chelsea_7439651.jpg?20261221225055&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
+      },
+      "confirmed_by": [],
+      "id": "erratic-immature-and-inconsistent-chelsea-s-issues-laid-bare-after-villa-loss"
+    },
+    {
+      "published_at": "2026-12-21T22:30:00+00:00",
+      "updated_at": "2026-12-21T22:30:00+00:00",
+      "title": "Papers: Man Utd set to revive interest in Premier League defender",
+      "summary": "Plus: Man Utd players reportedly have no relegation clauses in their contracts; Patrice Evra makes Victor Osimhen transfer claim; FIFA president Gianni Infantino faces questions over $75m Gaza pledge",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626639/man-utd-set-to-revive-interest-in-fulham-defender-antonee-robinson-in-january-transfer-window-paper-talk"
+      },
+      "confirmed_by": [],
+      "id": "papers-man-utd-set-to-revive-interest-in-premier-league-defender"
+    },
+    {
+      "published_at": "2026-12-21T22:10:53+00:00",
+      "updated_at": "2026-12-21T22:10:53+00:00",
+      "title": "Uppgifter: Hammarbys anfallare Paulos Abraham klar för succéklubben i Serie A",
+      "summary": "Sillyprofilen Fabrizio Romano har skaldat de bevingade orden ”Here we go”. Hammarby säljer Paulos Abraham till Serie A-klubben Frosinone, för 45 miljoner kronor",
+      "category": [
+        "Sverige",
+        "Serie A"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.15/0.5/67a1b3131eedf4eb55df40ac3a7eb5a8d58dc06874b0fc3abc3a2469aeb86539",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/uppgifter-hammarbys-anfallare-paulos-abraham-klar-for-succeklubben-i-serie-a"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/uppgifter-hammarbys-anfallare-paulos-abraham-klar-for-succeklubben-i-serie-a"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-hammarbys-anfallare-paulos-abraham-klar-f-r-succ-klubben-i-serie-a"
+    },
+    {
+      "published_at": "2026-12-21T22:07:00+00:00",
+      "updated_at": "2026-12-21T22:07:00+00:00",
+      "title": "Barcelona join Chelsea and Bayern in race for PSG star's younger brother",
+      "summary": "Bayern Munich are reportedly among the clubs interested in signing AFC Bournemouth forward Eli Junior Kroupi ahead of next summer’s transfer window, with Barcelona, Arsenal and Manchester United also monitoring the highly-rated Frenchman",
+      "category": [
+        "Premier League",
+        "La Liga",
+        "Bundesliga",
+        "Ligue 1"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "chelsea",
+      "image": "https://bulinews.com/i/1280/23235.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother?bn_feed_preview=1797890820.829b8a1abb24f597169965b9f12d86320d6769e6df58790d7b8dc3769dc4b202"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/barcelona-join-chelsea-and-bayern-race-for-khvicha-kvaratskhelia-younger-brother?bn_feed_preview=1797890820.829b8a1abb24f597169965b9f12d86320d6769e6df58790d7b8dc3769dc4b202"
+      },
+      "byline": "Henrik Petersen",
+      "confirmed_by": [],
+      "id": "barcelona-join-chelsea-and-bayern-in-race-for-psg-star-s-younger-brother"
+    },
+    {
+      "published_at": "2026-12-21T21:26:00+00:00",
+      "updated_at": "2026-12-21T21:26:00+00:00",
+      "title": "Former Borussia Dortmund boss among contenders to replace Wilcox at Manchester United",
+      "summary": "Real Madrid, Paris Saint-Germain and Manchester United are reportedly among the European heavyweights keeping tabs on Borussia Dortmund goalkeeper Gregor Kobel",
+      "category": [
+        "Premier League",
+        "Bundesliga",
+        "La Liga",
+        "Ligue 1",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://bulinews.com/i/1280/23232.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united?bn_feed_preview=1797888360.0d7fe495ac28ca80217fca0ac893044d6929326c3d6706bc78c73f8a5cf24eaf"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/former-borussia-dortmund-boss-among-contenders-replace-wilcox-manchester-united?bn_feed_preview=1797888360.0d7fe495ac28ca80217fca0ac893044d6929326c3d6706bc78c73f8a5cf24eaf"
+      },
+      "byline": "Eskender Tamrat",
+      "confirmed_by": [],
+      "id": "former-borussia-dortmund-boss-among-contenders-to-replace-wilcox-at-manchester-united"
+    },
+    {
+      "published_at": "2026-12-21T20:23:49+00:00",
+      "updated_at": "2026-12-21T20:23:49+00:00",
+      "title": "Report Kovacic offered to Milan, but only interested in Manchester City veteran as free agent",
+      "summary": "Manchester City midfielder Mateo Kovacic has been proposed to Milan, claims transfer pundit Matteo Moretto,",
+      "category": [
+        "Premier League",
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-city",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/08/portugal-v-croatia-round-of-32-fifa-world-cup-2026-e1785677597593.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/report-kovacic-offered-to-milan-free-agent/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "report-kovacic-offered-to-milan-but-only-interested-in-manchester-city-veteran-as-free-age"
+    },
+    {
+      "id": "youtube-aV7g4bYYA24",
+      "title": "UNITED: ONE SAYS YES, ONE NO! KVARA BROTHER BIG MOVE! KROUPI 2027 BATTLE! FODEN, TRENT, WATKINS…",
+      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
+      "published_at": "2026-12-21T20:07:26+00:00",
+      "updated_at": "2026-12-21T20:07:26+00:00",
+      "category": [
+        "Experter"
+      ],
+      "status": "Originalkälla",
+      "content_format": "video",
+      "experts": [
+        "Fabrizio Romano"
+      ],
+      "main_source": {
+        "name": "Fabrizio Romano på YouTube",
+        "url": "https://www.youtube.com/watch?v=aV7g4bYYA24"
+      },
+      "sources": [
+        {
+          "name": "Fabrizio Romano på YouTube",
+          "url": "https://www.youtube.com/watch?v=aV7g4bYYA24"
+        }
+      ],
+      "confirmed_by": [],
+      "language": "en"
+    },
+    {
+      "published_at": "2026-12-21T19:56:00+00:00",
+      "updated_at": "2026-12-21T19:56:00+00:00",
+      "title": "Flicka kramade spelare i Iran – klubben straffas",
+      "summary": "Kvinnliga supportrar till den iranska fotbollsklubben Esteghlal förbjuds att gå på match. Detta efter att en tonårsflicka stormat planen för att krama om sin favoritspelare – som har ett förflutet i AIK",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.25/0.29/a8eee97bbe7e1b9e48cc8f0366d7c92ba87f95bce4b1e3d3f3f66a66a74055e8",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/flicka-kramade-spelare-i-iran-klubben-straffas"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/flicka-kramade-spelare-i-iran-klubben-straffas"
+      },
+      "confirmed_by": [],
+      "id": "flicka-kramade-spelare-i-iran-klubben-straffas"
+    },
+    {
+      "published_at": "2026-12-21T19:14:06+00:00",
+      "updated_at": "2026-12-21T19:14:06+00:00",
+      "title": "Udinese favourites for Dovbyk after failure of Bologna loan spell",
+      "summary": "Udinese director Gianluca Nani admits Artem Dovbyk and Federico Bonazzoli are ‘not the only two",
+      "category": [
+        "Transfer",
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Artem-Dovbyk-scream.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/udinese-favourites-for-dovbyk-bologna-loan/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/udinese-favourites-for-dovbyk-bologna-loan/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "udinese-favourites-for-dovbyk-after-failure-of-bologna-loan-spell"
+    },
+    {
+      "published_at": "2026-12-21T19:10:44+00:00",
+      "updated_at": "2026-12-21T19:10:44+00:00",
+      "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United were some of the greatest entertainment Sunday night TV has delivered in the UK. Who needs Antiques Roadshow or Ski Sunday (RIP) when you’re offered a variety of Palace players kicking the ball as far as they can in no particular direction? At how much will one of those nice old men with a moustache value this Jacobean armoire belonging to a middle-aged coupl",
+      "category": [
+        "Premier League",
+        "Transfer",
+        "Sverige"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.37/0a48df5f10e8862b4431d6da043267cefa040d5ff0c6323d2044b5bd0ddf2c8a",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+        }
+      ],
+      "id": "ollie-watkins-deals-fresh-blow-to-manchester-united-as-he-rules-out-premier-league-return"
+    },
+    {
+      "published_at": "2026-12-21T19:03:41+00:00",
+      "updated_at": "2026-12-21T19:03:41+00:00",
+      "title": "Burnley under transfer embargo for late accounts",
+      "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e704/live/774cfc80-fd6e-11f1-9a65-0bf1ce1069b4.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c9m22n6kzz5do?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "burnley-under-transfer-embargo-for-late-accounts"
+    },
+    {
+      "published_at": "2026-12-21T19:02:00+00:00",
+      "updated_at": "2026-12-21T19:02:00+00:00",
+      "title": "Liverpool \"relaxed\" over Ngumoha, will shut down any winter approach from Bayern",
+      "summary": "FC Bayern are reportedly ready to swoop for the highly-rated Rio Ngumoha, should his contract negotiations with Liverpool fall through",
+      "category": [
+        "Premier League",
+        "Bundesliga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "liverpool",
+      "image": "https://bulinews.com/i/1280/23226.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/liverpool-relaxed-over-ngumoha-shut-down-any-winter-approach-bayern?bn_feed_preview=1797879720.de5fe1013598fc34dc91a97eab2a5d4ded052198cc19aa5941748f0000d3e306"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/liverpool-relaxed-over-ngumoha-shut-down-any-winter-approach-bayern?bn_feed_preview=1797879720.de5fe1013598fc34dc91a97eab2a5d4ded052198cc19aa5941748f0000d3e306"
+      },
+      "byline": "Ultan Corcoran",
+      "confirmed_by": [],
+      "id": "liverpool-relaxed-over-ngumoha-will-shut-down-any-winter-approach-from-bayern"
+    },
     {
       "published_at": "2026-12-21T18:48:00+00:00",
       "updated_at": "2026-12-21T18:48:00+00:00",
@@ -32,6 +455,61 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "i-find-it-outrageous-uli-hoene-defends-kompany-against-critics"
+    },
+    {
+      "published_at": "2026-12-21T18:41:48+00:00",
+      "updated_at": "2026-12-21T18:41:48+00:00",
+      "title": "Ayari: \"Är skönt\" - Malmö FF - Videor",
+      "summary": "Mål: IK Sirius - Västerås SK 3-1 - Malmö FF - Videor Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVN6YUJlX0pDQXNydWZHZEhBcDJUWXlzbjlwaVNDYjlmX1RkaVNqNXFsY0pDVFl1aHVoNTAtVjhvSEM5eFg4R2FHOUZTem16WjFnRXBDTDRUYjJGMUhmczBTV3lPYXZEZHUyNjJ0c2d0S1lfb0FUQjBFZ01CUEZDX1lISXR3VFFuWHczSUtTSjVIaWNWbFZCSHBsZkw?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWVN6YUJlX0pDQXNydWZHZEhBcDJUWXlzbjlwaVNDYjlmX1RkaVNqNXFsY0pDVFl1aHVoNTAtVjhvSEM5eFg4R2FHOUZTem16WjFnRXBDTDRUYjJGMUhmczBTV3lPYXZEZHUyNjJ0c2d0S1lfb0FUQjBFZ01CUEZDX1lISXR3VFFuWHczSUtTSjVIaWNWbFZCSHBsZkw?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "ayari-r-sk-nt-malm-ff-videor"
+    },
+    {
+      "published_at": "2026-12-21T18:40:00+00:00",
+      "updated_at": "2026-12-21T18:40:00+00:00",
+      "title": "EFL latest: Burnley hit with transfer embargo",
+      "summary": "Championship news, transfer latest and gossip plus EFL updates from League One and League Two",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-burnley-efl_7439516.jpg?20261221185648&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13163353/championship-news-transfer-latest-and-gossip-plus-efl-updates-from-league-one-and-league-two"
+      },
+      "confirmed_by": [],
+      "id": "efl-latest-burnley-hit-with-transfer-embargo"
     },
     {
       "published_at": "2026-12-21T18:31:00+00:00",
@@ -152,7 +630,7 @@
       "published_at": "2026-12-21T17:30:40+00:00",
       "updated_at": "2026-12-21T17:30:40+00:00",
       "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key committees when pledging that the world governing body would spearhead a $75m investment into the Donald Trump-led Board of Peace earlier this year . Emails seen by the Guardian show that governance concerns were raised at senior level regarding the commitment made in February by Fifa , which was signed off personally by Infantino, to raise money to “foster investment into football for the purpose of helping the recovery pr",
+      "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investment into the Donald Trump‑led Board of Peace earlier this year. Emails seen by the Guardian show that governance concerns were raised at senior level regarding the commitment made in February by Fifa , which was signed off personally by ­Infantino, to raise money to “foster investment into football for the purpose of helping the recovery",
       "category": [
         "Football"
       ],
@@ -175,6 +653,34 @@
       "byline": "Nick Ames and Matt Hughes",
       "confirmed_by": [],
       "id": "gianni-infantino-sidelined-fifa-council-when-pledging-to-spearhead-75m-investment-in-trump"
+    },
+    {
+      "published_at": "2026-12-21T17:20:40+00:00",
+      "updated_at": "2026-12-21T17:20:40+00:00",
+      "title": "Roberto Martínez has a chance to write the USMNT’s next chapter – and rewrite his own legacy | Jeff Rueter",
+      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the boxes he checks. He has coached national teams at previous World Cups and, on two occasions, advanced past the group stage – already more international mettle than Mauricio Pochettino brought to the role.",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/c1f7e46eda62fde1cac2984eb43ce7bd8f844543/0_0_7200_5760/master/7200.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=511a8709f86d823a1b3e7c8b451787bf",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-coach-legacy-analysis"
+      },
+      "byline": "Jeff Rueter",
+      "confirmed_by": [],
+      "id": "roberto-mart-nez-has-a-chance-to-write-the-usmnt-s-next-chapter-and-rewrite-his-own-legacy"
     },
     {
       "published_at": "2026-12-21T16:38:00+00:00",
@@ -262,33 +768,32 @@
       "id": "m-laga-forget-their-tortoise-teachings-to-be-left-europe-s-slowest-starters"
     },
     {
-      "published_at": "2026-12-21T15:44:46+00:00",
-      "updated_at": "2026-12-21T15:44:46+00:00",
-      "title": "Manchester United target January move for Ollie Watkins in fight to avoid drop",
-      "summary": "Striker currently on a deal worth £280,000 per week Arsenal believed to retain an interest in England man Ollie Watkins is a target for Manchester United in January though there is recognition at the club that a deal for the Al-Hilal striker may prove difficult to conclude. Maurico Pochettino is intent on strengthening his squad in the transfer window next month as he fights to stave off relegation. After the 3-2 defeat at Arsenal on Sunday, United will be bottom on Christmas Day for the first time since 1936 – a campaign that ended in a drop to the second tier.",
+      "published_at": "2026-12-21T15:43:54+00:00",
+      "updated_at": "2026-12-21T15:43:54+00:00",
+      "title": "Arsenal’s resolution for 2027: ditch dependency on making things difficult",
+      "summary": "Champions have developed a habit of doing things the hard way – they must now rediscover their suffocating control When Kai Havertz flashed an instinctive volley high into Manchester United’s net on Sunday, it was the prompt for the Arsenal support to exhale. There were 49 minutes on the Emirates Stadium clock and the home team had restored their two-goal cushion for 3-1. They had put the aggravation of United’s controversially awarded penalty in first-half stoppage time behind them.",
       "category": [
-        "Premier League",
-        "Transfer"
+        "Premier League"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://i.guim.co.uk/img/media/5e7682ee7188e5f9afdd375cf712fcb7c3f674e6/0_146_2475_1980/master/2475.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=83174182bf9b6252ca682dd0580fd8a7",
+      "club": "arsenal",
+      "image": "https://i.guim.co.uk/img/media/d55cee8a0bea2b4593647af1a719c870ba65ff8a/461_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=26d0356d4e85f06f8a2134d7fa4c27ba",
       "sources": [
         {
           "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+          "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window"
+        "url": "https://www.theguardian.com/football/2026/dec/21/arsenal-kai-havertz-manchester-united-premier-league"
       },
-      "byline": "Jamie Jackson",
+      "byline": "David Hytner",
       "confirmed_by": [],
-      "id": "manchester-united-target-january-move-for-ollie-watkins-in-fight-to-avoid-drop"
+      "id": "arsenal-s-resolution-for-2027-ditch-dependency-on-making-things-difficult"
     },
     {
       "published_at": "2026-12-21T15:30:00+00:00",
@@ -348,35 +853,6 @@
       "id": "lazio-assure-they-will-avoid-transfer-restrictions-in-january-2027-window"
     },
     {
-      "published_at": "2026-12-21T15:17:00+00:00",
-      "updated_at": "2026-12-21T15:17:00+00:00",
-      "title": "\"It's being whispered\" – Bayern rumored to offer Neuer a contract extension",
-      "summary": "Richard Golz suggests sources close to FC Bayern have overheard talk of the 40-year-old shot-stopper getting a new deal",
-      "category": [
-        "Bundesliga",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://bulinews.com/i/1280/23217.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension?bn_feed_preview=1797866220.cea20f9899499b8d542b52b0220edb889d3d5fbcbfe8f66398164d41f717983b"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/being-whispered-bayern-rumored-offer-neuer-contract-extension?bn_feed_preview=1797866220.cea20f9899499b8d542b52b0220edb889d3d5fbcbfe8f66398164d41f717983b"
-      },
-      "byline": "Ultan Corcoran",
-      "confirmed_by": [],
-      "id": "it-s-being-whispered-bayern-rumored-to-offer-neuer-a-contract-extension"
-    },
-    {
       "published_at": "2026-12-21T15:00:00+00:00",
       "updated_at": "2026-12-21T15:00:00+00:00",
       "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
@@ -402,6 +878,33 @@
       },
       "confirmed_by": [],
       "id": "does-being-top-or-bottom-of-premiership-at-christmas-mean-triumph-and-misery"
+    },
+    {
+      "published_at": "2026-12-21T14:52:15+00:00",
+      "updated_at": "2026-12-21T14:52:15+00:00",
+      "title": "Martinez confirmed as new USA manager",
+      "summary": "Former Portugal boss Roberto Martinez confirmed as the new USA national team manager",
+      "category": [
+        "Coach"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/9ff5/live/25a703e0-fb1a-11f1-ba4c-1bc97b323afe.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cvp86877252eo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "martinez-confirmed-as-new-usa-manager"
     },
     {
       "published_at": "2026-12-21T14:52:00+00:00",
@@ -468,34 +971,6 @@
       "id": "h-r-g-r-messi-hattrick-i-carlos-tevez-hyllningsmatch"
     },
     {
-      "published_at": "2026-12-21T14:01:54+00:00",
-      "updated_at": "2026-12-21T14:01:54+00:00",
-      "title": "Roberto Martínez accepts USMNT job eager to lead the ‘underdogs’ again",
-      "summary": "Vision for team: ‘Be arrogant and take risks’ US Soccer spoke to 15 candidates to replace Pochettino Ex-Portugal boss will relocate to Georgia for role Roberto Martínez is back in international management, announced Monday morning as the new coach of the US men’s national team. The Spaniard fills a position that was vacant for merely a month after Mauricio Pochettino’s departure for Manchester United. The US will be his third national team appointment, after six years with Belgium and, more recently, three years at the helm of Portugal.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/a37fbcc3834e3e4a0ec10c8cca89b34167abfee5/0_0_4035_3229/master/4035.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1927143c27c13a0a5a9df0fbbf06cbdd",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/21/roberto-martinez-usmnt-hired-coach"
-      },
-      "byline": "Jeff Rueter",
-      "confirmed_by": [],
-      "id": "roberto-mart-nez-accepts-usmnt-job-eager-to-lead-the-underdogs-again"
-    },
-    {
       "published_at": "2026-12-21T13:54:00+00:00",
       "updated_at": "2026-12-21T13:54:00+00:00",
       "title": "Injured Bayern star takes next step forward in recovery",
@@ -526,10 +1001,37 @@
       "id": "injured-bayern-star-takes-next-step-forward-in-recovery"
     },
     {
+      "published_at": "2026-12-21T13:46:04+00:00",
+      "updated_at": "2026-12-21T13:46:04+00:00",
+      "title": "Rykte: El Khannouss mamma med uppmaning till Man United",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdklLeTV1NVlQdEdqZ2xfNzJpdEN4Y0VHVmNnc240LTBMS2ZWMllXVnBVM21Sd3RabWRyS092MWJoZ29BZmxabUpJVS1CSzg0T3JnVmlkVWdMa2VJclptV1dKQXFRdk5OZmhWOW5nT1pnRXNDZjA2cm1Zd3NaR25Xc0xnamdDenBvRzktT0tyVUtKZnhxLVpmNzJhOXFRR2FsdU9XU3VPYTJqdw?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdklLeTV1NVlQdEdqZ2xfNzJpdEN4Y0VHVmNnc240LTBMS2ZWMllXVnBVM21Sd3RabWRyS092MWJoZ29BZmxabUpJVS1CSzg0T3JnVmlkVWdMa2VJclptV1dKQXFRdk5OZmhWOW5nT1pnRXNDZjA2cm1Zd3NaR25Xc0xnamdDenBvRzktT0tyVUtKZnhxLVpmNzJhOXFRR2FsdU9XU3VPYTJqdw?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "rykte-el-khannouss-mamma-med-uppmaning-till-man-united"
+    },
+    {
       "published_at": "2026-12-21T13:43:56+00:00",
       "updated_at": "2026-12-21T13:43:56+00:00",
       "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
-      "summary": "Club’s film-producer owner lets rip on social media post and in TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of denying them the right to dream , scored six times against this season’s other great surprise package, Frosinone, to end 2026 five points clear in top spot. Their neighbours Roma, who started this season with title aspirations, signed off with a 3-0 defeat to a Juventus side whose manager was supposed to be at risk.",
+      "summary": "Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of denying them the right to dream , scored six times against this season’s other great surprise package, Frosinone, to end 2026 five points clear in top spot. Their neighbours Roma, who started this season with title aspirations, signed off with a 3-0 defeat by a Juventus side whose manager was supposed to be at risk.",
       "category": [
         "Serie A"
       ],
@@ -586,33 +1088,6 @@
       "id": "they-re-talking-about-bayern-barcelona-atletico-milan-tresoldi-opens-up-on-growing-transfe"
     },
     {
-      "published_at": "2026-12-21T13:39:03+00:00",
-      "updated_at": "2026-12-21T13:39:03+00:00",
-      "title": "Rykte: El Khannouss mamma med uppmaning till Man United",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdklLeTV1NVlQdEdqZ2xfNzJpdEN4Y0VHVmNnc240LTBMS2ZWMllXVnBVM21Sd3RabWRyS092MWJoZ29BZmxabUpJVS1CSzg0T3JnVmlkVWdMa2VJclptV1dKQXFRdk5OZmhWOW5nT1pnRXNDZjA2cm1Zd3NaR25Xc0xnamdDenBvRzktT0tyVUtKZnhxLVpmNzJhOXFRR2FsdU9XU3VPYTJqdw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdklLeTV1NVlQdEdqZ2xfNzJpdEN4Y0VHVmNnc240LTBMS2ZWMllXVnBVM21Sd3RabWRyS092MWJoZ29BZmxabUpJVS1CSzg0T3JnVmlkVWdMa2VJclptV1dKQXFRdk5OZmhWOW5nT1pnRXNDZjA2cm1Zd3NaR25Xc0xnamdDenBvRzktT0tyVUtKZnhxLVpmNzJhOXFRR2FsdU9XU3VPYTJqdw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "rykte-el-khannouss-mamma-med-uppmaning-till-man-united"
-    },
-    {
       "id": "youtube-wSDkVGl78Bc",
       "title": "DEAL DONE! OUT OF PROJECT! TWO WANT TO LEAVE! UNITED SAY NO! KOVACIĆ, LISANDRO, BALDE, GARNACHO…",
       "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
@@ -638,36 +1113,6 @@
       ],
       "confirmed_by": [],
       "language": "en"
-    },
-    {
-      "published_at": "2026-12-21T12:56:00+00:00",
-      "updated_at": "2026-12-21T12:56:00+00:00",
-      "title": "Bayern lean towards avoiding January striker signing as Kane closes in on return",
-      "summary": "Bayern Munich are reportedly not currently expecting to sign a striker in January given Harry Kane's progress on the injury front",
-      "category": [
-        "Bundesliga",
-        "Transfer",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://bulinews.com/i/1280/23211.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return?bn_feed_preview=1797857760.ca94b1c8787391f969d84d2a523bd8ac97887d8c54edf436d0e408f1af1a5783"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/bayern-lean-towards-avoiding-january-striker-signing-kane-closes-return?bn_feed_preview=1797857760.ca94b1c8787391f969d84d2a523bd8ac97887d8c54edf436d0e408f1af1a5783"
-      },
-      "byline": "Rune Gjerulff",
-      "confirmed_by": [],
-      "id": "bayern-lean-towards-avoiding-january-striker-signing-as-kane-closes-in-on-return"
     },
     {
       "published_at": "2026-12-21T12:50:00+00:00",
@@ -699,33 +1144,6 @@
       "byline": "Rune Gjerulff",
       "confirmed_by": [],
       "id": "matth-us-warns-bayern-against-january-move-for-havertz-as-he-backs-injured-stars-to-recove"
-    },
-    {
-      "published_at": "2026-12-21T12:50:00+00:00",
-      "updated_at": "2026-12-21T12:50:00+00:00",
-      "title": "Officiellt: HIF värvar Allbäck",
-      "summary": "Officiellt: HIF värvar Allbäck Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1JveERUSV81ZE1rMkhDX1pKclhfOGxzNktvWDRmVWJFQzA5MTlzX0Nlem1HaWEwbUxqLUtLZVdBZHU5WjFZTGI4QlBpY0xGTllMazZaa3NkVTlLUXpkMG1Ka0VWNkR2MHpFdG11bHplRFo3SHRwQ1NvMmtiYU9LVGhsclBtQQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPV1JveERUSV81ZE1rMkhDX1pKclhfOGxzNktvWDRmVWJFQzA5MTlzX0Nlem1HaWEwbUxqLUtLZVdBZHU5WjFZTGI4QlBpY0xGTllMazZaa3NkVTlLUXpkMG1Ka0VWNkR2MHpFdG11bHplRFo3SHRwQ1NvMmtiYU9LVGhsclBtQQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "officiellt-hif-v-rvar-allb-ck"
     },
     {
       "published_at": "2026-12-21T12:46:16+00:00",
@@ -811,35 +1229,6 @@
       "id": "wsl-talking-points-mead-back-among-goals-as-earps-saves-another-penalty"
     },
     {
-      "published_at": "2026-12-21T11:08:29+00:00",
-      "updated_at": "2026-12-21T11:08:29+00:00",
-      "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
-      "summary": "Australia striker is club’s joint all-time top goalscorer Gotham likely to demand large fee for 33-year-old Chelsea are exploring the possibility of re-signing Sam Kerr in the January transfer window, the Guardian can reveal. The 33-year-old Australia striker left Chelsea at the end of last season following a trophy-laden six-and-a-half-year spell in which she became the club’s joint all-time top goalscorer with Fran Kirby on 116 goals. She moved to Gotham FC in June and scored four times and provided four assists for the National Women’s Soccer League side, helping them finish top of the tabl",
-      "category": [
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "chelsea",
-      "image": "https://i.guim.co.uk/img/media/2d85d8a5bf7724d563dfc084c76e8d696bef7234/234_0_1613_1290/master/1613.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e9933b72a4beb2b479bfd3c3b955f9e",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc"
-      },
-      "byline": "Exclusive by Tom Garry",
-      "confirmed_by": [],
-      "id": "chelsea-exploring-possible-re-signing-of-sam-kerr-from-gotham-fc-in-january"
-    },
-    {
       "published_at": "2026-12-21T11:00:12+00:00",
       "updated_at": "2026-12-21T11:00:12+00:00",
       "title": "SVT fortsätter visa damallsvenskan 2027",
@@ -867,14 +1256,40 @@
       "id": "svt-forts-tter-visa-damallsvenskan-2027"
     },
     {
+      "published_at": "2026-12-21T10:59:09+00:00",
+      "updated_at": "2026-12-21T10:59:09+00:00",
+      "title": "Klart: Halldorsdottir lämnar AIK - klar för MFF",
+      "summary": "Klart: Halldorsdottir lämnar AIK - klar för MFF Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVlPZUsyQ3k2Sm5LVzk5Q2FMVW1fb1VVal9RaVlWLURXQjZwUUFpR0V1U1JNUllqMHdRWWJNVnZaSlFhenlCMUlPX0xfaWpreUdCXzR2QnNKQkJNZVpUbjFDaUM3cEEyUGpNLW00ZUI4dl82VkVoX20yV2s4eXNueklxY0RNRUtOckhHOXhPWQ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPLVlPZUsyQ3k2Sm5LVzk5Q2FMVW1fb1VVal9RaVlWLURXQjZwUUFpR0V1U1JNUllqMHdRWWJNVnZaSlFhenlCMUlPX0xfaWpreUdCXzR2QnNKQkJNZVpUbjFDaUM3cEEyUGpNLW00ZUI4dl82VkVoX20yV2s4eXNueklxY0RNRUtOckhHOXhPWQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-halldorsdottir-l-mnar-aik-klar-f-r-mff"
+    },
+    {
       "published_at": "2026-12-21T10:44:59+00:00",
       "updated_at": "2026-12-21T10:44:59+00:00",
       "title": "Tottenham agree to sell Richarlison to Trabzonspor",
       "summary": "Brazil forward has been out in cold since start of season Deal to Turkish club would include €2m in add-ons Tottenham have agreed a deal with Trabzonspor for the sale of Richarlison in January for €10m plus €2m in add-ons. Spurs are keen for the Brazil forward to accept the move, although he could have other options and would prefer to stay in the Premier League. What the talks with Trabzonspor have established is the figure at which the club are prepared to do business for a player who has been out in the cold since the beginning of the season.",
       "category": [
         "Premier League",
-        "Transfer",
-        "Football"
+        "Transfer"
       ],
       "status": "Reported by several outlets",
       "entity": "",
@@ -887,10 +1302,6 @@
           "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
         },
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
         }
@@ -901,10 +1312,6 @@
         "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
       },
       "confirmed_by": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/21/tottenham-agree-deal-richarlison-trabzonspor"
@@ -938,60 +1345,6 @@
       },
       "confirmed_by": [],
       "id": "h-r-avbryts-matchen-spelarna-flyr-bisv-rmen"
-    },
-    {
-      "published_at": "2026-12-21T08:00:00+00:00",
-      "updated_at": "2026-12-21T08:00:00+00:00",
-      "title": "Merson: Chelsea could become Arsenal's closest challengers",
-      "summary": "Paul Merson believes that Chelsea could put themselves in position to become Arsenal's nearest challengers with a good run over their next Premier League games, but could equally find themselves falling out of top-four contention",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "arsenal",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-merse-says-chelsea_7433152.jpg?20261214163443&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13623817/chelseas-could-become-arsenals-closest-premier-league-title-challengers-says-paul-merson"
-      },
-      "confirmed_by": [],
-      "id": "merson-chelsea-could-become-arsenal-s-closest-challengers"
-    },
-    {
-      "published_at": "2026-12-21T06:49:31+00:00",
-      "updated_at": "2026-12-21T06:49:31+00:00",
-      "title": "'I felt I was representing all girls' - life as a female Premier League official",
-      "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "i-felt-i-was-representing-all-girls-life-as-a-female-premier-league-official"
     },
     {
       "id": "youtube-ET6Sk-UQvco",
@@ -1161,98 +1514,6 @@
       "id": "how-la-liga-bundesliga-serie-a-and-ligue-1-stand-at-winter-break"
     },
     {
-      "published_at": "2026-12-20T20:46:00+00:00",
-      "updated_at": "2026-12-20T20:46:00+00:00",
-      "title": "Frankfurt enquire about Sporting defender ahead of January window",
-      "summary": "Eintracht Frankfurt have reportedly made an approach to sign Greece international Georgios Vagiannidis on loan from Sporting CP during the January transfer window",
-      "category": [
-        "Bundesliga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://bulinews.com/i/1280/23207.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis?bn_feed_preview=1797799560.a68347747a8005ff8d4ae091d659bbc951db1348f593ae57e2300c2685494cf3"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/frankfurt-enquire-sporting-defender-georgios-vagiannidis?bn_feed_preview=1797799560.a68347747a8005ff8d4ae091d659bbc951db1348f593ae57e2300c2685494cf3"
-      },
-      "byline": "Regan Horn",
-      "confirmed_by": [],
-      "id": "frankfurt-enquire-about-sporting-defender-ahead-of-january-window"
-    },
-    {
-      "published_at": "2026-12-20T20:40:39+00:00",
-      "updated_at": "2026-12-20T20:40:39+00:00",
-      "title": "'The team is alive' - Pochettino on Arsenal defeat",
-      "summary": "Manchester United manager Mauricio Pochettino says there were \"a lot of positives\" and believes \"the team is alive\" despite their 3-2 defeat to Arsenal leaving them bottom of the Premier League at Christmas",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "arsenal",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/c7dc/live/56a7f870-fca8-11f1-83aa-1be806eb3ef7.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c6744jql9z4eo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "the-team-is-alive-pochettino-on-arsenal-defeat"
-    },
-    {
-      "published_at": "2026-12-20T20:03:21+00:00",
-      "updated_at": "2026-12-20T20:03:21+00:00",
-      "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-      "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas",
-      "category": [
-        "Premier League",
-        "Bundesliga"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "arsenal",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/2-bundesliga-topspiel-magdeburg-edge-bochum-five-goal-thriller-extend-unbeaten-run?bn_feed_preview=1797715920.e5798a2de9c2ea8d7e7c13595e319508d34fdcf31cbbd9fd12903dcec34624a0"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/2-bundesliga-topspiel-magdeburg-edge-bochum-five-goal-thriller-extend-unbeaten-run?bn_feed_preview=1797715920.e5798a2de9c2ea8d7e7c13595e319508d34fdcf31cbbd9fd12903dcec34624a0"
-        }
-      ],
-      "id": "arsenal-edge-five-goal-contest-to-leave-man-utd-bottom-at-christmas"
-    },
-    {
       "published_at": "2026-12-20T19:13:16+00:00",
       "updated_at": "2026-12-20T19:13:16+00:00",
       "title": "Another collapse and a worrying injury - Palace rue latest costly finale",
@@ -1278,70 +1539,6 @@
       },
       "confirmed_by": [],
       "id": "another-collapse-and-a-worrying-injury-palace-rue-latest-costly-finale"
-    },
-    {
-      "id": "youtube-82iShHVMLu0",
-      "title": "🤯 UNITED 20TH! 😳 SIGNINGS PRIORITY, BUDGET, PLAN! BASSEY, BALDE, DE BRUYNE, MATETA, RENATO VEIGA…",
-      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
-      "published_at": "2026-12-20T18:24:50+00:00",
-      "updated_at": "2026-12-20T18:24:50+00:00",
-      "category": [
-        "Experter"
-      ],
-      "status": "Originalkälla",
-      "content_format": "video",
-      "experts": [
-        "Fabrizio Romano"
-      ],
-      "main_source": {
-        "name": "Fabrizio Romano på YouTube",
-        "url": "https://www.youtube.com/watch?v=82iShHVMLu0"
-      },
-      "sources": [
-        {
-          "name": "Fabrizio Romano på YouTube",
-          "url": "https://www.youtube.com/watch?v=82iShHVMLu0"
-        }
-      ],
-      "confirmed_by": [],
-      "language": "en"
-    },
-    {
-      "published_at": "2026-12-20T18:24:49+00:00",
-      "updated_at": "2026-12-20T18:24:49+00:00",
-      "title": "Manchester United sist i Premier League efter förlust mot Arsenal",
-      "summary": "Bottom at Christmas has become something of an obsession of late but in a division without a dud side Mauricio Pochettino’s men are frontrunners The last 10 minutes of the game at Selhurst Park between Crystal Palace and Manchester United were some of the greatest entertainment Sunday night TV has delivered in the UK. Who needs Antiques Roadshow or Ski Sunday (RIP) when you’re offered a variety of Palace players kicking the ball as far as they can in no particular direction? At how much will one of those nice old men with a moustache value this Jacobean armoire belonging to a middle-aged coupl",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "arsenal",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.59/0.37/0a48df5f10e8862b4431d6da043267cefa040d5ff0c6323d2044b5bd0ddf2c8a",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/manchester-united-sist-i-premier-league"
-      },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/17/manchester-united-premier-league-christmas-bottom-table-mauricio-pochettino"
-        }
-      ],
-      "id": "manchester-united-sist-i-premier-league-efter-f-rlust-mot-arsenal"
     },
     {
       "published_at": "2026-12-20T17:58:08+00:00",
@@ -1370,34 +1567,6 @@
       },
       "confirmed_by": [],
       "id": "milan-eyeing-napoli-s-rrahmani-and-three-other-targets-after-gila-injury"
-    },
-    {
-      "published_at": "2026-12-20T17:25:11+00:00",
-      "updated_at": "2026-12-20T17:25:11+00:00",
-      "title": "The Guardian view on Gianni Infantino’s re-election campaign: football deserves better – but money is talking | Editorial",
-      "summary": "Despite multiple damning revelations, Fifa’s president is the favourite to win a fourth term in office in March. Fans must hope for a shock result That there is to be no 2026 winner of the Fifa peace prize must count as one of the least surprising outcomes of the sporting year. Gianni Infantino’s craven invention of the award was intended to serve a single function last December: the flattery of Donald Trump, as the US prepared to host the men’s World Cup competition and Mr Infantino conducted secret negotiations to sell a future stake in the competition to US private equity.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/97a72fdc47aaebcb31092e4eec9ca48da312333e/506_0_3975_3181/master/3975.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=c5517707dc64c2568dd3ff2a6cc7cfa4",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/commentisfree/2026/dec/20/the-guardian-view-on-gianni-infantinos-re-election-campaign-football-deserves-better-but-money-is-talking"
-      },
-      "byline": "Editorial",
-      "confirmed_by": [],
-      "id": "the-guardian-view-on-gianni-infantino-s-re-election-campaign-football-deserves-better-but-"
     },
     {
       "published_at": "2026-12-20T17:07:40+00:00",
@@ -1484,43 +1653,6 @@
       "id": "juventus-eye-move-for-atalanta-left-back-bernasconi"
     },
     {
-      "published_at": "2026-12-20T11:57:00+00:00",
-      "updated_at": "2026-12-20T11:57:00+00:00",
-      "title": "Bayern ready to target Liverpool youngster Rio Ngumoha",
-      "summary": "FC Bayern are reportedly ready to swoop for the highly-rated Rio Ngumoha, should his contract negotiations with Liverpool fall through",
-      "category": [
-        "Premier League",
-        "Bundesliga"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-club-blog_7326701.jpg?20260820165421&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/bayern-munich-ready-target-liverpool-youngster-rio-ngumoha?bn_feed_preview=1797767820.99ce8112286d801a0c5ae0852cc1156660badb3119ed9f8701e948b797d1c076"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      },
-      "confirmed_by": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/bayern-munich-ready-target-liverpool-youngster-rio-ngumoha?bn_feed_preview=1797767820.99ce8112286d801a0c5ae0852cc1156660badb3119ed9f8701e948b797d1c076"
-        }
-      ],
-      "id": "bayern-ready-to-target-liverpool-youngster-rio-ngumoha"
-    },
-    {
       "published_at": "2026-12-20T07:43:20+00:00",
       "updated_at": "2026-12-20T07:43:20+00:00",
       "title": "Vilt firande i Ungern – efter målvakten Peter Szappanos kvittering",
@@ -1575,34 +1707,6 @@
       "id": "roma-handed-3-0-defeat-by-juve-milan-frustrated-in-como-draw"
     },
     {
-      "published_at": "2026-12-19T22:05:07+00:00",
-      "updated_at": "2026-12-19T22:05:07+00:00",
-      "title": "Raphinhas nya show för Barcelona – bjöd på fräckis",
-      "summary": "Raphinha har fullkomligt öst in mål för Barcelona den här säsongen. Mot Real Sociedad fortsatte showen – två mål efter en fräckis. – Det är löjligt, säger Marcelo Fernandez i Disney+",
-      "category": [
-        "Sverige",
-        "La Liga"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "barcelona",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.24/0.31/15958be066916c2372e37cf9d2bf85e71707bffb88bbfb5148ac725be38bca62",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/raphinhas-nya-show-for-barcelona-bjod-pa-frackis"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/raphinhas-nya-show-for-barcelona-bjod-pa-frackis"
-      },
-      "confirmed_by": [],
-      "id": "raphinhas-nya-show-f-r-barcelona-bj-d-p-fr-ckis"
-    },
-    {
       "published_at": "2026-12-19T21:01:00+00:00",
       "updated_at": "2026-12-19T21:01:00+00:00",
       "title": "Uppgifter: Mäenpää klar för Seinäjoen",
@@ -1655,61 +1759,6 @@
       },
       "confirmed_by": [],
       "id": "ac-milan-vs-como-serie-a-official-week-16-line-ups"
-    },
-    {
-      "published_at": "2026-12-19T15:42:34+00:00",
-      "updated_at": "2026-12-19T15:42:34+00:00",
-      "title": "Haltande Nathalie Björn utbytt när Chelsea vann",
-      "summary": "Landslagskaptenen Nathalie Björn haltade runt på planen i slutet av Chelseas ligamöte med Brighton. Med drygt tio minuter kvar att spela byttes mittbacken ut när det blev seger med 2–1 på bortaplan för Londonklubben",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "chelsea",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.77/0.41/cad9358fcbd33762e337da539fe851eb281dad07d56a642daae69b481217ab65",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/haltande-nathalie-bjorn-utbytt-nar-chelsea-vann"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/haltande-nathalie-bjorn-utbytt-nar-chelsea-vann"
-      },
-      "confirmed_by": [],
-      "id": "haltande-nathalie-bj-rn-utbytt-n-r-chelsea-vann"
-    },
-    {
-      "published_at": "2026-12-19T13:25:39+00:00",
-      "updated_at": "2026-12-19T13:25:39+00:00",
-      "title": "Official: Juventus confirm 23-man squad for Roma and make decision on Yildiz",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZk5QVlZPenl3TFpRcjUyWVJZQ3F4TjJ4SUxjdWtHYWczaXdZTXo3aGg0M2tWdjVkTzVEdnFkUjR6QXpzN3kzbWFYZ2lwQjhTYVJ3SkZXeVlnYjRQVjl6Nmgwdm1jMm9rZUJza21FeGh5OG9hZHFVcHpicG9SZF9JbdIBhgFBVV95cUxPcmVCOGE2YV9IcVpVVEFSYklsZDZZUHptZVd6YV9aazRfRGZ4YkJpa3NiaXpHdXJhdXZiZ0YwMkNkeWVnVFdlNllQb2F0LVNjdEV3VjVtc3J4b3RlSU5iVUVLYWk4bjZ4ZUl1OHRHSjhoX1F3SFhacmdWN2tqMVNPbVRUeG5Ydw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZk5QVlZPenl3TFpRcjUyWVJZQ3F4TjJ4SUxjdWtHYWczaXdZTXo3aGg0M2tWdjVkTzVEdnFkUjR6QXpzN3kzbWFYZ2lwQjhTYVJ3SkZXeVlnYjRQVjl6Nmgwdm1jMm9rZUJza21FeGh5OG9hZHFVcHpicG9SZF9JbdIBhgFBVV95cUxPcmVCOGE2YV9IcVpVVEFSYklsZDZZUHptZVd6YV9aazRfRGZ4YkJpa3NiaXpHdXJhdXZiZ0YwMkNkeWVnVFdlNllQb2F0LVNjdEV3VjVtc3J4b3RlSU5iVUVLYWk4bjZ4ZUl1OHRHSjhoX1F3SFhacmdWN2tqMVNPbVRUeG5Ydw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "official-juventus-confirm-23-man-squad-for-roma-and-make-decision-on-yildiz"
     },
     {
       "published_at": "2026-12-19T13:06:41+00:00",
@@ -1775,75 +1824,60 @@
       "id": "kolo-muani-can-t-wait-for-juventus-return-after-suspension-must-improve-in-terms-of-qualit"
     },
     {
-      "published_at": "2026-12-19T10:00:00+00:00",
-      "updated_at": "2026-12-19T10:00:00+00:00",
-      "title": "'Not many places better than Villa' - McGinn ahead of Rogers & Martinez reunion",
-      "summary": "John McGinn will face off against some familiar faces in Morgan Rogers and Emiliano Martinez versus Chelsea but rather than reminiscing on the past, the Aston Villa captain has full focus on taking the club to new heights in the future",
+      "published_at": "2026-12-19T09:38:36+00:00",
+      "updated_at": "2026-12-19T09:38:36+00:00",
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "summary": "Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid were also handed away trips to lower-division hosts. The post Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16 appeared first on Football España",
       "category": [
-        "Football"
+        "La Liga"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-john-mcginn_7436435.jpg?20261218113038&outputformat=webp",
+      "club": "real-madrid",
+      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/football.jpg",
       "sources": [
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
+          "name": "Football España",
+          "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13625288/john-mcginn-exclusive-aston-villa-captain-hopeful-for-the-future-ahead-of-morgan-rogers-and-emi-martinez-reunion"
+        "name": "Football España",
+        "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
       },
+      "byline": "Football España Editor",
       "confirmed_by": [],
-      "id": "not-many-places-better-than-villa-mcginn-ahead-of-rogers-martinez-reunion"
+      "id": "real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
     },
     {
-      "published_at": "2026-12-18T21:38:00+00:00",
-      "updated_at": "2026-12-18T21:38:00+00:00",
-      "title": "Serie A leaders Lazio hit six past Frosinone",
-      "summary": "With fans boycotting their home matches and the team suffering a humiliating cup exit, Lazio were a team in crisis. Now they are top of Serie A and aiming for their first title since 2000",
+      "published_at": "2026-12-19T06:34:04+00:00",
+      "updated_at": "2026-12-19T06:34:04+00:00",
+      "title": "Klart: Anton förlänger med Dortmund",
+      "summary": "Klart: Anton förlänger med Dortmund Fotbollskanalen",
       "category": [
-        "Serie A"
+        "Sverige",
+        "Bundesliga"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
+      "club": "borussia-dortmund",
       "image": "",
       "sources": [
         {
-          "name": "BBC Sport",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGalVIdWtUemozYVFMMENmZU5xRllUck15ZERmcV9CbXc0Z0plUEs5ZVdnVDVZOE5wR3ZJdmg4M1RxN3VTUXd4MEFEd2RpVmRxbU1OcDlhcElGNzc4dnZOVmN5TDgwZw?oc=5"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUlqbWNsWUp5YXpBeHFEZnFCTG5jNXp4dmJjOHVfUWF5UVA4ZzIyWm5YclpETlpJc3kzdE90YkN3blRtemNoaXNXVHBLMHJLS0h4cDliS1FlR0Y3LXBJb2hUaTRCOHFRazd1ZG1xN1ZFYUQ0ZHhZOTNZazE1Nm5oRE9zbTAtak5UYVl2dng2MFhMR29aa25yNTlnTVVUN0pMQzN1VlJUbVktOURqOHcycHVQUHF1aHE1M3c?oc=5"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NV9rWlhRaVMyODlUai1jdmNqZ0lTd1hIM3JUUFpuaHRSNlM3ZmtDcWswTlNXNkF5cnQ4V1QzU0lRWTVybW1Xcjh3RF82TlhDT1dZMmNSaWd5MWtJb2stcmJ1Y0d5WWdZUTl2NmtkMUotNVIzbWpCeVVXbG1ZREE?oc=5"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYi16akV6MTFGbmtqUHQzWnVWNWQtbVYyckwxR3Bxblp5MjVvV1pNS2ppVWZTZGU4ai1jRFJqQlpsRUdLOHhXdHdOT0NET3N3M25iRlVtYTI1cktfbVhNY3d6Z2hvU3ZwdkJSazNfVkZtLWljOGp4SFBmOU9RNndBOFliRkZJa1pWcTBxMHAzNA?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "BBC Sport",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGalVIdWtUemozYVFMMENmZU5xRllUck15ZERmcV9CbXc0Z0plUEs5ZVdnVDVZOE5wR3ZJdmg4M1RxN3VTUXd4MEFEd2RpVmRxbU1OcDlhcElGNzc4dnZOVmN5TDgwZw?oc=5"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYi16akV6MTFGbmtqUHQzWnVWNWQtbVYyckwxR3Bxblp5MjVvV1pNS2ppVWZTZGU4ai1jRFJqQlpsRUdLOHhXdHdOT0NET3N3M25iRlVtYTI1cktfbVhNY3d6Z2hvU3ZwdkJSazNfVkZtLWljOGp4SFBmOU9RNndBOFliRkZJa1pWcTBxMHAzNA?oc=5"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUlqbWNsWUp5YXpBeHFEZnFCTG5jNXp4dmJjOHVfUWF5UVA4ZzIyWm5YclpETlpJc3kzdE90YkN3blRtemNoaXNXVHBLMHJLS0h4cDliS1FlR0Y3LXBJb2hUaTRCOHFRazd1ZG1xN1ZFYUQ0ZHhZOTNZazE1Nm5oRE9zbTAtak5UYVl2dng2MFhMR29aa25yNTlnTVVUN0pMQzN1VlJUbVktOURqOHcycHVQUHF1aHE1M3c?oc=5"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11NV9rWlhRaVMyODlUai1jdmNqZ0lTd1hIM3JUUFpuaHRSNlM3ZmtDcWswTlNXNkF5cnQ4V1QzU0lRWTVybW1Xcjh3RF82TlhDT1dZMmNSaWd5MWtJb2stcmJ1Y0d5WWdZUTl2NmtkMUotNVIzbWpCeVVXbG1ZREE?oc=5"
-        }
-      ],
-      "id": "serie-a-leaders-lazio-hit-six-past-frosinone"
+      "confirmed_by": [],
+      "id": "klart-anton-f-rl-nger-med-dortmund"
     },
     {
       "published_at": "2026-12-18T18:56:50+00:00",
@@ -1937,59 +1971,60 @@
       "id": "ytterbacken-med-k-nsliga-v-nsterfoten-f-rl-nger"
     },
     {
-      "published_at": "2026-12-18T09:28:00+00:00",
-      "updated_at": "2026-12-18T09:28:00+00:00",
-      "title": "Uppgifter: Flera PSG-stjärnor väntas förlänga",
-      "summary": "Uppgifter: Flera PSG-stjärnor väntas förlänga Fotbollskanalen",
+      "published_at": "2026-12-17T17:00:43+00:00",
+      "updated_at": "2026-12-17T17:00:43+00:00",
+      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
+      "summary": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club.",
       "category": [
-        "Sverige",
-        "Ligue 1"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "psg",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUhTa2NSMEVINzZYNjFuaDhlSUl4cF91OVBOOG52SXFkRXpkenZQakZpY3ZOV0xid0FnRFAzN0E4ZVNsdzFscnFkQUVvdUZTMjhVSXRWdXBtTWtRbkRpN0RzSGdkN2tjR3F2bVljZnh5R1JUM2pDSmRIOU1NSzNjYlBhRnAxaVRKSUFkMWlDYVdkVEdMUjA1NmU1bXo?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRUhTa2NSMEVINzZYNjFuaDhlSUl4cF91OVBOOG52SXFkRXpkenZQakZpY3ZOV0xid0FnRFAzN0E4ZVNsdzFscnFkQUVvdUZTMjhVSXRWdXBtTWtRbkRpN0RzSGdkN2tjR3F2bVljZnh5R1JUM2pDSmRIOU1NSzNjYlBhRnAxaVRKSUFkMWlDYVdkVEdMUjA1NmU1bXo?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-flera-psg-stj-rnor-v-ntas-f-rl-nga"
-    },
-    {
-      "published_at": "2026-12-17T16:26:00+00:00",
-      "updated_at": "2026-12-17T16:26:00+00:00",
-      "title": "Isaksson skriver nytt kontrakt",
-      "summary": "Isaksson skriver nytt kontrakt Fotbollskanalen",
-      "category": [
-        "Sverige"
+        "Football"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "",
+      "image": "https://i.guim.co.uk/img/media/ebff8d4bdbd61144f8e82ab3f125b9a3eb5022f0/856_452_4753_3802/master/4753.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=40a30fbb42497991b847588387dc4f2b",
       "sources": [
         {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUVSNy00ZHhCQ0xEUzJVLTNLZlZpM2c4TmNMcTJNOW1kN3RVZXRDQzdHWnB1OVBIM1dCR1FDQlVjV092RnZFWkJBYW81b3VYTlJuY0diRWNWWkwxZHNEOWY3U2NDbUlLbm5EbHQ3WUFQZUZEZnQ3VUs0NEVGQld2QzBvN2loUzBn?oc=5"
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUVSNy00ZHhCQ0xEUzJVLTNLZlZpM2c4TmNMcTJNOW1kN3RVZXRDQzdHWnB1OVBIM1dCR1FDQlVjV092RnZFWkJBYW81b3VYTlJuY0diRWNWWkwxZHNEOWY3U2NDbUlLbm5EbHQ3WUFQZUZEZnQ3VUs0NEVGQld2QzBvN2loUzBn?oc=5"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
       },
+      "byline": "Sam Dalling",
       "confirmed_by": [],
-      "id": "isaksson-skriver-nytt-kontrakt"
+      "id": "football-was-the-one-that-i-was-willing-to-take-all-the-risks-for-brad-friedel-on-his-long"
+    },
+    {
+      "published_at": "2026-12-17T12:10:37+00:00",
+      "updated_at": "2026-12-17T12:10:37+00:00",
+      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
+      "summary": "The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year. It is a good trait to have as a footballer, especially when returning from such a significant setback, even more so when that setback is so unexpected.",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "tottenham",
+      "image": "https://i.guim.co.uk/img/media/809d9f9218fccbbf7e745a9d4554daf5e48958b0/0_871_3024_2419/master/3024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=20d611f7917672157faef6c4349c8024",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
+      },
+      "byline": "Emillia Hawkins",
+      "confirmed_by": [],
+      "id": "from-brain-surgery-to-wsl-comeback-lenna-gunning-williams-s-rapid-return-for-spurs"
     },
     {
       "published_at": "2026-12-17T07:18:30+00:00",
@@ -2048,6 +2083,34 @@
       "id": "oro-f-r-hjulmand-efter-skada"
     },
     {
+      "published_at": "2026-12-16T10:20:00+00:00",
+      "updated_at": "2026-12-16T10:20:00+00:00",
+      "title": "Officiellt: Timber förlänger med Arsenal",
+      "summary": "Officiellt: Jacob Murphy förlänger med Newcastle Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV93NU54LTQ5S0l4UG5HQVRkM2NhVHNJYjdTM0cxU3JiZ0RJVEZlWU9MbEtjakZ2VlpoUWRScWVORHZQLWEwUXdmVmE2cXdQdXNvNDVZelF2TGJ6UFN1RERKNXdoZmNiVGVuVlE2RVNBOHZSdndMU3IxdUpOVG51V1BTUXNwa01KNkQ3ZDlyS0x2cGIwbjZ5UmFR?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRV93NU54LTQ5S0l4UG5HQVRkM2NhVHNJYjdTM0cxU3JiZ0RJVEZlWU9MbEtjakZ2VlpoUWRScWVORHZQLWEwUXdmVmE2cXdQdXNvNDVZelF2TGJ6UFN1RERKNXdoZmNiVGVuVlE2RVNBOHZSdndMU3IxdUpOVG51V1BTUXNwa01KNkQ3ZDlyS0x2cGIwbjZ5UmFR?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "officiellt-timber-f-rl-nger-med-arsenal"
+    },
+    {
       "id": "acast-are-bayern-munich-in-crisis",
       "title": "Ornstein latest: Are Bayern Munich in crisis?",
       "summary": "Lyssna på The Athletics originalavsnitt.",
@@ -2073,61 +2136,6 @@
       ],
       "confirmed_by": [],
       "language": "en"
-    },
-    {
-      "published_at": "2026-12-15T12:37:00+00:00",
-      "updated_at": "2026-12-15T12:37:00+00:00",
-      "title": "Officiellt: Jacob Murphy förlänger med Newcastle",
-      "summary": "Officiellt: Jacob Murphy förlänger med Newcastle Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFlRQ1dPdTVkVUVSenZCU0RUcUhrcWZjNy1ySDBoQzR3b3lFZ1BQZnZYc1RJc3pxMFhOY0hYOTJBeENGQnB5VXo0QkZ4cVJwUHkzSUdhWGpjSWdMR2dBYUZKZlFsdWNVeFVjZGhjdVRZNDA3azRIUFR5emotRnZKNW05OU1qeFIxSU1ySDRwSFZGUFRGOVJ2YTRLUUNFbzcw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOFlRQ1dPdTVkVUVSenZCU0RUcUhrcWZjNy1ySDBoQzR3b3lFZ1BQZnZYc1RJc3pxMFhOY0hYOTJBeENGQnB5VXo0QkZ4cVJwUHkzSUdhWGpjSWdMR2dBYUZKZlFsdWNVeFVjZGhjdVRZNDA3azRIUFR5emotRnZKNW05OU1qeFIxSU1ySDRwSFZGUFRGOVJ2YTRLUUNFbzcw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "officiellt-jacob-murphy-f-rl-nger-med-newcastle"
-    },
-    {
-      "published_at": "2026-12-15T11:28:47+00:00",
-      "updated_at": "2026-12-15T11:28:47+00:00",
-      "title": "Serie A clubs on alert as Hojbjerg release clause revealed",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBickVIZGZEZ25tNXZiWVdiS1dvSDljX3Y5TlBIMGRCWWJwTGlRcUliaDkxeGJnMmkxQVB1THZuczRQbVJfaVNnUUJjdTdHZXFjN2FyeWtwWnpmbEhJdjFFZkcwekNfTTU4VVNNVlNwTGdxNk8tbEdpZU5nd9IBgAFBVV95cUxObUJEWVZOTFBacWs3aFhqdldSSHVxOHgzTmZJOWhLYlFXZlVXNXdObEZRYklTa3cwMXlHSk83XzlHNDVDQTdXMzAtQU51NDBpTXhfTllGUGlrM0J1eHJIaTRTamo2WUV5MjV0OUhmZFpkM3R2VWdCMDNoQmJZWVNUdQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBickVIZGZEZ25tNXZiWVdiS1dvSDljX3Y5TlBIMGRCWWJwTGlRcUliaDkxeGJnMmkxQVB1THZuczRQbVJfaVNnUUJjdTdHZXFjN2FyeWtwWnpmbEhJdjFFZkcwekNfTTU4VVNNVlNwTGdxNk8tbEdpZU5nd9IBgAFBVV95cUxObUJEWVZOTFBacWs3aFhqdldSSHVxOHgzTmZJOWhLYlFXZlVXNXdObEZRYklTa3cwMXlHSk83XzlHNDVDQTdXMzAtQU51NDBpTXhfTllGUGlrM0J1eHJIaTRTamo2WUV5MjV0OUhmZFpkM3R2VWdCMDNoQmJZWVNUdQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "serie-a-clubs-on-alert-as-hojbjerg-release-clause-revealed"
     },
     {
       "published_at": "2026-12-15T08:29:10+00:00",
@@ -2184,33 +2192,6 @@
       },
       "confirmed_by": [],
       "id": "uppgifter-nusa-h-gst-upp-p-psg-s-lista"
-    },
-    {
-      "published_at": "2026-12-14T21:17:22+00:00",
-      "updated_at": "2026-12-14T21:17:22+00:00",
-      "title": "Profil-intervju: Pelle Olsson",
-      "summary": "Vi satte oss ner med en av Sveriges mest profilerade, och lite underskattade, tränare. Vi gick igenom hans otroliga karriär, med en del historier på vägen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/Z72HOpsvPSqC9zt4c0mcJyKWas9gkfHE3zYDsTp0.jpg",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/profil-intervju-pelle-olsson-704346"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/profil-intervju-pelle-olsson-704346"
-      },
-      "confirmed_by": [],
-      "id": "profil-intervju-pelle-olsson"
     }
   ]
 }
