@@ -1,74 +1,147 @@
 {
-  "updated_at": "2026-12-23T02:23:11.854556+00:00",
+  "updated_at": "2026-12-23T10:03:48.648698+00:00",
   "source_health": {
-    "failed": 1,
+    "failed": 2,
     "total": 14
   },
   "items": [
     {
-      "published_at": "2026-12-23T00:54:10+00:00",
-      "updated_at": "2026-12-23T00:54:10+00:00",
-      "title": "Gattuso gets first trophy with Lazio in Super Cup win over Inter Milan",
-      "summary": "Gustav Isaksen scored twice and Christos Mandas made a pair of crucial saves as Lazio beat Inter Milan 2-1 to win the Italian Super Cup on Tuesday, making a statement about its Serie A ambitions in the process",
+      "published_at": "2026-12-23T10:00:00+00:00",
+      "updated_at": "2026-12-23T10:00:00+00:00",
+      "title": "Saunders all set for Sweden adventure: It was a no-brainer",
+      "summary": "It was the final game of the season in Sweden and Sam Saunders had taken his family to see the club that he will be coaching next year. Djurgarden won in front of a crowd of 21,111 supporters and Saunders noticed his wife taking in the special atmosphere",
       "category": [
-        "Serie A"
+        "Football"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1222%2Fr1763438_1296x729_16%2D9.jpg",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-sam-saunders-djurgardens-if_7439325.png?20261221141034&outputformat=webp",
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/supercoppa-inter-1-2-lazio-isaksen-double/"
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626464/sam-saunders-interview-djurgarden-head-coach-on-his-big-move-to-sweden-after-seven-years-coaching-at-brentford"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50862172/gattuso-first-trophy-lazio-inter-milan-super-cup"
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626464/sam-saunders-interview-djurgarden-head-coach-on-his-big-move-to-sweden-after-seven-years-coaching-at-brentford"
       },
-      "byline": "ESPN News Services",
-      "confirmed_by": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/supercoppa-inter-1-2-lazio-isaksen-double/"
-        }
-      ],
-      "id": "gattuso-gets-first-trophy-with-lazio-in-super-cup-win-over-inter-milan"
+      "confirmed_by": [],
+      "id": "saunders-all-set-for-sweden-adventure-it-was-a-no-brainer"
     },
     {
-      "published_at": "2026-12-23T00:45:23+00:00",
-      "updated_at": "2026-12-23T00:45:23+00:00",
-      "title": "Transfer rumors, news: Man United revive pursuit of USMNT's Antonee Robinson",
-      "summary": "Manchester United are interested in reuniting Antonee Robinson with Mauricio Pochettino.",
+      "published_at": "2026-12-23T09:59:00+00:00",
+      "updated_at": "2026-12-23T09:59:00+00:00",
+      "title": "Klart: Ekblom lämnar Örgryte IS",
+      "summary": "Klart: Ekblom lämnar Örgryte IS Fotbollskanalen",
       "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVlNSF9aX1VkM1UwWEo4QzdjckpTbm02LXlvd1o1Wi12WEw3ZDdFSU9hRVNDck42eG1nbmhDVndKNHdoaWF5UVpJeFFHZVpiaEQ2YlFuYzIzNkxjdUFTSEt5OUxLNTlwbUlTQjZadW5naXZURS14anVJSzNJMHNaZEVhbmpNTDc0NGc?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPbVlNSF9aX1VkM1UwWEo4QzdjckpTbm02LXlvd1o1Wi12WEw3ZDdFSU9hRVNDck42eG1nbmhDVndKNHdoaWF5UVpJeFFHZVpiaEQ2YlFuYzIzNkxjdUFTSEt5OUxLNTlwbUlTQjZadW5naXZURS14anVJSzNJMHNaZEVhbmpNTDc0NGc?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-ekblom-l-mnar-rgryte-is"
+    },
+    {
+      "published_at": "2026-12-23T07:57:04+00:00",
+      "updated_at": "2026-12-23T07:57:04+00:00",
+      "title": "Uppgifter: Hammarby i kontakt om Eliasson-värvning",
+      "summary": "Uppgifter: Hammarby i kontakt om Eliasson-värvning Fotbollskanalen",
+      "category": [
+        "Sverige",
         "Transfer"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1222%2Fr1763398_1296x729_16%2D9.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50855946/transfer-rumors-news-arsenal-fc-porto-victor-froholdt"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
       },
-      "byline": "ESPN",
       "confirmed_by": [],
-      "id": "transfer-rumors-news-man-united-revive-pursuit-of-usmnt-s-antonee-robinson"
+      "id": "uppgifter-hammarby-i-kontakt-om-eliasson-v-rvning"
+    },
+    {
+      "id": "youtube-Dl1UPkjCs1c",
+      "title": "Crazy scene at Santos game 🫣🐈‍⬛🤣",
+      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
+      "published_at": "2026-12-23T07:47:03+00:00",
+      "updated_at": "2026-12-23T07:47:03+00:00",
+      "category": [
+        "Experter"
+      ],
+      "status": "Originalkälla",
+      "content_format": "video",
+      "experts": [
+        "Fabrizio Romano"
+      ],
+      "main_source": {
+        "name": "Fabrizio Romano på YouTube",
+        "url": "https://www.youtube.com/watch?v=Dl1UPkjCs1c"
+      },
+      "sources": [
+        {
+          "name": "Fabrizio Romano på YouTube",
+          "url": "https://www.youtube.com/watch?v=Dl1UPkjCs1c"
+        }
+      ],
+      "confirmed_by": [],
+      "language": "en"
+    },
+    {
+      "published_at": "2026-12-23T07:18:28+00:00",
+      "updated_at": "2026-12-23T07:18:28+00:00",
+      "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
+      "summary": "Atlético Madrid beat Celta 2-0 at Balaídos to end a four-game winless run and close 2026 third in LaLiga. The win came days before Diego Simeone's 15th anniversary in charge, with his renewal still unsettled. The post Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved appeared first on Football España",
+      "category": [
+        "La Liga",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/football-1.jpg",
+      "sources": [
+        {
+          "name": "Football España",
+          "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football España",
+        "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved"
+      },
+      "byline": "Football España Editor",
+      "confirmed_by": [],
+      "id": "atl-tico-end-2026-third-after-bala-dos-win-as-simeone-s-contract-stays-unresolved"
     },
     {
       "published_at": "2026-12-22T23:42:00+00:00",
@@ -439,10 +512,9 @@
       "published_at": "2026-12-22T19:28:20+00:00",
       "updated_at": "2026-12-22T19:28:20+00:00",
       "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Chelsea have announced that their joint all-time top goalscorer Sam Kerr will return to the club just six months after leaving the club as a free agent",
+      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club",
       "category": [
-        "Premier League",
-        "Transfer"
+        "Premier League"
       ],
       "status": "Reported by several outlets",
       "entity": "",
@@ -457,10 +529,6 @@
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc"
         }
       ],
       "language": "en",
@@ -472,10 +540,6 @@
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/news/11095/13626862/sam-kerr-chelseas-joint-record-womens-goalscorer-rejoins-on-three-and-a-half-year-deal"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50858776/sam-kerr-transfer-chelsea-wsl-gotham-fc"
         }
       ],
       "id": "kerr-to-rejoin-chelsea-just-six-months-after-leaving"
@@ -507,6 +571,34 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "frankfurt-s-baum-to-serve-one-game-ban-after-red-card-in-leverkusen"
+    },
+    {
+      "published_at": "2026-12-22T19:00:11+00:00",
+      "updated_at": "2026-12-22T19:00:11+00:00",
+      "title": "Miles better? The running data that could help Premier League teams go the distance",
+      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis.",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/6e5b0f723860d989f9ffe6caa39b7ded11f271e3/260_122_2096_1677/master/2096.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=9519229ba0a848bd5cfc956a1b71cbb0",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
+      },
+      "byline": "Andrew Beasley",
+      "confirmed_by": [],
+      "id": "miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
     },
     {
       "published_at": "2026-12-22T18:56:25+00:00",
@@ -557,7 +649,7 @@
       "published_at": "2026-12-22T18:48:12+00:00",
       "updated_at": "2026-12-22T18:48:12+00:00",
       "title": "Report Lucca ready for Genoa loan move after Napoli failure",
-      "summary": "Napoli are exchanging contracts with Corinthians for midfielder André for €10m plus add-ons, while the",
+      "summary": "Napoli striker Lorenzo Lucca is reportedly on the verge of a loan move to Genoa,",
       "category": [
         "Serie A",
         "Transfer"
@@ -588,8 +680,7 @@
       "title": "Six members of Maradona's medical team guilty of contributing to his death",
       "summary": "Three defendants guilty of homicide with conditional intent by omission and three of negligent homicide A court in Argentina has convicted six members of Diego Maradona’s medical team of homicide over failings and inadequate care that judges concluded led to the football legend’s death in 2020. Three defendants were convicted of homicide with conditional intent by omission, including the lead neurosurgeon overseeing Maradona’s treatment at the time, and three of negligent homicide for failing to act to prevent his death.",
       "category": [
-        "Transfer",
-        "Serie A"
+        "Transfer"
       ],
       "status": "Reported by several outlets",
       "entity": "diego-maradona",
@@ -604,10 +695,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/maradona-medical-team-napoli-death-in-2020/"
         }
       ],
       "language": "en",
@@ -619,50 +706,37 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/22/six-members-diego-maradona-medical-team-convicted-death"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/maradona-medical-team-napoli-death-in-2020/"
         }
       ],
       "id": "six-members-of-maradona-s-medical-team-guilty-of-contributing-to-his-death"
     },
     {
-      "published_at": "2026-12-22T16:59:28+00:00",
-      "updated_at": "2026-12-22T16:59:28+00:00",
-      "title": "Chelsea desperately need help in winter transfer window as loss to Aston Villa serves as a warning",
-      "summary": "Gary Neville says Chelsea's inconsistency and defensive frailties once again proved to be their undoing in their 2-0 home defeat to Aston Villa",
+      "published_at": "2026-12-22T17:50:00+00:00",
+      "updated_at": "2026-12-22T17:50:00+00:00",
+      "title": "Stuttgart keen to give Mittelstädt competition with Le Mans full-back Calodat",
+      "summary": "Stuttgart are hoping to bolster their left wing with a target in mind in the form of FC Le Mans' Lucas Calodat",
       "category": [
-        "Premier League",
-        "Transfer"
+        "Bundesliga"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "chelsea",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-morgan-rogers-chelsea_7439651.jpg?20261221225055&outputformat=webp",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/23252.jpg",
       "sources": [
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa"
+          "name": "Bulinews",
+          "url": "https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat?bn_feed_preview=1797961800.b4e091f3e9faa67e10003164e59718f08baa443d5c19ef372698390cf075c7b9"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13626649/chelsea-0-2-aston-villa-inconsistent-chelsea-once-again-pay-the-price-for-defensive-immaturity-in-home-defeat"
+        "name": "Bulinews",
+        "url": "https://bulinews.com/stuttgart-keen-give-mittelstadt-competition-mans-full-back-calodat?bn_feed_preview=1797961800.b4e091f3e9faa67e10003164e59718f08baa443d5c19ef372698390cf075c7b9"
       },
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50851545/chelsea-transfer-failure-winter-window-loss-aston-villa"
-        }
-      ],
-      "id": "chelsea-desperately-need-help-in-winter-transfer-window-as-loss-to-aston-villa-serves-as-a"
+      "byline": "Ultan Corcoran",
+      "confirmed_by": [],
+      "id": "stuttgart-keen-to-give-mittelst-dt-competition-with-le-mans-full-back-calodat"
     },
     {
       "published_at": "2026-12-22T16:32:04+00:00",
@@ -694,31 +768,34 @@
       "id": "sam-kerr-rejoins-chelsea-from-gotham-fc-in-shock-transfer-deal"
     },
     {
-      "published_at": "2026-12-22T16:15:00+00:00",
-      "updated_at": "2026-12-22T16:15:00+00:00",
-      "title": "Arsenal's clashes with Man Utd and Liverpool among games live on Sky in February",
-      "summary": "Arsenal's heavyweight matches against Liverpool and Manchester United are among the Premier League games to be shown live on Sky Sports in February",
+      "published_at": "2026-12-22T16:01:00+00:00",
+      "updated_at": "2026-12-22T16:01:00+00:00",
+      "title": "Bayern youngster set to leave on loan in January",
+      "summary": "Sky Sports reports David Santos Daiber will be allowed to leave FC Bayern on loan in January",
       "category": [
-        "Premier League"
+        "Bundesliga",
+        "Transfer",
+        "Experter"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "arsenal",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-badges_7380864.jpg?20261019161220&outputformat=webp",
+      "club": "bayern-munich",
+      "image": "https://bulinews.com/i/1280/23244.jpg",
       "sources": [
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
+          "name": "Bulinews",
+          "url": "https://bulinews.com/bayern-youngster-set-leave-loan-january?bn_feed_preview=1797955260.7fbddb37ecabd52394b779ca17f60437abcc768048521bcd661ebe876b805408"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13626432/premier-league-fixtures-on-sky-sports-arsenal-vs-liverpool-and-man-utd-vs-arsenal-among-live-games"
+        "name": "Bulinews",
+        "url": "https://bulinews.com/bayern-youngster-set-leave-loan-january?bn_feed_preview=1797955260.7fbddb37ecabd52394b779ca17f60437abcc768048521bcd661ebe876b805408"
       },
+      "byline": "Eskender Tamrat",
       "confirmed_by": [],
-      "id": "arsenal-s-clashes-with-man-utd-and-liverpool-among-games-live-on-sky-in-february"
+      "id": "bayern-youngster-set-to-leave-on-loan-in-january"
     },
     {
       "published_at": "2026-12-22T15:47:35+00:00",
@@ -940,31 +1017,50 @@
       "id": "why-manzambi-is-such-a-fun-addition-to-the-premier-league"
     },
     {
-      "published_at": "2026-12-22T13:39:25+00:00",
-      "updated_at": "2026-12-22T13:39:25+00:00",
-      "title": "January transfer needs for all 20 Premier League teams",
-      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis.",
+      "published_at": "2026-12-22T14:00:00+00:00",
+      "updated_at": "2026-12-22T14:00:00+00:00",
+      "title": "FFF börjar borta mot AIK!",
+      "summary": "Spelordningen för Allsvenskan 2027 är nu klar. FFF ställs mot följande motstånd i de 30 omgångarna:",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/bl5myBD0y4ijuylc4GPI2bdoOuXQBKUQcJtlR511.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/fff-borjar-borta-mot-aik-704454"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/fff-borjar-borta-mot-aik-704454"
+      },
+      "confirmed_by": [],
+      "id": "fff-b-rjar-borta-mot-aik"
+    },
+    {
+      "published_at": "2026-12-22T13:51:00+00:00",
+      "updated_at": "2026-12-22T13:51:00+00:00",
+      "title": "Every Premier League club's January transfer plans revealed",
+      "summary": "The transfer window re-opens for Premier League clubs from January 1 and runs until Monday February 1 at 11pm; Watch The Transfer Show Christmas special previewing the winter window on Sky Sports News on Tuesday at 4pm and 7pm",
       "category": [
         "Premier League",
         "Transfer"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-premier-league-transfers_7439756.jpg?20261222084601&outputformat=webp",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-transfer-transfers_7440404.jpg?20261223094903&outputformat=webp",
       "sources": [
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams"
         }
       ],
       "language": "en",
@@ -972,27 +1068,18 @@
         "name": "Sky Sports",
         "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams"
-        }
-      ],
-      "id": "january-transfer-needs-for-all-20-premier-league-teams"
+      "confirmed_by": [],
+      "id": "every-premier-league-club-s-january-transfer-plans-revealed"
     },
     {
       "published_at": "2026-12-22T13:27:14+00:00",
       "updated_at": "2026-12-22T13:27:14+00:00",
       "title": "Richarlison agrees to join Trabzonspor from Tottenham",
-      "summary": "Richarlison has verbally agreed to join Trabzonspor as Tottenham finalise a deal worth around €12million, sources have told ESPN",
+      "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side",
       "category": [
         "Premier League"
       ],
-      "status": "Reported by several outlets",
+      "status": "Confirmed",
       "entity": "",
       "entity_type": "players",
       "club": "tottenham",
@@ -1001,10 +1088,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
         }
       ],
       "language": "en",
@@ -1012,12 +1095,7 @@
         "name": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss"
       },
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50857086/richarlison-trabzonspor-tottenhaam"
-        }
-      ],
+      "confirmed_by": [],
       "id": "richarlison-agrees-to-join-trabzonspor-from-tottenham"
     },
     {
@@ -1184,33 +1262,6 @@
       "id": "ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
     },
     {
-      "id": "youtube-crKSqkuIBgI",
-      "title": "CAMARA: DEAL ON! UNITED: CONTACT MADE! DISASTER, RECALL AND NEW LOAN! GOODBYE IN JUNE? SIMAKAN…",
-      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
-      "published_at": "2026-12-22T04:03:11+00:00",
-      "updated_at": "2026-12-22T04:03:11+00:00",
-      "category": [
-        "Experter"
-      ],
-      "status": "Originalkälla",
-      "content_format": "video",
-      "experts": [
-        "Fabrizio Romano"
-      ],
-      "main_source": {
-        "name": "Fabrizio Romano på YouTube",
-        "url": "https://www.youtube.com/watch?v=crKSqkuIBgI"
-      },
-      "sources": [
-        {
-          "name": "Fabrizio Romano på YouTube",
-          "url": "https://www.youtube.com/watch?v=crKSqkuIBgI"
-        }
-      ],
-      "confirmed_by": [],
-      "language": "en"
-    },
-    {
       "published_at": "2026-12-21T23:11:28+00:00",
       "updated_at": "2026-12-21T23:11:28+00:00",
       "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
@@ -1245,51 +1296,6 @@
         }
       ],
       "id": "we-could-have-done-better-alonso-on-chelsea-defeat-by-villa"
-    },
-    {
-      "published_at": "2026-12-21T22:40:58+00:00",
-      "updated_at": "2026-12-21T22:40:58+00:00",
-      "title": "Manchester City’s appeal hearing ‘all finished’ with verdict expected in January",
-      "summary": "Premier League due to publish decision within 30 days Date for verdict may be affected by Christmas period Manchester City’s appeal against a ruling finding them guilty of serious financial misconduct has ended, according to the Times, with a verdict expected in January. City’s lawyer David Pannick told the newspaper that the hearing was “all finished” as he left the International Dispute Resolution Centre in London on Monday evening. Manchester City have been contacted for comment.",
-      "category": [
-        "Premier League",
-        "Football"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-city",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/manchester-city-appeal-hearing-finished-verdict-expected-january-premier-league"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league"
-        }
-      ],
-      "id": "manchester-city-s-appeal-hearing-all-finished-with-verdict-expected-in-january"
     },
     {
       "published_at": "2026-12-21T22:10:53+00:00",
@@ -1503,70 +1509,14 @@
       "id": "liverpool-relaxed-over-ngumoha-will-shut-down-any-winter-approach-from-bayern"
     },
     {
-      "published_at": "2026-12-21T17:30:40+00:00",
-      "updated_at": "2026-12-21T17:30:40+00:00",
-      "title": "Gianni Infantino sidelined Fifa council when pledging to spearhead $75m investment in Trump’s Board of Peace",
-      "summary": "Fifa’s chief financial officer among those not informed Project intended to start in Gaza still not off the ground Gianni Infantino sidelined the Fifa council and other key ­committees when pledging that the world ­governing body would spearhead a $75m investment into the Donald Trump‑led Board of Peace earlier this year. Emails seen by the Guardian show that governance concerns were raised at senior level regarding the commitment made in February by Fifa , which was signed off personally by ­Infantino, to raise money to “foster investment into football for the purpose of helping the recovery",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/ea397c432e651656d349377dcc1cc3a89ecae8a0/484_0_4583_3667/master/4583.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=1a50dca8a32d921dacc022aed82fb913",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/21/gianni-infantino-sidelined-fifa-council-pledging-donald-trump-board-of-peace"
-      },
-      "byline": "Nick Ames and Matt Hughes",
-      "confirmed_by": [],
-      "id": "gianni-infantino-sidelined-fifa-council-when-pledging-to-spearhead-75m-investment-in-trump"
-    },
-    {
-      "published_at": "2026-12-21T14:52:00+00:00",
-      "updated_at": "2026-12-21T14:52:00+00:00",
-      "title": "Falkenberg har erbjudit sex spelare nytt kontrakt",
-      "summary": "Uppgifter: AIK har erbjudit Thelin kontrakt Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXByNFUtWkJWaEVCTzlDV0FITVpJYkNUbUM5SkVNMUhjdFZWZ2JJR2ViZVBXcnFzalJoTmVkeU9OOTFQREx6OHVNYW9XakQ1aERPYXR2NFY5OG1OYm9tUmdvRnRXVEdJR1BNcHNRSnVrZjBvblRrbXhGX0RsZlFLb0tLdzNVRjl0UUdubzNiekVaem5MWkVTWW90dzlwTG1mdkpZ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXByNFUtWkJWaEVCTzlDV0FITVpJYkNUbUM5SkVNMUhjdFZWZ2JJR2ViZVBXcnFzalJoTmVkeU9OOTFQREx6OHVNYW9XakQ1aERPYXR2NFY5OG1OYm9tUmdvRnRXVEdJR1BNcHNRSnVrZjBvblRrbXhGX0RsZlFLb0tLdzNVRjl0UUdubzNiekVaem5MWkVTWW90dzlwTG1mdkpZ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "falkenberg-har-erbjudit-sex-spelare-nytt-kontrakt"
-    },
-    {
       "published_at": "2026-12-21T14:12:13+00:00",
       "updated_at": "2026-12-21T14:12:13+00:00",
       "title": "Här gör Messi hattrick – i Carlos Tevez hyllningsmatch",
       "summary": "Mängder av stjärnor samlades för att spela en hyllningsmatch för Carlos Tevez. Och han fick iklä sig huvudrollen med fyra mål. Men Lionel Messi gjorde ett gott försök att stjäla showen – med ett hattrick",
       "category": [
-        "Sverige",
-        "Football"
+        "Sverige"
       ],
-      "status": "Reported by several outlets",
+      "status": "Confirmed",
       "entity": "lionel-messi",
       "entity_type": "players",
       "club": "",
@@ -1575,10 +1525,6 @@
         {
           "name": "SVT Sport",
           "url": "https://www.svt.se/sport/fotboll/har-gor-messi-hattrick-i-carlos-tevez-hyllningsmatch"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera"
         }
       ],
       "language": "en",
@@ -1586,12 +1532,7 @@
         "name": "SVT Sport",
         "url": "https://www.svt.se/sport/fotboll/har-gor-messi-hattrick-i-carlos-tevez-hyllningsmatch"
       },
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50847186/carlos-tevez-farewell-leo-messi-boca-juniors-bombonera"
-        }
-      ],
+      "confirmed_by": [],
       "id": "h-r-g-r-messi-hattrick-i-carlos-tevez-hyllningsmatch"
     },
     {
@@ -1625,69 +1566,6 @@
       "id": "injured-bayern-star-takes-next-step-forward-in-recovery"
     },
     {
-      "published_at": "2026-12-21T13:42:00+00:00",
-      "updated_at": "2026-12-21T13:42:00+00:00",
-      "title": "\"They're talking about Bayern, Barcelona, Atletico, Milan...\" – Tresoldi opens up on growing transfer speculation",
-      "summary": "Nicolo Tresoldi has revealed how being linked with some of Europe's biggest clubs on a weekly basis is affecting him",
-      "category": [
-        "La Liga",
-        "Serie A",
-        "Bundesliga",
-        "Transfer",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "barcelona",
-      "image": "https://bulinews.com/i/1280/23215.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation?bn_feed_preview=1797860520.6d40660cc4d982d7d1b2b0ea1f89e29ba95e0e28d48c5c37fd57d8724e26073f"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/they-talking-bayern-barcelona-atletico-milan-tresoldi-opens-transfer-speculation?bn_feed_preview=1797860520.6d40660cc4d982d7d1b2b0ea1f89e29ba95e0e28d48c5c37fd57d8724e26073f"
-      },
-      "byline": "Rune Gjerulff",
-      "confirmed_by": [],
-      "id": "they-re-talking-about-bayern-barcelona-atletico-milan-tresoldi-opens-up-on-growing-transfe"
-    },
-    {
-      "published_at": "2026-12-21T12:50:00+00:00",
-      "updated_at": "2026-12-21T12:50:00+00:00",
-      "title": "Matthäus warns Bayern against January move for Havertz as he backs injured stars to recover",
-      "summary": "Lothar Matthäus has made it clear that, should Bayern Munich move for Kai Havertz, the Arsenal forward would be a long-term investment rather than an immediate solution to their current injury crisis",
-      "category": [
-        "Bundesliga",
-        "Transfer",
-        "Injury",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://bulinews.com/i/1280/23210.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover?bn_feed_preview=1797857400.c135261210e6042a858a4d5c9cec23581876da34b5904e6700495bf8d9748a3c"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/matthaus-warns-bayern-against-january-move-for-havertz-backs-injured-squad-recover?bn_feed_preview=1797857400.c135261210e6042a858a4d5c9cec23581876da34b5904e6700495bf8d9748a3c"
-      },
-      "byline": "Rune Gjerulff",
-      "confirmed_by": [],
-      "id": "matth-us-warns-bayern-against-january-move-for-havertz-as-he-backs-injured-stars-to-recove"
-    },
-    {
       "published_at": "2026-12-21T12:46:16+00:00",
       "updated_at": "2026-12-21T12:46:16+00:00",
       "title": "Ice-cool Schick leads Leverkusen’s enviable armada to top of the Bundesliga",
@@ -1714,6 +1592,33 @@
       "byline": "Andy Brassell",
       "confirmed_by": [],
       "id": "ice-cool-schick-leads-leverkusen-s-enviable-armada-to-top-of-the-bundesliga"
+    },
+    {
+      "published_at": "2026-12-21T12:00:00+00:00",
+      "updated_at": "2026-12-21T12:00:00+00:00",
+      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
+      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/12/1600x900/skysports-pochettino-man-utd_7439223.jpg?20261221115901&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
+      },
+      "confirmed_by": [],
+      "id": "merson-man-utd-s-next-two-games-are-their-biggest-in-20-years"
     },
     {
       "published_at": "2026-12-21T11:23:09+00:00",
@@ -1884,35 +1789,6 @@
       "id": "milan-eyeing-napoli-s-rrahmani-and-three-other-targets-after-gila-injury"
     },
     {
-      "published_at": "2026-12-20T17:53:00+00:00",
-      "updated_at": "2026-12-20T17:53:00+00:00",
-      "title": "Uppgifter: Roma trycker på för Gittens-värvning",
-      "summary": "Uppgifter: Roma trycker på för Gittens-värvning Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmdULVZDeDRvby1hbG4zeWFEUDlvdlJXbHNheWVianFad0ZEYmRQclNpVG1hNExUb0IzbC1BWG53cG9KOTlOS3hUZXZoVWdZTllQTVNQZ0RZVmVzQ3JneDhRZ2tYV280YkZWTGxJQ0syWE9xZkhXVUgzNTlZTzZPNUFrcmhMb19IeVBTM0ZoQWcyQlF1NTQ4S0oxVGthMFE?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMmdULVZDeDRvby1hbG4zeWFEUDlvdlJXbHNheWVianFad0ZEYmRQclNpVG1hNExUb0IzbC1BWG53cG9KOTlOS3hUZXZoVWdZTllQTVNQZ0RZVmVzQ3JneDhRZ2tYV280YkZWTGxJQ0syWE9xZkhXVUgzNTlZTzZPNUFrcmhMb19IeVBTM0ZoQWcyQlF1NTQ4S0oxVGthMFE?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-roma-trycker-p-f-r-gittens-v-rvning"
-    },
-    {
       "published_at": "2026-12-20T17:07:40+00:00",
       "updated_at": "2026-12-20T17:07:40+00:00",
       "title": "Här utgår Carl Starfelt skadad – släpper in mål sekunder senare",
@@ -1996,33 +1872,6 @@
       "id": "uppgifter-m-enp-klar-f-r-sein-joen"
     },
     {
-      "published_at": "2026-12-19T18:47:12+00:00",
-      "updated_at": "2026-12-19T18:47:12+00:00",
-      "title": "AC Milan vs. Como: Serie A official Week 16 line-ups",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5peXBEcHo3ZnBjZnNaanYtZURvR3JGWXFZamtBREJpTVNfNk1iRW15UFpEM1p2U1NiSlBRLUppM1RnOE1ReDhsX1JMLU5KV3lYR21ZZzZmdTV4b3hDNDVhdVpEQktqeVhuQjlTWEtQOXlOX2pvYnhiRGR0SlZxQQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5peXBEcHo3ZnBjZnNaanYtZURvR3JGWXFZamtBREJpTVNfNk1iRW15UFpEM1p2U1NiSlBRLUppM1RnOE1ReDhsX1JMLU5KV3lYR21ZZzZmdTV4b3hDNDVhdVpEQktqeVhuQjlTWEtQOXlOX2pvYnhiRGR0SlZxQQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "ac-milan-vs-como-serie-a-official-week-16-line-ups"
-    },
-    {
       "published_at": "2026-12-19T14:45:00+00:00",
       "updated_at": "2026-12-19T14:45:00+00:00",
       "title": "Björn utbytt skadad mot Brighton",
@@ -2049,6 +1898,34 @@
       },
       "confirmed_by": [],
       "id": "bj-rn-utbytt-skadad-mot-brighton"
+    },
+    {
+      "published_at": "2026-12-19T09:38:36+00:00",
+      "updated_at": "2026-12-19T09:38:36+00:00",
+      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
+      "summary": "Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid were also handed away trips to lower-division hosts. The post Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16 appeared first on Football España",
+      "category": [
+        "La Liga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "real-madrid",
+      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/football.jpg",
+      "sources": [
+        {
+          "name": "Football España",
+          "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football España",
+        "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
+      },
+      "byline": "Football España Editor",
+      "confirmed_by": [],
+      "id": "real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
     },
     {
       "published_at": "2026-12-18T19:45:27+00:00",
@@ -2105,6 +1982,50 @@
       },
       "confirmed_by": [],
       "id": "efter-turbulenta-s-songen-ny-hif-tr-nare-presenterad"
+    },
+    {
+      "published_at": "2026-12-18T16:46:47+00:00",
+      "updated_at": "2026-12-18T16:46:47+00:00",
+      "title": "Frosinone vs. Lazio: Serie A Week 16 official line-ups",
+      "summary": "Read the full report at BBC Sport.",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGalVIdWtUemozYVFMMENmZU5xRllUck15ZERmcV9CbXc0Z0plUEs5ZVdnVDVZOE5wR3ZJdmg4M1RxN3VTUXd4MEFEd2RpVmRxbU1OcDlhcElGNzc4dnZOVmN5TDgwZw?oc=5"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUlqbWNsWUp5YXpBeHFEZnFCTG5jNXp4dmJjOHVfUWF5UVA4ZzIyWm5YclpETlpJc3kzdE90YkN3blRtemNoaXNXVHBLMHJLS0h4cDliS1FlR0Y3LXBJb2hUaTRCOHFRazd1ZG1xN1ZFYUQ0ZHhZOTNZazE1Nm5oRE9zbTAtak5UYVl2dng2MFhMR29aa25yNTlnTVVUN0pMQzN1VlJUbVktOURqOHcycHVQUHF1aHE1M3c?oc=5"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KVGlVNG93VnZYM3RmMnIxSTFnWTg0aFp3NUR3cVFHdmdSQzUyZ2d2RkNRRE1YeklYS3F5Um8wX3lSV29ERjBITnVpZmxmUlh6S1R2TVZLZnhueVFOZDBZeG5aNlFsRW1pVGlfZzUwVmRTNDF0YjNKdGNSNA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGalVIdWtUemozYVFMMENmZU5xRllUck15ZERmcV9CbXc0Z0plUEs5ZVdnVDVZOE5wR3ZJdmg4M1RxN3VTUXd4MEFEd2RpVmRxbU1OcDlhcElGNzc4dnZOVmN5TDgwZw?oc=5"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUlqbWNsWUp5YXpBeHFEZnFCTG5jNXp4dmJjOHVfUWF5UVA4ZzIyWm5YclpETlpJc3kzdE90YkN3blRtemNoaXNXVHBLMHJLS0h4cDliS1FlR0Y3LXBJb2hUaTRCOHFRazd1ZG1xN1ZFYUQ0ZHhZOTNZazE1Nm5oRE9zbTAtak5UYVl2dng2MFhMR29aa25yNTlnTVVUN0pMQzN1VlJUbVktOURqOHcycHVQUHF1aHE1M3c?oc=5"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9KVGlVNG93VnZYM3RmMnIxSTFnWTg0aFp3NUR3cVFHdmdSQzUyZ2d2RkNRRE1YeklYS3F5Um8wX3lSV29ERjBITnVpZmxmUlh6S1R2TVZLZnhueVFOZDBZeG5aNlFsRW1pVGlfZzUwVmRTNDF0YjNKdGNSNA?oc=5"
+        }
+      ],
+      "id": "frosinone-vs-lazio-serie-a-week-16-official-line-ups"
     },
     {
       "published_at": "2026-12-18T15:00:00+00:00",
@@ -2218,33 +2139,6 @@
       "id": "football-was-the-one-that-i-was-willing-to-take-all-the-risks-for-brad-friedel-on-his-long"
     },
     {
-      "published_at": "2026-12-17T16:26:00+00:00",
-      "updated_at": "2026-12-17T16:26:00+00:00",
-      "title": "Isaksson skriver nytt kontrakt",
-      "summary": "Isaksson skriver nytt kontrakt Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUVSNy00ZHhCQ0xEUzJVLTNLZlZpM2c4TmNMcTJNOW1kN3RVZXRDQzdHWnB1OVBIM1dCR1FDQlVjV092RnZFWkJBYW81b3VYTlJuY0diRWNWWkwxZHNEOWY3U2NDbUlLbm5EbHQ3WUFQZUZEZnQ3VUs0NEVGQld2QzBvN2loUzBn?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUVSNy00ZHhCQ0xEUzJVLTNLZlZpM2c4TmNMcTJNOW1kN3RVZXRDQzdHWnB1OVBIM1dCR1FDQlVjV092RnZFWkJBYW81b3VYTlJuY0diRWNWWkwxZHNEOWY3U2NDbUlLbm5EbHQ3WUFQZUZEZnQ3VUs0NEVGQld2QzBvN2loUzBn?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "isaksson-skriver-nytt-kontrakt"
-    },
-    {
       "published_at": "2026-12-17T12:10:37+00:00",
       "updated_at": "2026-12-17T12:10:37+00:00",
       "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
@@ -2299,6 +2193,34 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "cancelo-s-red-points-to-a-copa-only-ban-as-barcelona-reach-last-16-on-an-11-game-run"
+    },
+    {
+      "published_at": "2026-12-17T06:25:00+00:00",
+      "updated_at": "2026-12-17T06:25:00+00:00",
+      "title": "Oro för Hjulmand efter skada",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTV9NUGpzOEZTQkJEeVFhTnYtcS1NVFNkTko3TTQ5aS13d24tV2NUY3FPUm1MQ2ZtSWU4aGl5dEh2SUNEczdqejdKLVllTGVONFhCZk1BclJlNGJmdnVTU0NtM2RiX2xLeUJVbXVCVnpfUnYtdGVhYm9wd2JXeGw1dnVvS3pSNUJs?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTV9NUGpzOEZTQkJEeVFhTnYtcS1NVFNkTko3TTQ5aS13d24tV2NUY3FPUm1MQ2ZtSWU4aGl5dEh2SUNEczdqejdKLVllTGVONFhCZk1BclJlNGJmdnVTU0NtM2RiX2xLeUJVbXVCVnpfUnYtdGVhYm9wd2JXeGw1dnVvS3pSNUJs?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "oro-f-r-hjulmand-efter-skada"
     }
   ]
 }
