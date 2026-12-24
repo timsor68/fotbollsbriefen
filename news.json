@@ -1,10 +1,130 @@
 {
-  "updated_at": "2026-12-23T22:58:27.449131+00:00",
+  "updated_at": "2026-12-24T03:16:44.345077+00:00",
   "source_health": {
     "failed": 2,
     "total": 14
   },
   "items": [
+    {
+      "published_at": "2026-12-24T01:41:10+00:00",
+      "updated_at": "2026-12-24T01:41:10+00:00",
+      "title": "Ange Postecoglou wins trophy in first season with Al-Nassr as Ronaldo scores penalty",
+      "summary": "Al-Nassr defeats Al-Ahli 3-1 in the Saudi Super Cup final in Kuwait Former Socceroos and Tottenham manager wins 22nd career trophy Ange Postecoglou, who declared famously that he always wins a trophy in his second season at any football club, has surpassed himself by earning his first piece of Saudi Arabian silverware in less than six months. The Australian manager saw his Al-Nassr side lift the Saudi Super Cup title in Kuwait on Thursday (AEDT) in his first campaign at the helm of the Riyadh powerhouse, and the serial trophy winner did so with a little help from his superstar friend Cristiano",
+      "category": [
+        "Football",
+        "Serie A"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fbFJKSVNtUXRTVi1hWEt5YW13b0NiQzFzd1h4RjR2UkVkYmZyMEtPUVF2U3pUTlE0S3NNTUlYNExXRHZ4Y2I1NGNzeGU3VHZHV2tYTmF3VjBTazRMdE5fS0lnMm9FVDVFSUtISzZyWUxyTkxpcy1wRl9Scl9OQmM?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/24/australian-ange-postecoglou-trophy-al-nassr-saudi-super-cup-ronaldo-scores-penalty"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fbFJKSVNtUXRTVi1hWEt5YW13b0NiQzFzd1h4RjR2UkVkYmZyMEtPUVF2U3pUTlE0S3NNTUlYNExXRHZ4Y2I1NGNzeGU3VHZHV2tYTmF3VjBTazRMdE5fS0lnMm9FVDVFSUtISzZyWUxyTkxpcy1wRl9Scl9OQmM?oc=5"
+        }
+      ],
+      "id": "ange-postecoglou-wins-trophy-in-first-season-with-al-nassr-as-ronaldo-scores-penalty"
+    },
+    {
+      "published_at": "2026-12-23T23:00:00+00:00",
+      "updated_at": "2026-12-23T23:00:00+00:00",
+      "title": "Arsenal reportedly close to abruptly ending Nwaneri's loan at Dortmund",
+      "summary": "The 19-year-old has only made five starts for BVB and had a solitary goal return",
+      "category": [
+        "Premier League",
+        "Bundesliga",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://bulinews.com/i/1280/23284.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund?bn_feed_preview=1798066800.8e93db5adba10a87fe4d71c896c9ae0540e902b73a33afac35050659f8760ad6"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/arsenal-reportedly-close-abruptly-ending-nwaneri-loan-dortmund?bn_feed_preview=1798066800.8e93db5adba10a87fe4d71c896c9ae0540e902b73a33afac35050659f8760ad6"
+      },
+      "byline": "Ultan Corcoran",
+      "confirmed_by": [],
+      "id": "arsenal-reportedly-close-to-abruptly-ending-nwaneri-s-loan-at-dortmund"
+    },
+    {
+      "published_at": "2026-12-23T22:58:11+00:00",
+      "updated_at": "2026-12-23T22:58:11+00:00",
+      "title": "Premier League news: Iraola dismisses Ngumoha Bayern links; Arteta wary of rushing Saka",
+      "summary": "The Liverpool head coach has said Rio Ngumoha is in ‘a really good place’ at Anfield and he is not concerned about links with Bayern Munich Continue reading",
+      "category": [
+        "Premier League",
+        "Bundesliga"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "mikel-arteta",
+      "entity_type": "coaches",
+      "club": "bayern-munich",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-club-blog_7326701.jpg?20260820165421&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/leoni-finally-set-epl-opportunity-liverpool/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/leoni-finally-set-epl-opportunity-liverpool/"
+        }
+      ],
+      "id": "premier-league-news-iraola-dismisses-ngumoha-bayern-links-arteta-wary-of-rushing-saka"
+    },
     {
       "published_at": "2026-12-23T22:15:00+00:00",
       "updated_at": "2026-12-23T22:15:00+00:00",
@@ -31,6 +151,33 @@
       },
       "confirmed_by": [],
       "id": "papers-man-utd-linked-with-mick-jagger-lookalike"
+    },
+    {
+      "published_at": "2026-12-23T21:40:37+00:00",
+      "updated_at": "2026-12-23T21:40:37+00:00",
+      "title": "Rogers joins Bellingham in receiving council's highest honour",
+      "summary": "Dudley Borough Council awards its highest honour to Halesowen-born footballer Morgan Rogers",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7102/live/a4324f80-ff16-11f1-aebd-79a7a320d3e1.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/news/articles/cx988e1vrjreo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "rogers-joins-bellingham-in-receiving-council-s-highest-honour"
     },
     {
       "published_at": "2026-12-23T20:39:44+00:00",
@@ -89,6 +236,33 @@
       "id": "de-roon-eager-to-extend-roma-contract-beyond-2027"
     },
     {
+      "published_at": "2026-12-23T20:27:03+00:00",
+      "updated_at": "2026-12-23T20:27:03+00:00",
+      "title": "Lindell klar för Woody's FC",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "lindell-klar-f-r-woody-s-fc"
+    },
+    {
       "id": "youtube-24PQnS6ntmU",
       "title": "UNHAPPY! REAL RECALL?! UNITED: MENDES OFFERS ONE MORE! €110M CLAUSE! BALOGUN, FRANCO, NWANERI…",
       "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
@@ -142,43 +316,6 @@
       "byline": "Susy Campanale",
       "confirmed_by": [],
       "id": "tchatchoua-wolverhampton-situation-a-problem-for-udinese"
-    },
-    {
-      "published_at": "2026-12-23T19:54:29+00:00",
-      "updated_at": "2026-12-23T19:54:29+00:00",
-      "title": "Premier League news: Arteta wary of rushing Saka; Iraola admits ‘not easy’ without Van Dijk",
-      "summary": "The Arsenal manager wants to ‘minimise every risk’ with Bukayo Saka’s return, which he feels can be ‘decisive’ Continue reading",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "mikel-arteta",
-      "entity_type": "coaches",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/05cd2466bea4b88f39f4530f5d21cb190750eeaa/0_0_6254_5002/master/6254.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=58034560e3e25b22939257b29bddf5c1",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/leoni-finally-set-epl-opportunity-liverpool/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/23/premier-league-news-mikel-arteta-arsenal-bukayo-saka-injury-return-date-sunderland-liverpool"
-      },
-      "byline": "Guardian sport",
-      "confirmed_by": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/leoni-finally-set-epl-opportunity-liverpool/"
-        }
-      ],
-      "id": "premier-league-news-arteta-wary-of-rushing-saka-iraola-admits-not-easy-without-van-dijk"
     },
     {
       "published_at": "2026-12-23T19:40:10+00:00",
@@ -580,34 +717,6 @@
       "id": "northampton-sign-son-of-former-arsenal-midfielder-edu"
     },
     {
-      "published_at": "2026-12-23T14:57:05+00:00",
-      "updated_at": "2026-12-23T14:57:05+00:00",
-      "title": "Klart: Bergh får ny tränare",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige",
-        "Coach"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJRVlJhT0J4T2k2a2ltSzNMVnhybGFlNTdNR2Q0NlJGRDNiYktNc1AxV1lyYVUxUldTWmVCRTVDM3lCdHRpTkVDQzRrcVU4WHVPYjVadjBvWnJ3c002Q0EyZ0lfZ0RpM3RMei1WS1NyblVYZXZ4MndnVjhILTJjUk1MeTM?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJRVlJhT0J4T2k2a2ltSzNMVnhybGFlNTdNR2Q0NlJGRDNiYktNc1AxV1lyYVUxUldTWmVCRTVDM3lCdHRpTkVDQzRrcVU4WHVPYjVadjBvWnJ3c002Q0EyZ0lfZ0RpM3RMei1WS1NyblVYZXZ4MndnVjhILTJjUk1MeTM?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "klart-bergh-f-r-ny-tr-nare"
-    },
-    {
       "published_at": "2026-12-23T14:55:00+00:00",
       "updated_at": "2026-12-23T14:55:00+00:00",
       "title": "Havertz to stay? Nwaneri to return? Arteta gives Arsenal transfer updates",
@@ -645,34 +754,32 @@
       "id": "havertz-to-stay-nwaneri-to-return-arteta-gives-arsenal-transfer-updates"
     },
     {
-      "published_at": "2026-12-23T14:55:00+00:00",
-      "updated_at": "2026-12-23T14:55:00+00:00",
-      "title": "Eintracht Frankfurt join race for Manchester United defender Amass",
-      "summary": "Sky Sports reports Eintracht Frankfurt are among the interested clubs to sign Harry Amass this January",
+      "published_at": "2026-12-23T14:32:36+00:00",
+      "updated_at": "2026-12-23T14:32:36+00:00",
+      "title": "Klart: Bergh får ny tränare",
+      "summary": "Read the full report at Fotbollskanalen.",
       "category": [
-        "Premier League",
-        "Bundesliga",
-        "Experter"
+        "Sverige",
+        "Coach"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://bulinews.com/i/1280/23265.jpg",
+      "club": "",
+      "image": "",
       "sources": [
         {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/eintracht-frankfurt-join-race-for-manchester-united-defender-amass?bn_feed_preview=1798037700.1491e61febfed7cfeb67554bbf97c175b3253944e7739b421dda691f04d8a018"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJRVlJhT0J4T2k2a2ltSzNMVnhybGFlNTdNR2Q0NlJGRDNiYktNc1AxV1lyYVUxUldTWmVCRTVDM3lCdHRpTkVDQzRrcVU4WHVPYjVadjBvWnJ3c002Q0EyZ0lfZ0RpM3RMei1WS1NyblVYZXZ4MndnVjhILTJjUk1MeTM?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/eintracht-frankfurt-join-race-for-manchester-united-defender-amass?bn_feed_preview=1798037700.1491e61febfed7cfeb67554bbf97c175b3253944e7739b421dda691f04d8a018"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVHJRVlJhT0J4T2k2a2ltSzNMVnhybGFlNTdNR2Q0NlJGRDNiYktNc1AxV1lyYVUxUldTWmVCRTVDM3lCdHRpTkVDQzRrcVU4WHVPYjVadjBvWnJ3c002Q0EyZ0lfZ0RpM3RMei1WS1NyblVYZXZ4MndnVjhILTJjUk1MeTM?oc=5"
       },
-      "byline": "Eskender Tamrat",
       "confirmed_by": [],
-      "id": "eintracht-frankfurt-join-race-for-manchester-united-defender-amass"
+      "id": "klart-bergh-f-r-ny-tr-nare"
     },
     {
       "published_at": "2026-12-23T13:34:35+00:00",
@@ -844,33 +951,60 @@
       "id": "pirlo-and-umtiti-among-names-linked-with-lecce-job-after-cannavaro-snub"
     },
     {
-      "published_at": "2026-12-23T12:19:06+00:00",
-      "updated_at": "2026-12-23T12:19:06+00:00",
-      "title": "Officiellt: Barcelona förlänger med Bernal",
+      "published_at": "2026-12-23T12:12:00+00:00",
+      "updated_at": "2026-12-23T12:12:00+00:00",
+      "title": "Officiellt: Hincapie förlänger med Arsenal",
       "summary": "Officiellt: Hincapie förlänger med Arsenal Fotbollskanalen",
       "category": [
         "Sverige",
-        "La Liga",
         "Premier League"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "barcelona",
+      "club": "arsenal",
       "image": "",
       "sources": [
         {
           "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWdfWlA1QWJiYnBjRzdUdkZVS0lwa01xdHEtbjhUazFkbWoxWk5WQ09oMDR1VnRvemVuMnlDcldyNWJRMkRGM0xScE9JVWU2elh2VHZuY0trYXVkZDUwWndBUDU5RGRydmJqeHkwVGViVG01MTRGX0xvZGlmWUd3eWJTTUdIV0pQdXFJUW1mVXBmc1FFdVViSw?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWk9uVzByQ1E2X2Vja1pVS2R2cldVV0RwakpJWU9vS0FZVkZKSllPVTR5M1hUV1VtNGdEVmY5cU9hWEJvYmVxY3lnV2t6V2ZLLVZDenRubF8tQ1g1TWdfU1FLSDVjYlB0R01QLThjMWE3VG5CQWZUZ0ZyeTdsUW9TUDA0VTNkZVR4c3JodVkwS3JyR2dibDRtcll2RXo?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPcWdfWlA1QWJiYnBjRzdUdkZVS0lwa01xdHEtbjhUazFkbWoxWk5WQ09oMDR1VnRvemVuMnlDcldyNWJRMkRGM0xScE9JVWU2elh2VHZuY0trYXVkZDUwWndBUDU5RGRydmJqeHkwVGViVG01MTRGX0xvZGlmWUd3eWJTTUdIV0pQdXFJUW1mVXBmc1FFdVViSw?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWk9uVzByQ1E2X2Vja1pVS2R2cldVV0RwakpJWU9vS0FZVkZKSllPVTR5M1hUV1VtNGdEVmY5cU9hWEJvYmVxY3lnV2t6V2ZLLVZDenRubF8tQ1g1TWdfU1FLSDVjYlB0R01QLThjMWE3VG5CQWZUZ0ZyeTdsUW9TUDA0VTNkZVR4c3JodVkwS3JyR2dibDRtcll2RXo?oc=5"
       },
       "confirmed_by": [],
-      "id": "officiellt-barcelona-f-rl-nger-med-bernal"
+      "id": "officiellt-hincapie-f-rl-nger-med-arsenal"
+    },
+    {
+      "published_at": "2026-12-23T12:00:32+00:00",
+      "updated_at": "2026-12-23T12:00:32+00:00",
+      "title": "The 100 best footballers of 2026: put your questions to our football team",
+      "summary": "Marcus Christenson and Suzanne Wrack will answer your questions on the men’s and women’s lists at noon on Thursday 24 December. Ask a question: log in or sign up here The top 100 male players for 2026 The top 100 female players for 2026 This year the Guardian once again gathered two impressive voting panels to name our best 100 male and female footballers in the world – and produce what we feel are the most accurate lists of all. You may not agree with all of the placings, though … Who is too high, who is too low and who should have made the c",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/e2a6a4eebf8bc0e0e7d5df3ba77c6057a2b80884/0_0_2000_1600/master/2000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctbGl2ZS5wbmc&enable=upscale&s=a8a19eb543e25c3f3435a57cfdcb8496",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/live/2026/dec/23/100-best-footballers-2026-ask-guardian-football-team"
+      },
+      "byline": "Marcus Christenson, Suzanne Wrack, Lauren MacDougall and Guardian moderators",
+      "confirmed_by": [],
+      "id": "the-100-best-footballers-of-2026-put-your-questions-to-our-football-team"
     },
     {
       "id": "youtube-cyaK9S-VmEQ",
@@ -1070,71 +1204,6 @@
       "id": "lazio-vann-italienska-supercupen-mot-inter-dansken-gustav-isaksen-matchhj-lte"
     },
     {
-      "published_at": "2026-12-22T21:35:00+00:00",
-      "updated_at": "2026-12-22T21:35:00+00:00",
-      "title": "Lindell klar för Woody's FC",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "lindell-klar-f-r-woody-s-fc"
-    },
-    {
-      "published_at": "2026-12-22T20:19:51+00:00",
-      "updated_at": "2026-12-22T20:19:51+00:00",
-      "title": "Ipswich close to appointing England assistant Barry",
-      "summary": "Barry closes in on first senior managerial role Gary O’Neil was sacked after 4-0 loss by Brighton Ipswich are close to appointing Anthony Barry, who is currently Thomas Tuchel’s assistant with the England men’s team, as their new manager in a bid to salvage their faltering Premier League season. Talks are understood to be ongoing between Ipswich, Barry and the Football Association to rubber-stamp the 40-year-old’s first senior managerial role. Should all parties reach agreement Barry will replace Gary O’Neil, who was sacked on Sunday after a 4-0 defeat at Brighton brought up 10 games without a",
-      "category": [
-        "Football",
-        "Transfer",
-        "Coach"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager"
-        }
-      ],
-      "id": "ipswich-close-to-appointing-england-assistant-barry"
-    },
-    {
       "published_at": "2026-12-22T19:46:42+00:00",
       "updated_at": "2026-12-22T19:46:42+00:00",
       "title": "Man Utd consider move for England striker Toney",
@@ -1200,33 +1269,6 @@
       "byline": "Rune Gjerulff",
       "confirmed_by": [],
       "id": "trezeguet-shares-thoughts-on-olise-s-bayern-future-amid-psg-and-real-madrid-interest"
-    },
-    {
-      "published_at": "2026-12-22T19:28:20+00:00",
-      "updated_at": "2026-12-22T19:28:20+00:00",
-      "title": "Kerr to rejoin Chelsea - just six months after leaving",
-      "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "chelsea",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "kerr-to-rejoin-chelsea-just-six-months-after-leaving"
     },
     {
       "published_at": "2026-12-22T19:00:11+00:00",
@@ -1475,34 +1517,6 @@
       "id": "klart-neymar-f-rl-nger"
     },
     {
-      "published_at": "2026-12-22T10:00:50+00:00",
-      "updated_at": "2026-12-22T10:00:50+00:00",
-      "title": "‘I don’t see it rewinding’: ex-Fifa exec James Johnson on mega World Cups and soccer’s North American future",
-      "summary": "The Canadian Premier League commissioner and former Football Australia CEO sees the success of the 2026 World Cup as proof the sport has a new epicenter North America is now the epicenter of global soccer and the era of the co-hosted mega World Cup is here to stay, says James Johnson, the former Fifa executive who led the 2023 Women’s World Cup in Australia and New Zealand as chief executive of Football Australia. Johnson is the CEO of Canadian Soccer Media and Entertainment and commissioner of the Canadian Premier League. A former youth international with Australia, he also made stops at City",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/11e34262d54119eb445042eab44b9004ba68af94/378_0_4373_3498/master/4373.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=7861011879014e4386e5cdce5cbe8efa",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/22/james-johnson-canada-soccer-interview-world-cups"
-      },
-      "byline": "Matthew Hall",
-      "confirmed_by": [],
-      "id": "i-don-t-see-it-rewinding-ex-fifa-exec-james-johnson-on-mega-world-cups-and-soccer-s-north-"
-    },
-    {
       "published_at": "2026-12-22T09:17:14+00:00",
       "updated_at": "2026-12-22T09:17:14+00:00",
       "title": "Fem heta allsvenska talanger pekas ut – kan säljas dyrt 2027",
@@ -1528,61 +1542,6 @@
       },
       "confirmed_by": [],
       "id": "fem-heta-allsvenska-talanger-pekas-ut-kan-s-ljas-dyrt-2027"
-    },
-    {
-      "published_at": "2026-12-22T08:55:00+00:00",
-      "updated_at": "2026-12-22T08:55:00+00:00",
-      "title": "Källberg uppges klar för Sirius",
-      "summary": "Källberg uppges klar för Sirius Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI1RnlLOWdRekJ1cGV4UzZsSzlHTm5JQTZtMHUtMk5VWDZzLTZxNnJieUVTVzdxT1ZPYkFPNE5XZTc5U3E0T1ZtSlhnaXhwWUtvM1AxTi1ST3V3Uzg4YWtUR21CZkMwbGhBLVlOY0hTdnVVYi00ODF3NjVLLVJaSERuR01WZVM3UEE?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQQTI1RnlLOWdRekJ1cGV4UzZsSzlHTm5JQTZtMHUtMk5VWDZzLTZxNnJieUVTVzdxT1ZPYkFPNE5XZTc5U3E0T1ZtSlhnaXhwWUtvM1AxTi1ST3V3Uzg4YWtUR21CZkMwbGhBLVlOY0hTdnVVYi00ODF3NjVLLVJaSERuR01WZVM3UEE?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "k-llberg-uppges-klar-f-r-sirius"
-    },
-    {
-      "published_at": "2026-12-22T08:18:24+00:00",
-      "updated_at": "2026-12-22T08:18:24+00:00",
-      "title": "Ten-man Barcelona end 2026 with 12th straight win, eight points clear of Real Madrid",
-      "summary": "Barcelona beat Real Sociedad 3-0 at Spotify Camp Nou to finish their LaLiga year with a 12th consecutive victory, a new best under Hansi Flick. The run still trails the club record, and Real Madrid's win at Deportivo kept the title race tighter than it was on Saturday night. The post Ten-man Barcelona end 2026 with 12th straight win, eight points clear of Real Madrid appeared first on Football España",
-      "category": [
-        "La Liga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/spotify-camp-nou-1.jpg",
-      "sources": [
-        {
-          "name": "Football España",
-          "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football España",
-        "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
-      },
-      "byline": "Football España Editor",
-      "confirmed_by": [],
-      "id": "ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
     },
     {
       "published_at": "2026-12-21T23:11:28+00:00",
@@ -1707,6 +1666,35 @@
       "id": "flicka-kramade-spelare-i-iran-klubben-straffas"
     },
     {
+      "published_at": "2026-12-21T16:08:19+00:00",
+      "updated_at": "2026-12-21T16:08:19+00:00",
+      "title": "Málaga forget their tortoise teachings to be left Europe’s slowest starters",
+      "summary": "The only team in top five leagues yet to win have their faces rubbed in it as the scoreboard shows otherwise at Vallecas Málaga abandoned the learnings of a thousand-year-old cartoon tortoise and turned to a new teacher but nothing changed, not yet. They tried a new sporting director and a new coach – two of those – and it was no good. When Sunday came they tried scoring the first and scoring the last.",
+      "category": [
+        "Football",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/9fc153af23d0b766f0ec840a25e24561a5150a49/279_0_3750_3000/master/3750.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b6be0a1d87b582bd0bf86ae6e58062e",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/21/malaga-forget-their-tortoise-teachings-to-be-left-europes-slowest-starters"
+      },
+      "byline": "Sid Lowe",
+      "confirmed_by": [],
+      "id": "m-laga-forget-their-tortoise-teachings-to-be-left-europe-s-slowest-starters"
+    },
+    {
       "published_at": "2026-12-21T15:00:00+00:00",
       "updated_at": "2026-12-21T15:00:00+00:00",
       "title": "Does being top or bottom of Premiership at Christmas mean triumph and misery?",
@@ -1759,6 +1747,34 @@
       },
       "confirmed_by": [],
       "id": "h-r-g-r-messi-hattrick-i-carlos-tevez-hyllningsmatch"
+    },
+    {
+      "published_at": "2026-12-21T13:43:56+00:00",
+      "updated_at": "2026-12-21T13:43:56+00:00",
+      "title": "Napoli embroiled in blame game as De Laurentiis refuses to mince his words",
+      "summary": "Club’s film-producer owner lets rip on social media and in a TV phone-in after another disappointing Serie A result Twas the last round before Christmas, but Serie A showed no signs of calming down. Lazio, whose year began with fans accusing their owner of denying them the right to dream , scored six times against this season’s other great surprise package, Frosinone, to end 2026 five points clear in top spot. Their neighbours Roma, who started this season with title aspirations, signed off with a 3-0 defeat by a Juventus side whose manager was supposed to be at risk.",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/7d70563469978e841172cf6e9a7b25101e2df95f/954_363_4546_3637/master/4546.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=0b3861e92f6f5bae6f58710fb10f12ba",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/21/napoli-aurelio-de-laurentiis-massimiliano-allegri-rafa-marin-noa-lang-serie-a"
+      },
+      "byline": "Nicky Bandini",
+      "confirmed_by": [],
+      "id": "napoli-embroiled-in-blame-game-as-de-laurentiis-refuses-to-mince-his-words"
     },
     {
       "published_at": "2026-12-21T12:46:16+00:00",
@@ -1814,6 +1830,34 @@
       },
       "confirmed_by": [],
       "id": "merson-man-utd-s-next-two-games-are-their-biggest-in-20-years"
+    },
+    {
+      "published_at": "2026-12-21T11:23:09+00:00",
+      "updated_at": "2026-12-21T11:23:09+00:00",
+      "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
+      "summary": "England forward scored her first WSL goal for Manchester City while London City goalkeeper was decisive again “Mentality monsters” was the nickname given to Emma Hayes’s all-conquering Chelsea team over the many years she was in the Women’s Super League. Some of that aura started to dissipate last season but Saturday’s hard-fought 2-1 victory over Brighton showed signs that Sonia Bompastor’s new generation is developing some of the same qualities. They were tested by a resilient Brighton side that matched them across the pitch and showed their tenacity both in and out of possession.",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/2605ceaa95ae0647b34862001462806407623a32/0_0_5000_4000/master/5000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=f0e3b58fb24e4a177b4f3dab7e5085cd",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/21/wsl-talking-points-beth-mead-mary-earps"
+      },
+      "byline": "Sophie Downey, Tom Garry, Renuka Odedra and Réshma Rao",
+      "confirmed_by": [],
+      "id": "wsl-talking-points-mead-back-among-goals-as-earps-saves-another-penalty"
     },
     {
       "published_at": "2026-12-21T09:37:28+00:00",
@@ -1996,7 +2040,7 @@
       "published_at": "2026-12-18T19:45:27+00:00",
       "updated_at": "2026-12-18T19:45:27+00:00",
       "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly.",
+      "summary": "The Spaniard’s task in the US differs from those of his previous jobs with Belgium and Portugal. That brings expectations and opportunity for both sides Before wading through the hand-wringing about the ambition of US Soccer’s appointment of Roberto Martínez, let’s start with the boxes he checks. He has coached national teams at previous World Cups and, on two occasions, advanced past the group stage – already more international mettle than Mauricio Pochettino brought to the role.",
       "category": [
         "Football"
       ],
@@ -2120,62 +2164,6 @@
       "id": "klart-anton-f-rl-nger-med-dortmund"
     },
     {
-      "published_at": "2026-12-17T17:00:43+00:00",
-      "updated_at": "2026-12-17T17:00:43+00:00",
-      "title": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-      "summary": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/ebff8d4bdbd61144f8e82ab3f125b9a3eb5022f0/856_452_4753_3802/master/4753.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=40a30fbb42497991b847588387dc4f2b",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview"
-      },
-      "byline": "Sam Dalling",
-      "confirmed_by": [],
-      "id": "football-was-the-one-that-i-was-willing-to-take-all-the-risks-for-brad-friedel-on-his-long"
-    },
-    {
-      "published_at": "2026-12-17T12:10:37+00:00",
-      "updated_at": "2026-12-17T12:10:37+00:00",
-      "title": "From brain surgery to WSL comeback: Lenna Gunning-Williams’s rapid return for Spurs",
-      "summary": "The England Under-23 forward opens up on the aftermath of her operation and the journey back to the pitch Stubborn. That is the word used by Lenna Gunning-Williams when asked what she learned about herself while recovering from brain surgery this year. It is a good trait to have as a footballer, especially when returning from such a significant setback, even more so when that setback is so unexpected.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "tottenham",
-      "image": "https://i.guim.co.uk/img/media/809d9f9218fccbbf7e745a9d4554daf5e48958b0/0_871_3024_2419/master/3024.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=20d611f7917672157faef6c4349c8024",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/17/lenna-gunning-williams-interview-moving-the-goalposts"
-      },
-      "byline": "Emillia Hawkins",
-      "confirmed_by": [],
-      "id": "from-brain-surgery-to-wsl-comeback-lenna-gunning-williams-s-rapid-return-for-spurs"
-    },
-    {
       "published_at": "2026-12-17T07:18:30+00:00",
       "updated_at": "2026-12-17T07:18:30+00:00",
       "title": "Cancelo’s red points to a Copa-only ban as Barcelona reach last 16 on an 11-game run",
@@ -2202,6 +2190,34 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "cancelo-s-red-points-to-a-copa-only-ban-as-barcelona-reach-last-16-on-an-11-game-run"
+    },
+    {
+      "published_at": "2026-12-17T06:25:00+00:00",
+      "updated_at": "2026-12-17T06:25:00+00:00",
+      "title": "Oro för Hjulmand efter skada",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTV9NUGpzOEZTQkJEeVFhTnYtcS1NVFNkTko3TTQ5aS13d24tV2NUY3FPUm1MQ2ZtSWU4aGl5dEh2SUNEczdqejdKLVllTGVONFhCZk1BclJlNGJmdnVTU0NtM2RiX2xLeUJVbXVCVnpfUnYtdGVhYm9wd2JXeGw1dnVvS3pSNUJs?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTV9NUGpzOEZTQkJEeVFhTnYtcS1NVFNkTko3TTQ5aS13d24tV2NUY3FPUm1MQ2ZtSWU4aGl5dEh2SUNEczdqejdKLVllTGVONFhCZk1BclJlNGJmdnVTU0NtM2RiX2xLeUJVbXVCVnpfUnYtdGVhYm9wd2JXeGw1dnVvS3pSNUJs?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "oro-f-r-hjulmand-efter-skada"
     }
   ]
 }
