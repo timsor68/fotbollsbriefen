@@ -1,17 +1,166 @@
 {
-  "updated_at": "2026-12-25T17:48:00.925961+00:00",
+  "updated_at": "2026-12-25T22:57:31.804364+00:00",
   "source_health": {
-    "failed": 2,
+    "failed": 1,
     "total": 14
   },
   "items": [
     {
-      "published_at": "2026-12-25T16:46:00+00:00",
-      "updated_at": "2026-12-25T16:46:00+00:00",
-      "title": "Uppgifter: Flera klubbar intresserade av Adjei",
-      "summary": "Uppgifter: Sunderland intresserat av Amad Diallo Fotbollskanalen",
+      "published_at": "2026-12-25T22:48:22+00:00",
+      "updated_at": "2026-12-25T22:48:22+00:00",
+      "title": "Pochettino demands 'warriors' in Man United January transfer push",
+      "summary": "Mauricio Pochettino only wants to sign \"warriors\" as rock-bottom Manchester United look to the January transfer window to help turn their season around",
       "category": [
-        "Sverige"
+        "Transfer",
+        "Football"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-premier-league-manchester-united_7403807.jpg?20261111114625&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      "confirmed_by": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers"
+        }
+      ],
+      "id": "pochettino-demands-warriors-in-man-united-january-transfer-push"
+    },
+    {
+      "published_at": "2026-12-25T22:48:22+00:00",
+      "updated_at": "2026-12-25T22:48:22+00:00",
+      "title": "Maresca: City need to recover early-season form to challenge Arsenal",
+      "summary": "Manchester City manager Enzo Maresca admits his side need to rediscover their early-season consistency if they are to challenge for honours",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1208%2Fr1757498_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50875022/enzo-maresca-man-city-recover-form-challenge-arsenal"
+      },
+      "byline": "PA",
+      "confirmed_by": [],
+      "id": "maresca-city-need-to-recover-early-season-form-to-challenge-arsenal"
+    },
+    {
+      "published_at": "2026-12-25T22:48:22+00:00",
+      "updated_at": "2026-12-25T22:48:22+00:00",
+      "title": "Lightning strike kills 6, injures 11 at South Africa soccer tournament",
+      "summary": "A lightning strike killed six people, including amateur soccer players, and injured at least 11 others during a tournament in northern South Africa",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763944_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50873499/lightning-strike-soccer-south-africa"
+      },
+      "byline": "Associated Press",
+      "confirmed_by": [],
+      "id": "lightning-strike-kills-6-injures-11-at-south-africa-soccer-tournament"
+    },
+    {
+      "published_at": "2026-12-25T22:30:05+00:00",
+      "updated_at": "2026-12-25T22:30:05+00:00",
+      "title": "De Zerbi says Tottenham must spend in January to keep up with competition",
+      "summary": "‘Arsenal, Liverpool won and they spent money’ Backs Dominic Solanke to find goalscoring form Roberto De Zerbi says Tottenham must look to spend in the January transfer market to keep their project on track. The manager oversaw a net outlay of £156m in the summer to overhaul the squad after the brush with relegation and he is keen to maintain the momentum. Spurs have lined up Piero Ausilio to become their new sporting director although the 54-year-old Italian, who held the same position at Inter from 2010 until his departure in September, will not join until after the mid-season window.",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "tottenham",
+      "image": "https://i.guim.co.uk/img/media/75dbfed541a841a93580e2f466e870ce06b931a9/291_0_2920_2336/master/2920.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=e61724d41a04ee2f23bfe8e549a90ac0",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/25/de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition"
+      },
+      "byline": "David Hytner",
+      "confirmed_by": [],
+      "id": "de-zerbi-says-tottenham-must-spend-in-january-to-keep-up-with-competition"
+    },
+    {
+      "id": "youtube-e5xlBaILBFE",
+      "title": "PL MOVE! TWO CLAUSES! NICO PÁZ: FUTURE PLANS! UNITED GREEN LIGHT? BARÇA AND REAL: FRANCO & HAMZA…",
+      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
+      "published_at": "2026-12-25T19:43:00+00:00",
+      "updated_at": "2026-12-25T19:43:00+00:00",
+      "category": [
+        "Experter"
+      ],
+      "status": "Originalkälla",
+      "content_format": "video",
+      "experts": [
+        "Fabrizio Romano"
+      ],
+      "main_source": {
+        "name": "Fabrizio Romano på YouTube",
+        "url": "https://www.youtube.com/watch?v=e5xlBaILBFE"
+      },
+      "sources": [
+        {
+          "name": "Fabrizio Romano på YouTube",
+          "url": "https://www.youtube.com/watch?v=e5xlBaILBFE"
+        }
+      ],
+      "confirmed_by": [],
+      "language": "en"
+    },
+    {
+      "published_at": "2026-12-25T19:04:40+00:00",
+      "updated_at": "2026-12-25T19:04:40+00:00",
+      "title": "Serie A stars out of contract in 2027: From Çalhanoğlu to De Bruyne",
+      "summary": "Some of the biggest names in Serie A are heading into the final six months",
+      "category": [
+        "Serie A",
+        "Transfer"
       ],
       "status": "Reported",
       "entity": "",
@@ -20,17 +169,17 @@
       "image": "",
       "sources": [
         {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGVvaVJUNmVXSlh2eV9UdWx4Q01PdGYySUNiY0dtSlJ4b2xiVlptejZkeDUwUUFrMnhuaGJyNDQtcGFKUmQzN2FDdWt6TmJ1VEVkU1drNGdiNUtXM0lCcmQzRUNFUFZ2R1ByUTNFeWZ5TjZsdXZZWnUyb2dfTVFzSV9xY18wZUNRd1JjWlpCRFRjUEtO?oc=5"
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KSmVNWVlVak1ZbVR4bEhLQ2FTUGY3Rkh0cGk0QUJrR0taWGY1V182UU5EYWJnbWYtMG9FenhIS2JMNnJTaUVUWFVGajY1NlJ3WWNTcUpobXNmSTBvNVJCSERlODlhM2ZRaGRTNlgtZC1rM2pk0gF6QVVfeXFMTi1ucXdRc2FnWVhucXBYRTlOS3dCeTd5TVdTVjlscWNwb3dnbDhERG5pZ0U2ZWtzM1J2Vmk1Ukx5MVZwY3R2ZUdpMU9iZUppWUQxWnpxQ3RrQ1BDWkxkWXV0RnVrc3AwX09mS0ZJQmFscm9ac2czUVdOS1E?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMGVvaVJUNmVXSlh2eV9UdWx4Q01PdGYySUNiY0dtSlJ4b2xiVlptejZkeDUwUUFrMnhuaGJyNDQtcGFKUmQzN2FDdWt6TmJ1VEVkU1drNGdiNUtXM0lCcmQzRUNFUFZ2R1ByUTNFeWZ5TjZsdXZZWnUyb2dfTVFzSV9xY18wZUNRd1JjWlpCRFRjUEtO?oc=5"
+        "name": "Football Italia",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KSmVNWVlVak1ZbVR4bEhLQ2FTUGY3Rkh0cGk0QUJrR0taWGY1V182UU5EYWJnbWYtMG9FenhIS2JMNnJTaUVUWFVGajY1NlJ3WWNTcUpobXNmSTBvNVJCSERlODlhM2ZRaGRTNlgtZC1rM2pk0gF6QVVfeXFMTi1ucXdRc2FnWVhucXBYRTlOS3dCeTd5TVdTVjlscWNwb3dnbDhERG5pZ0U2ZWtzM1J2Vmk1Ukx5MVZwY3R2ZUdpMU9iZUppWUQxWnpxQ3RrQ1BDWkxkWXV0RnVrc3AwX09mS0ZJQmFscm9ac2czUVdOS1E?oc=5"
       },
       "confirmed_by": [],
-      "id": "uppgifter-flera-klubbar-intresserade-av-adjei"
+      "id": "serie-a-stars-out-of-contract-in-2027-from-alhano-lu-to-de-bruyne"
     },
     {
       "published_at": "2026-12-25T16:35:00+00:00",
@@ -260,6 +409,34 @@
       "id": "the-squad-might-get-a-little-smaller-leverkusen-boss-rolfes-hints-at-more-winter-sales"
     },
     {
+      "published_at": "2026-12-25T12:47:28+00:00",
+      "updated_at": "2026-12-25T12:47:28+00:00",
+      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
+      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before",
+      "category": [
+        "Coach"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763808_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
+      },
+      "byline": "Ryan O'Hanlon",
+      "confirmed_by": [],
+      "id": "hiring-mart-nez-as-usmnt-coach-is-a-big-risk-for-these-three-reasons"
+    },
+    {
       "published_at": "2026-12-25T11:00:51+00:00",
       "updated_at": "2026-12-25T11:00:51+00:00",
       "title": "How Sam Bartram was lost in the Christmas Day fog at Stamford Bridge",
@@ -458,6 +635,35 @@
       "id": "sorgen-blev-till-mammalycka-f-r-domaren-tess-olofsson-nu-r-m-let-vm"
     },
     {
+      "published_at": "2026-12-25T08:38:12+00:00",
+      "updated_at": "2026-12-25T08:38:12+00:00",
+      "title": "Transfer rumors, news: Arsenal eye Vinícius Júnior loan move",
+      "summary": "Real Madrid winger Vinícius Júnior could leave on loan in January, which has Arsenal interested again.",
+      "category": [
+        "Premier League",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1210%2Fr1758110_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50877559/transfer-rumors-news-arsenal-eye-vinicius-real-madrid"
+      },
+      "byline": "ESPN",
+      "confirmed_by": [],
+      "id": "transfer-rumors-news-arsenal-eye-vin-cius-j-nior-loan-move"
+    },
+    {
       "published_at": "2026-12-25T07:00:03+00:00",
       "updated_at": "2026-12-25T07:00:03+00:00",
       "title": "Fridolina Rolfö om missfallen – och kampen för att bli mamma",
@@ -567,34 +773,6 @@
       "language": "en"
     },
     {
-      "published_at": "2026-12-24T18:00:30+00:00",
-      "updated_at": "2026-12-24T18:00:30+00:00",
-      "title": "Manchester United can look to rivals Forest for a sane recruitment strategy",
-      "summary": "Midlands club settled on a clear plan after learning from past mistakes; the same shift seems unlikely at Old Trafford When it became clear that Elliot Anderson was available to sign from Newcastle for £15m, Nottingham Forest saw their opportunity and took it. It was a calculated risk, but the club recognised Anderson’s potential, and within two years he was playing for England in a World Cup semi-final before being sold to Manchester City for a £100m profit . Learning from past mistakes, Forest understood that a defined strategy was important when it came to building a team, a transformation",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://i.guim.co.uk/img/media/49e43348c23180683e47ac000b0324aac0bd5454/137_0_3091_2473/master/3091.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=5e65ca243585d974a5e4ddf003a67cdf",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/24/manchester-united-nottingham-forest-premier-league-recruitment-strategy"
-      },
-      "byline": "Will Unwin",
-      "confirmed_by": [],
-      "id": "manchester-united-can-look-to-rivals-forest-for-a-sane-recruitment-strategy"
-    },
-    {
       "published_at": "2026-12-24T16:25:39+00:00",
       "updated_at": "2026-12-24T16:25:39+00:00",
       "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
@@ -625,10 +803,9 @@
       "published_at": "2026-12-24T15:05:00+00:00",
       "updated_at": "2026-12-24T15:05:00+00:00",
       "title": "Fortuna Düsseldorf promote Langeneke as permanent head coach",
-      "summary": "Liga side Fortuna Düesseldorf are ready to hire Jens Langeneke as a permanent head coach",
+      "summary": "Liga giants Fortuna Düsseldorf handed Jens Langeneke a permanent contract",
       "category": [
         "Coach",
-        "Football",
         "Experter"
       ],
       "status": "Reported",
@@ -650,6 +827,80 @@
       "byline": "Eskender Tamrat",
       "confirmed_by": [],
       "id": "fortuna-d-sseldorf-promote-langeneke-as-permanent-head-coach"
+    },
+    {
+      "published_at": "2026-12-24T14:59:28+00:00",
+      "updated_at": "2026-12-24T14:59:28+00:00",
+      "title": "January transfer needs for all 20 Premier League teams",
+      "summary": "Nineteen of the 20 Premier League teams have better points-per-game averages for the matches in which they ran more than their opponents There has long thought to be little, if any, relationship between how far a team run and how successful they are, but Guardian analysis has uncovered a potential link between physical data and success in the 2026-27 Premier League. Distance-covered statistics are the go-to metric for accusing a club or player of not giving their all. If a side have lost badly and have poor physical data, a pundit will highlight this in their post-match analysis.",
+      "category": [
+        "Premier League",
+        "Transfer"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-premier-league-transfer_7336559.jpg?20260831131039&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
+      },
+      "confirmed_by": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams"
+        }
+      ],
+      "id": "january-transfer-needs-for-all-20-premier-league-teams"
+    },
+    {
+      "published_at": "2026-12-24T14:59:28+00:00",
+      "updated_at": "2026-12-24T14:59:28+00:00",
+      "title": "The Premier League has a transfer market bubble ... and it's going to pop",
+      "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does",
+      "category": [
+        "Premier League",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763887_2_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window"
+      },
+      "byline": "Gab Marcotti",
+      "confirmed_by": [],
+      "id": "the-premier-league-has-a-transfer-market-bubble-and-it-s-going-to-pop"
     },
     {
       "published_at": "2026-12-24T13:30:00+00:00",
@@ -772,33 +1023,6 @@
       "id": "barry-to-remain-with-england-as-ipswich-move-off"
     },
     {
-      "id": "youtube-JLpRk8nAEAs",
-      "title": "IT’S HAPPENING! LIVERPOOL MOVE! UNITED: HIGHER BUDGET, DIFFERENT EXITS CASES! “ANOTHER” GARNACHO!",
-      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
-      "published_at": "2026-12-24T12:36:13+00:00",
-      "updated_at": "2026-12-24T12:36:13+00:00",
-      "category": [
-        "Experter"
-      ],
-      "status": "Originalkälla",
-      "content_format": "video",
-      "experts": [
-        "Fabrizio Romano"
-      ],
-      "main_source": {
-        "name": "Fabrizio Romano på YouTube",
-        "url": "https://www.youtube.com/watch?v=JLpRk8nAEAs"
-      },
-      "sources": [
-        {
-          "name": "Fabrizio Romano på YouTube",
-          "url": "https://www.youtube.com/watch?v=JLpRk8nAEAs"
-        }
-      ],
-      "confirmed_by": [],
-      "language": "en"
-    },
-    {
       "published_at": "2026-12-24T12:01:03+00:00",
       "updated_at": "2026-12-24T12:01:03+00:00",
       "title": "Liverpool favour Fajardo as new technical director",
@@ -891,32 +1115,31 @@
       "id": "ipswich-pull-plug-on-anthony-barry-move-and-resume-search-for-new-manager"
     },
     {
-      "published_at": "2026-12-24T10:00:00+00:00",
-      "updated_at": "2026-12-24T10:00:00+00:00",
-      "title": "Milan ready to send first offer for Tiago Gabriel",
-      "summary": "La Gazzetta dello Sport reports that Milan are ready to send an opening €20m offer",
+      "published_at": "2026-12-24T10:04:16+00:00",
+      "updated_at": "2026-12-24T10:04:16+00:00",
+      "title": "'Right place for me' - winger Gassama extends Rangers stay",
+      "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030",
       "category": [
-        "Serie A"
+        "Football"
       ],
-      "status": "Reported",
+      "status": "Confirmed",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Tiago-Gabriel-celebrate.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
       "sources": [
         {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/milan-ready-send-first-offer-for-tiago-gabriel/"
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/milan-ready-send-first-offer-for-tiago-gabriel/"
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss"
       },
-      "byline": "Lorenzo Bettoni",
       "confirmed_by": [],
-      "id": "milan-ready-to-send-first-offer-for-tiago-gabriel"
+      "id": "right-place-for-me-winger-gassama-extends-rangers-stay"
     },
     {
       "published_at": "2026-12-24T09:31:00+00:00",
@@ -954,35 +1177,6 @@
         }
       ],
       "id": "arsenal-may-reignite-vinicius-jr-interest-in-january"
-    },
-    {
-      "published_at": "2026-12-24T09:30:31+00:00",
-      "updated_at": "2026-12-24T09:30:31+00:00",
-      "title": "Fiorentina weigh up early end to Mastantuono loan",
-      "summary": "Multiple sources claim that Fiorentina and Real Madrid are considering ending Franco Mastantuono’s loan mid-season",
-      "category": [
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/10/Franco-Mastantuono.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/fiorentina-real-madrid-end-mastantuono-loan/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/fiorentina-real-madrid-end-mastantuono-loan/"
-      },
-      "byline": "Lorenzo Bettoni",
-      "confirmed_by": [],
-      "id": "fiorentina-weigh-up-early-end-to-mastantuono-loan"
     },
     {
       "published_at": "2026-12-24T09:00:00+00:00",
@@ -1051,7 +1245,7 @@
       "entity": "",
       "entity_type": "players",
       "club": "barcelona",
-      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/spotify-camp-nou-2.jpg",
+      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/nqa54-contract-8470838.jpg",
       "sources": [
         {
           "name": "Football España",
@@ -1179,6 +1373,33 @@
       "byline": "Rune Gjerulff",
       "confirmed_by": [],
       "id": "ricken-confident-dortmund-can-fend-off-interest-in-kobel-with-new-contract"
+    },
+    {
+      "published_at": "2026-12-23T17:31:00+00:00",
+      "updated_at": "2026-12-23T17:31:00+00:00",
+      "title": "Klart: Lindström och Andersson förlänger med TFF",
+      "summary": "Klart: Lindström och Andersson förlänger med TFF Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkQ2X2p1V3J6RlM4TmpudWtNOWxGbEpBLUZmWlhjMUU0SktXYTQxVDlDLUc4eUlodkIweWRqWUt6c3p5bjNKZ3U5MDRlRVVoLU1TOXlINmNJTlNIYW1lVHBwSThDd1pGU1hPVnJ6b2F4ZnI5dlFqQ2hKYWRLVXJodzBZNGlyWFA3eVBjZzlHRVJITW5MX3c?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRkQ2X2p1V3J6RlM4TmpudWtNOWxGbEpBLUZmWlhjMUU0SktXYTQxVDlDLUc4eUlodkIweWRqWUt6c3p5bjNKZ3U5MDRlRVVoLU1TOXlINmNJTlNIYW1lVHBwSThDd1pGU1hPVnJ6b2F4ZnI5dlFqQ2hKYWRLVXJodzBZNGlyWFA3eVBjZzlHRVJITW5MX3c?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-lindstr-m-och-andersson-f-rl-nger-med-tff"
     },
     {
       "published_at": "2026-12-23T15:53:52+00:00",
@@ -1359,35 +1580,6 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "atl-tico-end-2026-third-after-bala-dos-win-as-simeone-s-contract-stays-unresolved"
-    },
-    {
-      "published_at": "2026-12-23T06:01:00+00:00",
-      "updated_at": "2026-12-23T06:01:00+00:00",
-      "title": "Uppgifter: Arsenal överväger Froholdt-bud",
-      "summary": "Uppgifter: Arsenal överväger Froholdt-bud Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Premier League",
-        "La Liga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "arsenal",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEZpbnVkQXRHX25DelQtMzhtbnd5UkdlVE9Xbm1wdW1mZG9BYzZjZ05JR0JRUm93dE9mZG9zeGkxdGI4eVB2N3pvZGd0V1lXZWdPQUJJWTNYNmozcFV1eVowTzl3dUpvVVlDNFlsLV9mOEthS3NXZGpKZWlDTzBZd1NzYnhaTi1xTFBfZHVyM1F4MlU1aHhF?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdEZpbnVkQXRHX25DelQtMzhtbnd5UkdlVE9Xbm1wdW1mZG9BYzZjZ05JR0JRUm93dE9mZG9zeGkxdGI4eVB2N3pvZGd0V1lXZWdPQUJJWTNYNmozcFV1eVowTzl3dUpvVVlDNFlsLV9mOEthS3NXZGpKZWlDTzBZd1NzYnhaTi1xTFBfZHVyM1F4MlU1aHhF?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-arsenal-verv-ger-froholdt-bud"
     },
     {
       "published_at": "2026-12-23T03:29:22+00:00",
@@ -1646,34 +1838,6 @@
       "id": "why-manzambi-is-such-a-fun-addition-to-the-premier-league"
     },
     {
-      "published_at": "2026-12-22T13:51:00+00:00",
-      "updated_at": "2026-12-22T13:51:00+00:00",
-      "title": "Every Premier League club's January transfer plans revealed",
-      "summary": "The transfer window re-opens for Premier League clubs from January 1 and runs until Monday February 1 at 11pm; Watch The Transfer Show Christmas special previewing the winter window on Sky Sports News on Tuesday at 4pm and 7pm",
-      "category": [
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-premier-league-transfer_7336559.jpg?20260831131039&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13626605/premier-league-transfer-news-what-every-club-plans-to-do-in-2027-january-window"
-      },
-      "confirmed_by": [],
-      "id": "every-premier-league-club-s-january-transfer-plans-revealed"
-    },
-    {
       "published_at": "2026-12-22T11:34:00+00:00",
       "updated_at": "2026-12-22T11:34:00+00:00",
       "title": "The tactical tweak that could save Man Utd from relegation",
@@ -1735,7 +1899,7 @@
       "category": [
         "La Liga"
       ],
-      "status": "Reported",
+      "status": "Reported by several outlets",
       "entity": "",
       "entity_type": "players",
       "club": "real-madrid",
@@ -1744,6 +1908,10 @@
         {
           "name": "Football España",
           "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
+        },
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
         }
       ],
       "language": "en",
@@ -1752,35 +1920,13 @@
         "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
       },
       "byline": "Football España Editor",
-      "confirmed_by": [],
-      "id": "ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
-    },
-    {
-      "published_at": "2026-12-21T23:11:28+00:00",
-      "updated_at": "2026-12-21T23:11:28+00:00",
-      "title": "'We could have done better' - Alonso on Chelsea defeat by Villa",
-      "summary": "Chelsea manager Xabi Alonso believes his side \"could have done better\" in their 2-0 loss to Aston Villa, after second-half goals from Danny Welbeck and Joao Pedro were both ruled out for offside against Unai Emery's ten-man team",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "xabi-alonso",
-      "entity_type": "coaches",
-      "club": "chelsea",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/6d9f/live/b283fbd0-fd93-11f1-b462-6bbda1ac84cb.jpg",
-      "sources": [
+      "confirmed_by": [
         {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss"
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
         }
       ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cmy00njgy3n5o?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "we-could-have-done-better-alonso-on-chelsea-defeat-by-villa"
+      "id": "ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
     },
     {
       "published_at": "2026-12-21T22:10:53+00:00",
@@ -1848,33 +1994,6 @@
       "id": "gianni-infantino-sidelined-fifa-council-when-pledging-to-spearhead-75m-investment-in-trump"
     },
     {
-      "published_at": "2026-12-21T12:00:00+00:00",
-      "updated_at": "2026-12-21T12:00:00+00:00",
-      "title": "Merson: Man Utd's next two games are their biggest in 20 years",
-      "summary": "Paul Merson says Man Utd's next two games are their biggest in two decades",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-pochettino-man-utd_7439223.jpg?20261221115901&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13626460/man-utds-next-two-games-against-nottingham-forest-and-sunderland-are-their-biggest-in-20-years-says-paul-merson"
-      },
-      "confirmed_by": [],
-      "id": "merson-man-utd-s-next-two-games-are-their-biggest-in-20-years"
-    },
-    {
       "published_at": "2026-12-21T11:23:09+00:00",
       "updated_at": "2026-12-21T11:23:09+00:00",
       "title": "WSL talking points: Mead back among goals as Earps saves another penalty",
@@ -1928,34 +2047,6 @@
       },
       "confirmed_by": [],
       "id": "klart-halldorsdottir-l-mnar-aik-klar-f-r-mff"
-    },
-    {
-      "published_at": "2026-12-21T07:12:52+00:00",
-      "updated_at": "2026-12-21T07:12:52+00:00",
-      "title": "Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo",
-      "summary": "Kylian Mbappé scored twice and set up Jude Bellingham as Real Madrid won 3-0 at Riazor. Thibaut Courtois kept a lively Deportivo out before the game was decided, and the win keeps Madrid second in LaLiga. The post Mbappé scores twice and Courtois makes seven saves as Real Madrid win 3-0 at Deportivo appeared first on Football España",
-      "category": [
-        "La Liga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football España",
-          "url": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football España",
-        "url": "https://www.football-espana.net/2026/12/21/mbappe-double-and-bellingham-goal-give-real-madrid-a-3-0-win-at-deportivo"
-      },
-      "byline": "Football España Editor",
-      "confirmed_by": [],
-      "id": "mbapp-scores-twice-and-courtois-makes-seven-saves-as-real-madrid-win-3-0-at-deportivo"
     },
     {
       "published_at": "2026-12-20T22:18:55+00:00",
@@ -2106,62 +2197,6 @@
       },
       "confirmed_by": [],
       "id": "bj-rn-utbytt-skadad-mot-brighton"
-    },
-    {
-      "published_at": "2026-12-19T09:38:36+00:00",
-      "updated_at": "2026-12-19T09:38:36+00:00",
-      "title": "Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16",
-      "summary": "Real Madrid's Copa del Rey last-16 tie takes them to CE Europa's artificial pitch, a surface the club says could influence the result. Barcelona and Atlético Madrid were also handed away trips to lower-division hosts. The post Real Madrid face one-off Copa del Rey trip to third-tier CE Europa in last 16 appeared first on Football España",
-      "category": [
-        "La Liga"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/football.jpg",
-      "sources": [
-        {
-          "name": "Football España",
-          "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football España",
-        "url": "https://www.football-espana.net/2026/12/19/real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
-      },
-      "byline": "Football España Editor",
-      "confirmed_by": [],
-      "id": "real-madrid-face-one-off-copa-del-rey-trip-to-third-tier-ce-europa-in-last-16"
-    },
-    {
-      "published_at": "2026-12-18T19:45:27+00:00",
-      "updated_at": "2026-12-18T19:45:27+00:00",
-      "title": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-      "summary": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back in promptly.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/bd34989a071a6597eda10815057459ce8192a38e/0_0_6712_5373/master/6712.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=5ad49750ec9ef104976fa4631e09af38",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job"
-      },
-      "byline": "Leander Schaerlaeckens",
-      "confirmed_by": [],
-      "id": "roberto-mart-nez-is-polite-pleasant-and-an-uninspiring-choice-to-lead-the-usmnt"
     }
   ]
 }
