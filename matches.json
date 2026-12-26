@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:43:56.512598+00:00",
+  "updated_at": "2026-12-26T21:59:58.871914+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -29,10 +29,34 @@
           "away": null
         },
         {
+          "team_id": 65,
+          "team_name": "Manchester City FC",
+          "crest": "https://crests.football-data.org/65.png",
+          "position": 2,
+          "points": 34,
+          "form": [
+            "D",
+            "W",
+            "D",
+            "D",
+            "W"
+          ],
+          "played": 17,
+          "won": 10,
+          "draw": 4,
+          "lost": 3,
+          "goals_for": 34,
+          "goals_against": 22,
+          "goal_difference": 12,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 397,
           "team_name": "Brighton & Hove Albion FC",
           "crest": "https://crests.football-data.org/397.png",
-          "position": 2,
+          "position": 3,
           "points": 33,
           "form": [
             "D",
@@ -53,48 +77,24 @@
           "away": null
         },
         {
-          "team_id": 65,
-          "team_name": "Manchester City FC",
-          "crest": "https://crests.football-data.org/65.png",
-          "position": 3,
-          "points": 31,
-          "form": [
-            "D",
-            "W",
-            "D",
-            "D",
-            "W"
-          ],
-          "played": 16,
-          "won": 9,
-          "draw": 4,
-          "lost": 3,
-          "goals_for": 32,
-          "goals_against": 21,
-          "goal_difference": 11,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 64,
           "team_name": "Liverpool FC",
           "crest": "https://crests.football-data.org/64.png",
           "position": 4,
           "points": 30,
           "form": [
-            "D",
             "W",
             "L",
             "D",
-            "W"
+            "W",
+            "D"
           ],
           "played": 17,
           "won": 8,
           "draw": 6,
           "lost": 3,
-          "goals_for": 23,
-          "goals_against": 16,
+          "goals_for": 24,
+          "goals_against": 17,
           "goal_difference": 7,
           "total_teams": 20,
           "home": null,
@@ -179,18 +179,18 @@
           "position": 8,
           "points": 25,
           "form": [
-            "W",
             "D",
             "W",
             "W",
-            "L"
+            "L",
+            "D"
           ],
           "played": 17,
           "won": 6,
           "draw": 7,
           "lost": 4,
-          "goals_for": 22,
-          "goals_against": 16,
+          "goals_for": 23,
+          "goals_against": 17,
           "goal_difference": 6,
           "total_teams": 20,
           "home": null,
@@ -209,13 +209,13 @@
             "W",
             "W"
           ],
-          "played": 16,
+          "played": 17,
           "won": 7,
           "draw": 4,
-          "lost": 5,
-          "goals_for": 25,
-          "goals_against": 21,
-          "goal_difference": 4,
+          "lost": 6,
+          "goals_for": 26,
+          "goals_against": 23,
+          "goal_difference": 3,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -487,55 +487,6 @@
       ],
       "matches": [
         {
-          "id": "fd-560707",
-          "league": "Premier League",
-          "utc_kickoff": "2026-12-26T20:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 17,
-          "venue": null,
-          "home": {
-            "id": 67,
-            "name": "Newcastle United FC",
-            "short_name": "Newcastle",
-            "crest": "https://crests.football-data.org/67.png",
-            "position": 9,
-            "points": 25,
-            "played": 16,
-            "form": [
-              "W",
-              "W",
-              "L",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 65,
-            "name": "Manchester City FC",
-            "short_name": "Man City",
-            "crest": "https://crests.football-data.org/65.png",
-            "position": 3,
-            "points": 31,
-            "played": 16,
-            "form": [
-              "D",
-              "W",
-              "D",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "home_wins": 0,
-            "away_wins": 0,
-            "draws": 10
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-560706",
           "league": "Premier League",
           "utc_kickoff": "2026-12-27T14:00:00Z",
@@ -625,7 +576,12 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "home_wins": 0,
+            "away_wins": 0,
+            "draws": 10
+          },
           "source": "football-data.org"
         },
         {
@@ -688,11 +644,11 @@
             "points": 25,
             "played": 17,
             "form": [
-              "W",
               "D",
               "W",
               "W",
-              "L"
+              "L",
+              "D"
             ],
             "table_size": 20
           },
@@ -745,7 +701,7 @@
             "name": "Brighton & Hove Albion FC",
             "short_name": "Brighton Hove",
             "crest": "https://crests.football-data.org/397.png",
-            "position": 2,
+            "position": 3,
             "points": 33,
             "played": 17,
             "form": [
@@ -789,9 +745,9 @@
             "name": "Manchester City FC",
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
-            "position": 3,
-            "points": 31,
-            "played": 16,
+            "position": 2,
+            "points": 34,
+            "played": 17,
             "form": [
               "D",
               "W",
@@ -847,9 +803,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-560713",
+          "league": "Premier League",
+          "utc_kickoff": "2026-12-30T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "short_name": "Coventry City",
+            "crest": "https://crests.football-data.org/1076.png",
+            "position": 16,
+            "points": 16,
+            "played": 16,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 402,
+            "name": "Brentford FC",
+            "short_name": "Brentford",
+            "crest": "https://crests.football-data.org/402.png",
+            "position": 7,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T17:43:56.512598+00:00",
+      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T17:43:56.512598+00:00",
+      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T17:43:56.512598+00:00",
+      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3311,7 +3311,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T17:43:56.512598+00:00",
+      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3608,7 +3608,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "position": 13,
           "points": 15,
           "form": [
@@ -4114,7 +4114,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T17:43:56.512598+00:00",
+      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
       "source_status": "fresh"
     }
   }
