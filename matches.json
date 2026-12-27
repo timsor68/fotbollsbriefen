@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T21:59:58.871914+00:00",
+  "updated_at": "2026-12-27T05:57:48.088244+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -35,10 +35,10 @@
           "position": 2,
           "points": 34,
           "form": [
-            "D",
             "W",
             "D",
             "D",
+            "W",
             "W"
           ],
           "played": 17,
@@ -204,10 +204,10 @@
           "points": 25,
           "form": [
             "W",
-            "W",
             "L",
             "W",
-            "W"
+            "W",
+            "L"
           ],
           "played": 17,
           "won": 7,
@@ -749,10 +749,10 @@
             "points": 34,
             "played": 17,
             "form": [
-              "D",
               "W",
               "D",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -849,7 +849,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
+      "source_updated_at": "2026-12-27T05:57:48.088244+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1701,7 +1701,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
+      "source_updated_at": "2026-12-27T05:57:48.088244+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2552,7 +2552,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
+      "source_updated_at": "2026-12-27T05:57:48.088244+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3309,9 +3309,53 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-565909",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-10T14:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 12,
+            "name": "SV Werder Bremen",
+            "short_name": "Bremen",
+            "crest": "https://crests.football-data.org/12.png",
+            "position": 9,
+            "points": 19,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 28,
+            "name": "1. FC Union Berlin",
+            "short_name": "Union Berlin",
+            "crest": "https://crests.football-data.org/28.png",
+            "position": 17,
+            "points": 7,
+            "played": 14,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
+      "source_updated_at": "2026-12-27T05:57:48.088244+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -4114,7 +4158,7 @@
           "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-26T21:59:58.871914+00:00",
+      "source_updated_at": "2026-12-27T05:57:48.088244+00:00",
       "source_status": "fresh"
     }
   }
