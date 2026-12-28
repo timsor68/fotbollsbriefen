@@ -1,37 +1,119 @@
 {
-  "updated_at": "2026-12-28T01:07:39.838639+00:00",
+  "updated_at": "2026-12-28T08:08:29.213974+00:00",
   "source_health": {
-    "failed": 1,
+    "failed": 2,
     "total": 14
   },
   "items": [
     {
-      "published_at": "2026-12-28T00:30:09+00:00",
-      "updated_at": "2026-12-28T00:30:09+00:00",
-      "title": "Once the best in the world, Arsenal's stingy defense is starting to falter",
-      "summary": "Arsenal's Premier League title was built on an almost impregnable defense. This season, however, there are signs that the champions can be got at",
+      "published_at": "2026-12-28T06:16:24+00:00",
+      "updated_at": "2026-12-28T06:16:24+00:00",
+      "title": "'Totally obsessed' Fabregas tipped for top as coach",
+      "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite",
       "category": [
+        "Coach"
+      ],
+      "status": "Confirmed",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [],
+      "id": "totally-obsessed-fabregas-tipped-for-top-as-coach"
+    },
+    {
+      "published_at": "2026-12-28T03:17:27+00:00",
+      "updated_at": "2026-12-28T03:17:27+00:00",
+      "title": "Bottennapp av Arsenal - kryssade mot Crystal Palace",
+      "summary": "Bottennapp av Arsenal - kryssade mot Crystal Palace Fotbollskanalen",
+      "category": [
+        "Sverige",
         "Premier League"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "arsenal",
-      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1227%2Fr1764777_1296x729_16%2D9.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnRDaVFxbzJBZDRDUTl3NmNKUmtTcFFiRy1tY0ZBVzI1bk40U2JCdjVQay1qR3JjUWY5RzhMWWVrV29BU0VUNzR5YVl2OEp4WXhmTVNSRnBIeUdfVWlxM1RZY201NTlldFJ3TXpmSEw2dVpYQmI2U0l4cllVX1dMSGMteTU1bmhxRkRqZ3dLamVYNDdQbDVsQVBZYVBrZw?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50895000/arsenal-crystal-palace-premier-league-defence-fallible"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWnRDaVFxbzJBZDRDUTl3NmNKUmtTcFFiRy1tY0ZBVzI1bk40U2JCdjVQay1qR3JjUWY5RzhMWWVrV29BU0VUNzR5YVl2OEp4WXhmTVNSRnBIeUdfVWlxM1RZY201NTlldFJ3TXpmSEw2dVpYQmI2U0l4cllVX1dMSGMteTU1bmhxRkRqZ3dLamVYNDdQbDVsQVBZYVBrZw?oc=5"
       },
-      "byline": "James Olley",
       "confirmed_by": [],
-      "id": "once-the-best-in-the-world-arsenal-s-stingy-defense-is-starting-to-falter"
+      "id": "bottennapp-av-arsenal-kryssade-mot-crystal-palace"
+    },
+    {
+      "published_at": "2026-12-28T02:19:31+00:00",
+      "updated_at": "2026-12-28T02:19:31+00:00",
+      "title": "Spansk media: Celta Vigo budar på Lukaku",
+      "summary": "Spansk media: Celta Vigo budar på Lukaku Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "La Liga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHcyQV90YTZMeTk1enRBbl9TT0dnMm5EaVFFMlM0cXB6Y3BCUndkMVlRWlBNWmVvMnZQV0ppNW9XbHBZaGxDcjNVVnR0Qmt0LWQ0YXh5OGd6bldaRFRnZ2tBUF9uaTIyOVZ2bk92RmdiOVAzTzFEUTB5SHFWaHhNd2lPTDZWWF9vX2RUcWRrTmRhLVZqS3c?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTHcyQV90YTZMeTk1enRBbl9TT0dnMm5EaVFFMlM0cXB6Y3BCUndkMVlRWlBNWmVvMnZQV0ppNW9XbHBZaGxDcjNVVnR0Qmt0LWQ0YXh5OGd6bldaRFRnZ2tBUF9uaTIyOVZ2bk92RmdiOVAzTzFEUTB5SHFWaHhNd2lPTDZWWF9vX2RUcWRrTmRhLVZqS3c?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "spansk-media-celta-vigo-budar-p-lukaku"
+    },
+    {
+      "published_at": "2026-12-27T23:26:31+00:00",
+      "updated_at": "2026-12-27T23:26:31+00:00",
+      "title": "Höjdpunkter: Örgryte IS - Hammarby IF - Malmö FF - Videor",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFdrV1J3YjlLRmJOS3NMSUdETHVWN0lPVnJIQXZUalU0R1NnX3ZHVV9iUGxrUWJtWl82XzFsQmhuNDhlb3NkMGtNRGRwMzA0RFRSY2l0Mmowdm9uVkZFQnRfclp4NlZXT1FpUTFnWV85S0R0eEtsUE9aQnhKaGhrOTVVNHphNE1EYUg0ZEdLZ1dQRThpal9sazVNeFY4cVVMWS1sODgwMmVjbjUtTnBTOTdfN0c2al9CUkE?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRFdrV1J3YjlLRmJOS3NMSUdETHVWN0lPVnJIQXZUalU0R1NnX3ZHVV9iUGxrUWJtWl82XzFsQmhuNDhlb3NkMGtNRGRwMzA0RFRSY2l0Mmowdm9uVkZFQnRfclp4NlZXT1FpUTFnWV85S0R0eEtsUE9aQnhKaGhrOTVVNHphNE1EYUg0ZEdLZ1dQRThpal9sazVNeFY4cVVMWS1sODgwMmVjbjUtTnBTOTdfN0c2al9CUkE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "h-jdpunkter-rgryte-is-hammarby-if-malm-ff-videor"
     },
     {
       "published_at": "2026-12-27T23:24:49+00:00",
@@ -89,71 +171,6 @@
       "id": "how-rashford-gave-man-utd-something-different-in-number-nine-role"
     },
     {
-      "published_at": "2026-12-27T23:18:30+00:00",
-      "updated_at": "2026-12-27T23:18:30+00:00",
-      "title": "Arteta hints at January transfers: 'Risky' to rely on players staying fit",
-      "summary": "Mikel Arteta has hinted that Arsenal will actively look to strengthen in the January transfer market after suggesting it would be \"risky\" to rely on players staying fit in the second half of the season",
-      "category": [
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "mikel-arteta",
-      "entity_type": "coaches",
-      "club": "",
-      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1218%2Fr1761603_1296x729_16%2D9.jpg",
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50872589/arsenal-mikel-arteta-transfers"
-      },
-      "byline": "James Olley",
-      "confirmed_by": [],
-      "id": "arteta-hints-at-january-transfers-risky-to-rely-on-players-staying-fit"
-    },
-    {
-      "published_at": "2026-12-27T23:18:30+00:00",
-      "updated_at": "2026-12-27T23:18:30+00:00",
-      "title": "Xabi Alonso: Wesley Fofana 'needs to apologise' after boos at Coventry",
-      "summary": "Xabi Alonso said that Wesley Fofana needs to \"explain himself and apologise\" to Chelsea supporters after the defender came on to loud boos from the away end in the Blues' 3-1 win over Coventry City on Sunday",
-      "category": [
-        "Football",
-        "Premier League"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "xabi-alonso",
-      "entity_type": "coaches",
-      "club": "",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-chelsea-transfer_7378358.jpg?20261016150829&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      },
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50892199/xabi-alonso-wesley-fofana-needs-apologise"
-        }
-      ],
-      "id": "xabi-alonso-wesley-fofana-needs-to-apologise-after-boos-at-coventry"
-    },
-    {
       "published_at": "2026-12-27T22:00:00+00:00",
       "updated_at": "2026-12-27T22:00:00+00:00",
       "title": "Papers: Inter Milan to offer Donnarumma a Man City exit?",
@@ -184,12 +201,12 @@
       "published_at": "2026-12-27T21:50:12+00:00",
       "updated_at": "2026-12-27T21:50:12+00:00",
       "title": "Arsenal goal was handball - Frank",
-      "summary": "Crystal Palace boss Thomas Frank said the Premier League needs to have more cameras for VAR use after Arsenal striker Kai Havertz's controversial goal was allowed to stand in Sunday's 1-1 draw at Selhurst Park",
+      "summary": "Crystal Palace head coach Thomas Frank says it was \"clear\" Arsenal's goal came after a handball and is pleased after side fought back to claim a draw at Selhurst Park",
       "category": [
         "Premier League",
         "Football"
       ],
-      "status": "Reported by several outlets",
+      "status": "Confirmed",
       "entity": "",
       "entity_type": "players",
       "club": "arsenal",
@@ -198,10 +215,6 @@
         {
           "name": "BBC Sport",
           "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
         }
       ],
       "language": "en",
@@ -209,22 +222,16 @@
         "name": "BBC Sport",
         "url": "https://www.bbc.co.uk/sport/football/videos/cqkggnrgrx58o?at_medium=RSS&at_campaign=rss"
       },
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50895035/frank-miffed-var-arsenal-goal-havertz-advantage"
-        }
-      ],
+      "confirmed_by": [],
       "id": "arsenal-goal-was-handball-frank"
     },
     {
       "published_at": "2026-12-27T21:50:09+00:00",
       "updated_at": "2026-12-27T21:50:09+00:00",
       "title": "Arteta unhappy with 'messy' Arsenal performance",
-      "summary": "Mikel Arteta said Arsenal \"need to look in the mirror\" after they failed to restore their six-point lead at the Premier League summit following a 1-1 draw with Crystal Palace at Selhurst Park on Sunday",
+      "summary": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park",
       "category": [
-        "Premier League",
-        "Transfer"
+        "Premier League"
       ],
       "status": "Reported by several outlets",
       "entity": "mikel-arteta",
@@ -239,10 +246,6 @@
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta"
         }
       ],
       "language": "en",
@@ -254,13 +257,36 @@
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/live-blog/11095/13025486/arsenal-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50895294/arsenal-frustrated-crystal-palace-draw-arteta"
         }
       ],
       "id": "arteta-unhappy-with-messy-arsenal-performance"
+    },
+    {
+      "published_at": "2026-12-27T21:32:03+00:00",
+      "updated_at": "2026-12-27T21:32:03+00:00",
+      "title": "Mål: IF Elfsborg - Västerås SK 2-0 - Djurgårdens IF - Videor",
+      "summary": "Mål: Australien - Turkiet 1-0 - Djurgårdens IF - Videor Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlFYRXVHYnBMTVpZZjh2WnRFazd4azA0dS1CUkNkb3l3bExHdUNKVjQ0Qy0ydGloWHNURHVRVjUtQ0lFMFRlUEE3MHh1TndPNzRTZ2NzeENidnUwZDI1VXROOHk4a0YzblFPNlJCR2lfUlZzZUZ0Um1NdVZVek9VVEtmanRFYkZqY1p3a01fUmcybUVmTHpJQldmOUJ6Y0dVRDEyMTJmMWxPMjBqSHBsMWdtUG9qbHNqV1c1c2dn?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQlFYRXVHYnBMTVpZZjh2WnRFazd4azA0dS1CUkNkb3l3bExHdUNKVjQ0Qy0ydGloWHNURHVRVjUtQ0lFMFRlUEE3MHh1TndPNzRTZ2NzeENidnUwZDI1VXROOHk4a0YzblFPNlJCR2lfUlZzZUZ0Um1NdVZVek9VVEtmanRFYkZqY1p3a01fUmcybUVmTHpJQldmOUJ6Y0dVRDEyMTJmMWxPMjBqSHBsMWdtUG9qbHNqV1c1c2dn?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "m-l-if-elfsborg-v-ster-s-sk-2-0-djurg-rdens-if-videor"
     },
     {
       "id": "youtube-nhPKYjyNja0",
@@ -435,34 +461,6 @@
       "id": "report-roma-renew-interest-in-chelsea-winger-garnacho"
     },
     {
-      "published_at": "2026-12-27T19:25:00+00:00",
-      "updated_at": "2026-12-27T19:25:00+00:00",
-      "title": "Uppgifter: Danns-intresse hos Marseille och Monaco",
-      "summary": "Uppgifter: Sunderland intresserat av Amad Diallo Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Ligue 1"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMkQ3NDMwb01sRHZxNFUtZ3l4dGcxYTRMMDRkeVAwOUl4LTVNcnJ5T0tiY2VNanhaeDVjNzdhUGJncThNdHJjMUZyMXZmZ1ZjSTRUQWU1eHJ4UVpJVzBWWDY4QXBUWk9qSWdYeUVONjk0WHB2ZWhMaXhxOXM1T1JUbFVnREx1cEt4emRhMFl3emgwNTlPdnNMaTRSdTNGYjRrdGdV?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMkQ3NDMwb01sRHZxNFUtZ3l4dGcxYTRMMDRkeVAwOUl4LTVNcnJ5T0tiY2VNanhaeDVjNzdhUGJncThNdHJjMUZyMXZmZ1ZjSTRUQWU1eHJ4UVpJVzBWWDY4QXBUWk9qSWdYeUVONjk0WHB2ZWhMaXhxOXM1T1JUbFVnREx1cEt4emRhMFl3emgwNTlPdnNMaTRSdTNGYjRrdGdV?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-danns-intresse-hos-marseille-och-monaco"
-    },
-    {
       "published_at": "2026-12-27T19:14:52+00:00",
       "updated_at": "2026-12-27T19:14:52+00:00",
       "title": "Pochettino 'so happy' with win over Forest",
@@ -603,6 +601,34 @@
       "id": "report-lazio-and-napoli-eye-newcastle-winger-tour-on-loan"
     },
     {
+      "published_at": "2026-12-27T17:52:32+00:00",
+      "updated_at": "2026-12-27T17:52:32+00:00",
+      "title": "Uppgifter: Marseille in i Aït-Nouri-jakten",
+      "summary": "Uppgifter: Marseille in i Aït-Nouri-jakten Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Ligue 1"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2Uxa1RFbVNJSXQ0WDJObGFleHd4Ym9SSTliSjExWnRjdndNbTYyNTJkTWR1dFNyZVZHRnduZThaV2RwRi1KVDRTZm5NM2VyS3hVYzlMMHNvUjY1aFFWM1U3akM0b2dJRGV2VGJqVWVTOWk3OWo0aU80MlMzX3BTQkY2TE5EazA5TU0zMkU3dFRkWWh5REpB?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2Uxa1RFbVNJSXQ0WDJObGFleHd4Ym9SSTliSjExWnRjdndNbTYyNTJkTWR1dFNyZVZHRnduZThaV2RwRi1KVDRTZm5NM2VyS3hVYzlMMHNvUjY1aFFWM1U3akM0b2dJRGV2VGJqVWVTOWk3OWo0aU80MlMzX3BTQkY2TE5EazA5TU0zMkU3dFRkWWh5REpB?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-marseille-in-i-a-t-nouri-jakten"
+    },
+    {
       "published_at": "2026-12-27T17:35:00+00:00",
       "updated_at": "2026-12-27T17:35:00+00:00",
       "title": "Roma injury news: Wesley and Pellegrini in partial training as recovery continues",
@@ -684,34 +710,6 @@
       },
       "confirmed_by": [],
       "id": "h-r-utbryter-kaos-vid-yan-diomandes-konsertbes-k"
-    },
-    {
-      "published_at": "2026-12-27T16:49:00+00:00",
-      "updated_at": "2026-12-27T16:49:00+00:00",
-      "title": "Uppgifter: Marseille in i Aït-Nouri-jakten",
-      "summary": "Uppgifter: Marseille in i Aït-Nouri-jakten Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Ligue 1"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2Uxa1RFbVNJSXQ0WDJObGFleHd4Ym9SSTliSjExWnRjdndNbTYyNTJkTWR1dFNyZVZHRnduZThaV2RwRi1KVDRTZm5NM2VyS3hVYzlMMHNvUjY1aFFWM1U3akM0b2dJRGV2VGJqVWVTOWk3OWo0aU80MlMzX3BTQkY2TE5EazA5TU0zMkU3dFRkWWh5REpB?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOS2Uxa1RFbVNJSXQ0WDJObGFleHd4Ym9SSTliSjExWnRjdndNbTYyNTJkTWR1dFNyZVZHRnduZThaV2RwRi1KVDRTZm5NM2VyS3hVYzlMMHNvUjY1aFFWM1U3akM0b2dJRGV2VGJqVWVTOWk3OWo0aU80MlMzX3BTQkY2TE5EazA5TU0zMkU3dFRkWWh5REpB?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-marseille-in-i-a-t-nouri-jakten"
     },
     {
       "published_at": "2026-12-27T16:40:00+00:00",
@@ -901,33 +899,33 @@
       "id": "inter-open-door-to-stones-exit-as-everton-talks-continue"
     },
     {
-      "published_at": "2026-12-27T14:01:44+00:00",
-      "updated_at": "2026-12-27T14:01:44+00:00",
-      "title": "Transfer rumors, news: Real Madrid want Haaland, Olise if Vinícius Júnior leaves",
-      "summary": "Manchester United forward Marcus Rashford is being tracked by Bayern for a January move.",
+      "published_at": "2026-12-27T13:45:25+00:00",
+      "updated_at": "2026-12-27T13:45:25+00:00",
+      "title": "Juventus drop ‘untouchable’ tag on Yildiz as PSG circle",
+      "summary": "Juventus are no longer ruling out the sale of Kenan Yildiz, with Paris Saint-Germain preparing",
       "category": [
-        "La Liga",
-        "Transfer"
+        "Serie A",
+        "Ligue 1"
       ],
       "status": "Reported",
-      "entity": "erling-haaland",
+      "entity": "",
       "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1220%2Fr1762353_1296x729_16%2D9.jpg",
+      "club": "psg",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/08/juventus-fc-v-palermo-fc-pre-sea-3.jpg",
       "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+          "name": "Football Italia",
+          "url": "https://football-italia.net/juventus-open-door-to-yildiz-sale-psg/"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50890201/transfer-rumors-news-real-madrid-haaland-olise-vinicius"
+        "name": "Football Italia",
+        "url": "https://football-italia.net/juventus-open-door-to-yildiz-sale-psg/"
       },
-      "byline": "ESPN",
+      "byline": "Sam Wilson",
       "confirmed_by": [],
-      "id": "transfer-rumors-news-real-madrid-want-haaland-olise-if-vin-cius-j-nior-leaves"
+      "id": "juventus-drop-untouchable-tag-on-yildiz-as-psg-circle"
     },
     {
       "id": "youtube-H9AD4eBzr2g",
@@ -985,34 +983,6 @@
       "byline": "Lorenzo Bettoni",
       "confirmed_by": [],
       "id": "why-roma-star-kon-is-not-a-transfer-priority-for-chelsea-in-january"
-    },
-    {
-      "published_at": "2026-12-27T12:25:32+00:00",
-      "updated_at": "2026-12-27T12:25:32+00:00",
-      "title": "Official: Lecce confirm Calabro as new head coach",
-      "summary": "Lecce have officially appointed Antonio Calabro as their new head coach on a contract running",
-      "category": [
-        "Coach"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Screenshot-2026-12-27-131416.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/official-lecce-confirm-calabro-new-head-coach/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/official-lecce-confirm-calabro-new-head-coach/"
-      },
-      "byline": "Lorenzo Bettoni",
-      "confirmed_by": [],
-      "id": "official-lecce-confirm-calabro-as-new-head-coach"
     },
     {
       "published_at": "2026-12-27T11:17:00+00:00",
@@ -1128,92 +1098,6 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "chelsea-offer-aston-villa-loanee-alejandro-garnacho-to-bayern-munich"
-    },
-    {
-      "published_at": "2026-12-27T10:08:51+00:00",
-      "updated_at": "2026-12-27T10:08:51+00:00",
-      "title": "ESPN ScoutCenter: Who could Liverpool sign to replace Salah long term? Is Pulisic the answer?",
-      "summary": "Liverpool have a host of natural left wingers, but will the club ever replace Mohamed Salah on the right flank? We look at the data to find the right pick if they wanted to",
-      "category": [
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1222%2Fr1763208_1296x729_16%2D9.jpg",
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50856406/scoutcenter-liverpool-winger-transfer-options-mo-salah"
-      },
-      "byline": "Iain Macintosh",
-      "confirmed_by": [],
-      "id": "espn-scoutcenter-who-could-liverpool-sign-to-replace-salah-long-term-is-pulisic-the-answer"
-    },
-    {
-      "published_at": "2026-12-27T10:08:51+00:00",
-      "updated_at": "2026-12-27T10:08:51+00:00",
-      "title": "The Premier League has a transfer market bubble ... and it's going to pop",
-      "summary": "Soccer's transfer window has been fueled by player trading and fee inflation for years as teams use it to offset their spending. But now that bubble looks set to pop, and it won't be pretty when it does",
-      "category": [
-        "Premier League",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763887_2_1296x729_16%2D9.jpg",
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50665673/premier-league-transfer-bubble-january-window"
-      },
-      "byline": "Gab Marcotti",
-      "confirmed_by": [],
-      "id": "the-premier-league-has-a-transfer-market-bubble-and-it-s-going-to-pop"
-    },
-    {
-      "published_at": "2026-12-27T09:43:35+00:00",
-      "updated_at": "2026-12-27T09:43:35+00:00",
-      "title": "Hiring Martínez as USMNT coach is a big risk for these three reasons",
-      "summary": "If Martinez is going to be a successful USMNT coach, he'll need do three things we've never seen him do before",
-      "category": [
-        "Coach"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1224%2Fr1763808_1296x729_16%2D9.jpg",
-      "sources": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "ESPN",
-        "url": "https://www.espn.com/soccer/story/_/id/50869812/usmnt-coach-roberto-martnez-risky-analysis-portugal"
-      },
-      "byline": "Ryan O'Hanlon",
-      "confirmed_by": [],
-      "id": "hiring-mart-nez-as-usmnt-coach-is-a-big-risk-for-these-three-reasons"
     },
     {
       "published_at": "2026-12-27T09:37:00+00:00",
@@ -1354,33 +1238,6 @@
       },
       "confirmed_by": [],
       "id": "se-konstgr-splanen-som-inte-l-cker-milj-farlig-mikroplast"
-    },
-    {
-      "published_at": "2026-12-27T00:10:58+00:00",
-      "updated_at": "2026-12-27T00:10:58+00:00",
-      "title": "Is the injury time out law flawed?",
-      "summary": "Match of the Day pundits Glenn Murray and Wayne Rooney feel Joe Gomez wasn't down on the ground long enough after being fouled to have been considered as requiring to be taken off the field to receive treatment, after Liverpool conceded an equaliser against Hull City while being forced to defend with ten men",
-      "category": [
-        "Football"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a9b1/live/60b0d100-0187-11f2-83aa-1be806eb3ef7.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/c5rmmng3m09lo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "is-the-injury-time-out-law-flawed"
     },
     {
       "published_at": "2026-12-26T20:00:30+00:00",
@@ -1617,7 +1474,7 @@
       "category": [
         "Premier League"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
@@ -1626,10 +1483,6 @@
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits"
         }
       ],
       "language": "en",
@@ -1638,13 +1491,35 @@
         "url": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
       },
       "byline": "Kalyeena Makortoff Banking correspondent",
-      "confirmed_by": [
+      "confirmed_by": [],
+      "id": "unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+    },
+    {
+      "published_at": "2026-12-26T08:36:00+00:00",
+      "updated_at": "2026-12-26T08:36:00+00:00",
+      "title": "Årets Bilder 2 (Peter)",
+      "summary": "Efter ett år som i år har jag framförallt valt lite ovanliga och småroliga bilder",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/6oD0IQAlVRjH5gnh9bKMRGzk3wD4Gi9Om194Ys8y.jpg",
+      "sources": [
         {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50838019/espn-fc-favorite-premier-league-kits"
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/arets-bilder-2-peter-704481"
         }
       ],
-      "id": "unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs"
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/arets-bilder-2-peter-704481"
+      },
+      "confirmed_by": [],
+      "id": "rets-bilder-2-peter"
     },
     {
       "published_at": "2026-12-26T07:18:32+00:00",
@@ -1871,6 +1746,60 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "barcelona-extend-marc-bernal-s-contract-to-2031-during-flick-s-longest-winning-run"
+    },
+    {
+      "published_at": "2026-12-24T07:00:00+00:00",
+      "updated_at": "2026-12-24T07:00:00+00:00",
+      "title": "Il Canonieres Julrim",
+      "summary": "Så var det åter dags för årets poetiska höjdpunkt, eller dess absoluta botten, men oavsett, här kommer de traditionella julrimmen från Himmelriket",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/52014.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/il-canonieres-julrim-704385"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/il-canonieres-julrim-704385"
+      },
+      "confirmed_by": [],
+      "id": "il-canonieres-julrim"
+    },
+    {
+      "published_at": "2026-12-23T20:31:35+00:00",
+      "updated_at": "2026-12-23T20:31:35+00:00",
+      "title": "Silly Season! 2026-12-23! UPPDATERAD!",
+      "summary": "Detta är en av sammanställning över ÖIS Silly-Season inför säsongen 2027. Senaste nyheterna är markerade i rött.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/7ErbarECCMTiBk9kvrFa6VJyClLnfY1wfoOvUyYj.png",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/silly-season-704270"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/silly-season-704270"
+      },
+      "confirmed_by": [],
+      "id": "silly-season-2026-12-23-uppdaterad"
     },
     {
       "published_at": "2026-12-23T17:31:00+00:00",
@@ -2101,7 +2030,7 @@
       "category": [
         "La Liga"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "real-madrid",
@@ -2110,10 +2039,6 @@
         {
           "name": "Football España",
           "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
-        },
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
         }
       ],
       "language": "en",
@@ -2122,12 +2047,7 @@
         "url": "https://www.football-espana.net/2026/12/22/ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
       },
       "byline": "Football España Editor",
-      "confirmed_by": [
-        {
-          "name": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50872830/europe-top-soccer-teams-real-madrid-barcelona"
-        }
-      ],
+      "confirmed_by": [],
       "id": "ten-man-barcelona-end-2026-with-12th-straight-win-eight-points-clear-of-real-madrid"
     },
     {
@@ -2202,6 +2122,33 @@
         }
       ],
       "id": "uppgifter-hammarbys-anfallare-paulos-abraham-klar-f-r-succ-klubben-i-serie-a"
+    },
+    {
+      "published_at": "2026-12-21T14:52:00+00:00",
+      "updated_at": "2026-12-21T14:52:00+00:00",
+      "title": "Falkenberg har erbjudit sex spelare nytt kontrakt",
+      "summary": "Falkenberg har erbjudit sex spelare nytt kontrakt Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXByNFUtWkJWaEVCTzlDV0FITVpJYkNUbUM5SkVNMUhjdFZWZ2JJR2ViZVBXcnFzalJoTmVkeU9OOTFQREx6OHVNYW9XakQ1aERPYXR2NFY5OG1OYm9tUmdvRnRXVEdJR1BNcHNRSnVrZjBvblRrbXhGX0RsZlFLb0tLdzNVRjl0UUdubzNiekVaem5MWkVTWW90dzlwTG1mdkpZ?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYXByNFUtWkJWaEVCTzlDV0FITVpJYkNUbUM5SkVNMUhjdFZWZ2JJR2ViZVBXcnFzalJoTmVkeU9OOTFQREx6OHVNYW9XakQ1aERPYXR2NFY5OG1OYm9tUmdvRnRXVEdJR1BNcHNRSnVrZjBvblRrbXhGX0RsZlFLb0tLdzNVRjl0UUdubzNiekVaem5MWkVTWW90dzlwTG1mdkpZ?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "falkenberg-har-erbjudit-sex-spelare-nytt-kontrakt"
     }
   ]
 }
