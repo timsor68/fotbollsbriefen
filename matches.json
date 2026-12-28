@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T19:52:08.355360+00:00",
+  "updated_at": "2026-12-28T01:19:28.557888+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -21,8 +21,8 @@
           "won": 11,
           "draw": 5,
           "lost": 1,
-          "goals_for": 28,
-          "goals_against": 14,
+          "goals_for": 29,
+          "goals_against": 15,
           "goal_difference": 14,
           "total_teams": 20,
           "home": null,
@@ -453,8 +453,8 @@
           "won": 3,
           "draw": 4,
           "lost": 10,
-          "goals_for": 22,
-          "goals_against": 38,
+          "goals_for": 23,
+          "goals_against": 39,
           "goal_difference": -16,
           "total_teams": 20,
           "home": null,
@@ -527,7 +527,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 5,
+            "verified_scores": true,
+            "home_wins": 0,
+            "away_wins": 3,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -571,7 +577,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 4,
+            "away_wins": 4,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -837,9 +849,978 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-560714",
+          "league": "Premier League",
+          "utc_kickoff": "2026-12-30T20:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "short_name": "Aston Villa",
+            "crest": "https://crests.football-data.org/58.png",
+            "position": 5,
+            "points": 28,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "short_name": "Liverpool",
+            "crest": "https://crests.football-data.org/64.png",
+            "position": 4,
+            "points": 30,
+            "played": 17,
+            "form": [
+              "W",
+              "L",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560718",
+          "league": "Premier League",
+          "utc_kickoff": "2026-12-30T20:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "short_name": "Ipswich Town",
+            "crest": "https://crests.football-data.org/349.png",
+            "position": 20,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "short_name": "Chelsea",
+            "crest": "https://crests.football-data.org/61.png",
+            "position": 8,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560724",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-01T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "short_name": "Leeds United",
+            "crest": "https://crests.football-data.org/341.png",
+            "position": 6,
+            "points": 27,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 62,
+            "name": "Everton FC",
+            "short_name": "Everton",
+            "crest": "https://crests.football-data.org/62.png",
+            "position": 14,
+            "points": 18,
+            "played": 17,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560730",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T12:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "short_name": "Brighton Hove",
+            "crest": "https://crests.football-data.org/397.png",
+            "position": 3,
+            "points": 33,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "short_name": "Man United",
+            "crest": "https://crests.football-data.org/66.png",
+            "position": 17,
+            "points": 14,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560723",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T15:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 402,
+            "name": "Brentford FC",
+            "short_name": "Brentford",
+            "crest": "https://crests.football-data.org/402.png",
+            "position": 7,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "short_name": "Crystal Palace",
+            "crest": "https://crests.football-data.org/354.png",
+            "position": 19,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560725",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T15:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "short_name": "Arsenal",
+            "crest": "https://crests.football-data.org/57.png",
+            "position": 1,
+            "points": 38,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "short_name": "Ipswich Town",
+            "crest": "https://crests.football-data.org/349.png",
+            "position": 20,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560726",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T15:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "short_name": "Sunderland",
+            "crest": "https://crests.football-data.org/71.png",
+            "position": 15,
+            "points": 17,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "short_name": "Hull City",
+            "crest": "https://crests.football-data.org/322.png",
+            "position": 9,
+            "points": 25,
+            "played": 17,
+            "form": [
+              "D",
+              "W",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560727",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T15:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "short_name": "Liverpool",
+            "crest": "https://crests.football-data.org/64.png",
+            "position": 4,
+            "points": 30,
+            "played": 17,
+            "form": [
+              "W",
+              "L",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "short_name": "Coventry City",
+            "crest": "https://crests.football-data.org/1076.png",
+            "position": 16,
+            "points": 16,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560729",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T15:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "short_name": "Nottingham",
+            "crest": "https://crests.football-data.org/351.png",
+            "position": 13,
+            "points": 18,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 63,
+            "name": "Fulham FC",
+            "short_name": "Fulham",
+            "crest": "https://crests.football-data.org/63.png",
+            "position": 18,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560722",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-02T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "short_name": "Bournemouth",
+            "crest": "https://crests.football-data.org/bournemouth.png",
+            "position": 12,
+            "points": 23,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "short_name": "Aston Villa",
+            "crest": "https://crests.football-data.org/58.png",
+            "position": 5,
+            "points": 28,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560728",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-03T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "short_name": "Chelsea",
+            "crest": "https://crests.football-data.org/61.png",
+            "position": 8,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "short_name": "Newcastle",
+            "crest": "https://crests.football-data.org/67.png",
+            "position": 10,
+            "points": 25,
+            "played": 17,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560731",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-03T16:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "short_name": "Man City",
+            "crest": "https://crests.football-data.org/65.png",
+            "position": 2,
+            "points": 34,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC",
+            "short_name": "Tottenham",
+            "crest": "https://crests.football-data.org/73.png",
+            "position": 11,
+            "points": 23,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560732",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-05T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 57,
+            "name": "Arsenal FC",
+            "short_name": "Arsenal",
+            "crest": "https://crests.football-data.org/57.png",
+            "position": 1,
+            "points": 38,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 402,
+            "name": "Brentford FC",
+            "short_name": "Brentford",
+            "crest": "https://crests.football-data.org/402.png",
+            "position": 7,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560735",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-05T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 397,
+            "name": "Brighton & Hove Albion FC",
+            "short_name": "Brighton Hove",
+            "crest": "https://crests.football-data.org/397.png",
+            "position": 3,
+            "points": 33,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 1044,
+            "name": "AFC Bournemouth",
+            "short_name": "Bournemouth",
+            "crest": "https://crests.football-data.org/bournemouth.png",
+            "position": 12,
+            "points": 23,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560736",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-05T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 351,
+            "name": "Nottingham Forest FC",
+            "short_name": "Nottingham",
+            "crest": "https://crests.football-data.org/351.png",
+            "position": 13,
+            "points": 18,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 322,
+            "name": "Hull City AFC",
+            "short_name": "Hull City",
+            "crest": "https://crests.football-data.org/322.png",
+            "position": 9,
+            "points": 25,
+            "played": 17,
+            "form": [
+              "D",
+              "W",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560738",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-05T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 62,
+            "name": "Everton FC",
+            "short_name": "Everton",
+            "crest": "https://crests.football-data.org/62.png",
+            "position": 14,
+            "points": 18,
+            "played": 17,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 58,
+            "name": "Aston Villa FC",
+            "short_name": "Aston Villa",
+            "crest": "https://crests.football-data.org/58.png",
+            "position": 5,
+            "points": 28,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560739",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-05T20:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 71,
+            "name": "Sunderland AFC",
+            "short_name": "Sunderland",
+            "crest": "https://crests.football-data.org/71.png",
+            "position": 15,
+            "points": 17,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 64,
+            "name": "Liverpool FC",
+            "short_name": "Liverpool",
+            "crest": "https://crests.football-data.org/64.png",
+            "position": 4,
+            "points": 30,
+            "played": 17,
+            "form": [
+              "W",
+              "L",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560737",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-06T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 63,
+            "name": "Fulham FC",
+            "short_name": "Fulham",
+            "crest": "https://crests.football-data.org/63.png",
+            "position": 18,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 73,
+            "name": "Tottenham Hotspur FC",
+            "short_name": "Tottenham",
+            "crest": "https://crests.football-data.org/73.png",
+            "position": 11,
+            "points": 23,
+            "played": 17,
+            "form": [
+              "D",
+              "D",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560740",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-06T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 354,
+            "name": "Crystal Palace FC",
+            "short_name": "Crystal Palace",
+            "crest": "https://crests.football-data.org/354.png",
+            "position": 19,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 61,
+            "name": "Chelsea FC",
+            "short_name": "Chelsea",
+            "crest": "https://crests.football-data.org/61.png",
+            "position": 8,
+            "points": 26,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560741",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-06T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 349,
+            "name": "Ipswich Town FC",
+            "short_name": "Ipswich Town",
+            "crest": "https://crests.football-data.org/349.png",
+            "position": 20,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 1076,
+            "name": "Coventry City FC",
+            "short_name": "Coventry City",
+            "crest": "https://crests.football-data.org/1076.png",
+            "position": 16,
+            "points": 16,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560733",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-06T20:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 341,
+            "name": "Leeds United FC",
+            "short_name": "Leeds United",
+            "crest": "https://crests.football-data.org/341.png",
+            "position": 6,
+            "points": 27,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 65,
+            "name": "Manchester City FC",
+            "short_name": "Man City",
+            "crest": "https://crests.football-data.org/65.png",
+            "position": 2,
+            "points": 34,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-560734",
+          "league": "Premier League",
+          "utc_kickoff": "2027-01-07T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 20,
+          "venue": null,
+          "home": {
+            "id": 66,
+            "name": "Manchester United FC",
+            "short_name": "Man United",
+            "crest": "https://crests.football-data.org/66.png",
+            "position": 17,
+            "points": 14,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 67,
+            "name": "Newcastle United FC",
+            "short_name": "Newcastle",
+            "crest": "https://crests.football-data.org/67.png",
+            "position": 10,
+            "points": 25,
+            "played": 17,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-27T19:52:08.355360+00:00",
+      "window_days": 14,
+      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1369,7 +2350,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 7,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -1413,7 +2400,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 7,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 4,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -1679,9 +2672,538 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-564804",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-03T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 558,
+            "name": "RC Celta de Vigo",
+            "short_name": "Celta",
+            "crest": "https://crests.football-data.org/558.png",
+            "position": 17,
+            "points": 14,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 560,
+            "name": "RC Deportivo La Coruña",
+            "short_name": "Deportivo",
+            "crest": "https://crests.football-data.org/560.png",
+            "position": 13,
+            "points": 19,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564803",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-04T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 90,
+            "name": "Real Betis Balompié",
+            "short_name": "Real Betis",
+            "crest": "https://crests.football-data.org/90.png",
+            "position": 4,
+            "points": 31,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "short_name": "Alavés",
+            "crest": "https://crests.football-data.org/263.png",
+            "position": 9,
+            "points": 24,
+            "played": 17,
+            "form": [
+              "W",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564809",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-08T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 285,
+            "name": "Elche CF",
+            "short_name": "Elche",
+            "crest": "https://crests.football-data.org/285.png",
+            "position": 19,
+            "points": 12,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 82,
+            "name": "Getafe CF",
+            "short_name": "Getafe",
+            "crest": "https://crests.football-data.org/82.png",
+            "position": 16,
+            "points": 16,
+            "played": 17,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564813",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-09T13:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 78,
+            "name": "Club Atlético de Madrid",
+            "short_name": "Atleti",
+            "crest": "https://crests.football-data.org/78.png",
+            "position": 3,
+            "points": 38,
+            "played": 18,
+            "form": [
+              "W",
+              "L",
+              "L",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 5335,
+            "name": "Real Racing Club de Santander",
+            "short_name": "Santander",
+            "crest": "https://crests.football-data.org/5335.png",
+            "position": 12,
+            "points": 21,
+            "played": 17,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564812",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-09T15:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 560,
+            "name": "RC Deportivo La Coruña",
+            "short_name": "Deportivo",
+            "crest": "https://crests.football-data.org/560.png",
+            "position": 13,
+            "points": 19,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 87,
+            "name": "Rayo Vallecano de Madrid",
+            "short_name": "Rayo Vallecano",
+            "crest": "https://crests.football-data.org/87.png",
+            "position": 11,
+            "points": 21,
+            "played": 17,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564810",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-09T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 86,
+            "name": "Real Madrid CF",
+            "short_name": "Real Madrid",
+            "crest": "https://crests.football-data.org/86.png",
+            "position": 2,
+            "points": 43,
+            "played": 18,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 88,
+            "name": "Levante UD",
+            "short_name": "Levante",
+            "crest": "https://crests.football-data.org/88.png",
+            "position": 18,
+            "points": 13,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564814",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-10T13:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 263,
+            "name": "Deportivo Alavés",
+            "short_name": "Alavés",
+            "crest": "https://crests.football-data.org/263.png",
+            "position": 9,
+            "points": 24,
+            "played": 17,
+            "form": [
+              "W",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 92,
+            "name": "Real Sociedad de Fútbol",
+            "short_name": "Real Sociedad",
+            "crest": "https://crests.football-data.org/92.png",
+            "position": 8,
+            "points": 25,
+            "played": 18,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564816",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-10T15:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 80,
+            "name": "RCD Espanyol de Barcelona",
+            "short_name": "Espanyol",
+            "crest": "https://crests.football-data.org/80.png",
+            "position": 10,
+            "points": 21,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 90,
+            "name": "Real Betis Balompié",
+            "short_name": "Real Betis",
+            "crest": "https://crests.football-data.org/90.png",
+            "position": 4,
+            "points": 31,
+            "played": 17,
+            "form": [
+              "D",
+              "L",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564817",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-10T15:15:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 95,
+            "name": "Valencia CF",
+            "short_name": "Valencia",
+            "crest": "https://crests.football-data.org/95.png",
+            "position": 15,
+            "points": 17,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 84,
+            "name": "Málaga CF",
+            "short_name": "Málaga",
+            "crest": "https://crests.football-data.org/84.png",
+            "position": 20,
+            "points": 5,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564808",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-10T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 77,
+            "name": "Athletic Club",
+            "short_name": "Athletic",
+            "crest": "https://crests.football-data.org/77.png",
+            "position": 6,
+            "points": 27,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 94,
+            "name": "Villarreal CF",
+            "short_name": "Villarreal",
+            "crest": "https://crests.football-data.org/94.png",
+            "position": 7,
+            "points": 27,
+            "played": 17,
+            "form": [
+              "L",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564811",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-10T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 79,
+            "name": "CA Osasuna",
+            "short_name": "Osasuna",
+            "crest": "https://crests.football-data.org/79.png",
+            "position": 14,
+            "points": 19,
+            "played": 17,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 81,
+            "name": "FC Barcelona",
+            "short_name": "Barça",
+            "crest": "https://crests.football-data.org/81.png",
+            "position": 1,
+            "points": 51,
+            "played": 18,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-564815",
+          "league": "La Liga",
+          "utc_kickoff": "2027-01-11T20:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 559,
+            "name": "Sevilla FC",
+            "short_name": "Sevilla FC",
+            "crest": "https://crests.football-data.org/559.png",
+            "position": 5,
+            "points": 29,
+            "played": 17,
+            "form": [
+              "D",
+              "W",
+              "W",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 558,
+            "name": "RC Celta de Vigo",
+            "short_name": "Celta",
+            "crest": "https://crests.football-data.org/558.png",
+            "position": 17,
+            "points": 14,
+            "played": 17,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-27T19:52:08.355360+00:00",
+      "window_days": 14,
+      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -2210,7 +3732,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 8,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 4,
+            "draws": 3
+          },
           "source": "football-data.org"
         },
         {
@@ -2254,7 +3782,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 4,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 1,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -2520,9 +4054,978 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-558472",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-03T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 17,
+          "venue": null,
+          "home": {
+            "id": 112,
+            "name": "Parma Calcio 1913",
+            "short_name": "Parma",
+            "crest": "https://crests.football-data.org/112.png",
+            "position": 20,
+            "points": 11,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 113,
+            "name": "SSC Napoli",
+            "short_name": "Napoli",
+            "crest": "https://crests.football-data.org/113.png",
+            "position": 10,
+            "points": 21,
+            "played": 16,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "D",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558477",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-03T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 17,
+          "venue": null,
+          "home": {
+            "id": 103,
+            "name": "Bologna FC 1909",
+            "short_name": "Bologna",
+            "crest": "https://crests.football-data.org/103.png",
+            "position": 8,
+            "points": 25,
+            "played": 16,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 109,
+            "name": "Juventus FC",
+            "short_name": "Juventus",
+            "crest": "https://crests.football-data.org/109.png",
+            "position": 6,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558461",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-05T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 107,
+            "name": "Genoa CFC",
+            "short_name": "Genoa",
+            "crest": "https://crests.football-data.org/107.png",
+            "position": 14,
+            "points": 17,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "D",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 5911,
+            "name": "AC Monza",
+            "short_name": "Monza",
+            "crest": "https://crests.football-data.org/5911.png",
+            "position": 12,
+            "points": 19,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558462",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-05T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 454,
+            "name": "Venezia FC",
+            "short_name": "Venezia FC",
+            "crest": "https://crests.football-data.org/454.png",
+            "position": 19,
+            "points": 11,
+            "played": 16,
+            "form": [
+              "L",
+              "D",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 100,
+            "name": "AS Roma",
+            "short_name": "Roma",
+            "crest": "https://crests.football-data.org/100.png",
+            "position": 4,
+            "points": 33,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558464",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-05T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 98,
+            "name": "AC Milan",
+            "short_name": "Milan",
+            "crest": "https://crests.football-data.org/98.png",
+            "position": 3,
+            "points": 35,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "D",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 99,
+            "name": "ACF Fiorentina",
+            "short_name": "Fiorentina",
+            "crest": "https://crests.football-data.org/99.png",
+            "position": 17,
+            "points": 12,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558465",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-06T11:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 109,
+            "name": "Juventus FC",
+            "short_name": "Juventus",
+            "crest": "https://crests.football-data.org/109.png",
+            "position": 6,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 586,
+            "name": "Torino FC",
+            "short_name": "Torino",
+            "crest": "https://crests.football-data.org/586.png",
+            "position": 11,
+            "points": 19,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558459",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-06T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 470,
+            "name": "Frosinone Calcio",
+            "short_name": "Frosinone",
+            "crest": "https://crests.football-data.org/470.png",
+            "position": 7,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 103,
+            "name": "Bologna FC 1909",
+            "short_name": "Bologna",
+            "crest": "https://crests.football-data.org/103.png",
+            "position": 8,
+            "points": 25,
+            "played": 16,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558468",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-06T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 5890,
+            "name": "US Lecce",
+            "short_name": "Lecce",
+            "crest": "https://crests.football-data.org/5890.png",
+            "position": 16,
+            "points": 13,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 112,
+            "name": "Parma Calcio 1913",
+            "short_name": "Parma",
+            "crest": "https://crests.football-data.org/112.png",
+            "position": 20,
+            "points": 11,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558466",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-06T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 102,
+            "name": "Atalanta BC",
+            "short_name": "Atalanta",
+            "crest": "https://crests.football-data.org/102.png",
+            "position": 9,
+            "points": 23,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 7397,
+            "name": "Como 1907",
+            "short_name": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "position": 5,
+            "points": 33,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558467",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-06T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 110,
+            "name": "SS Lazio",
+            "short_name": "Lazio",
+            "crest": "https://crests.football-data.org/110.png",
+            "position": 1,
+            "points": 42,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 108,
+            "name": "FC Internazionale Milano",
+            "short_name": "Inter",
+            "crest": "https://crests.football-data.org/108.png",
+            "position": 2,
+            "points": 37,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558460",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-07T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 471,
+            "name": "US Sassuolo Calcio",
+            "short_name": "Sassuolo",
+            "crest": "https://crests.football-data.org/471.png",
+            "position": 15,
+            "points": 15,
+            "played": 16,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 115,
+            "name": "Udinese Calcio",
+            "short_name": "Udinese",
+            "crest": "https://crests.football-data.org/115.png",
+            "position": 18,
+            "points": 12,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558463",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-07T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 18,
+          "venue": null,
+          "home": {
+            "id": 113,
+            "name": "SSC Napoli",
+            "short_name": "Napoli",
+            "crest": "https://crests.football-data.org/113.png",
+            "position": 10,
+            "points": 21,
+            "played": 16,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "D",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 104,
+            "name": "Cagliari Calcio",
+            "short_name": "Cagliari",
+            "crest": "https://crests.football-data.org/104.png",
+            "position": 13,
+            "points": 17,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558452",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-09T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 5911,
+            "name": "AC Monza",
+            "short_name": "Monza",
+            "crest": "https://crests.football-data.org/5911.png",
+            "position": 12,
+            "points": 19,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 470,
+            "name": "Frosinone Calcio",
+            "short_name": "Frosinone",
+            "crest": "https://crests.football-data.org/470.png",
+            "position": 7,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "L",
+              "W",
+              "D",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558458",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-09T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 100,
+            "name": "AS Roma",
+            "short_name": "Roma",
+            "crest": "https://crests.football-data.org/100.png",
+            "position": 4,
+            "points": 33,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 98,
+            "name": "AC Milan",
+            "short_name": "Milan",
+            "crest": "https://crests.football-data.org/98.png",
+            "position": 3,
+            "points": 35,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "D",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558455",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-09T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 103,
+            "name": "Bologna FC 1909",
+            "short_name": "Bologna",
+            "crest": "https://crests.football-data.org/103.png",
+            "position": 8,
+            "points": 25,
+            "played": 16,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 107,
+            "name": "Genoa CFC",
+            "short_name": "Genoa",
+            "crest": "https://crests.football-data.org/107.png",
+            "position": 14,
+            "points": 17,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "D",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558457",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-10T11:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 7397,
+            "name": "Como 1907",
+            "short_name": "Como 1907",
+            "crest": "https://crests.football-data.org/7397.png",
+            "position": 5,
+            "points": 33,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "L",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 110,
+            "name": "SS Lazio",
+            "short_name": "Lazio",
+            "crest": "https://crests.football-data.org/110.png",
+            "position": 1,
+            "points": 42,
+            "played": 16,
+            "form": [
+              "W",
+              "W",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558449",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-10T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 99,
+            "name": "ACF Fiorentina",
+            "short_name": "Fiorentina",
+            "crest": "https://crests.football-data.org/99.png",
+            "position": 17,
+            "points": 12,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 5890,
+            "name": "US Lecce",
+            "short_name": "Lecce",
+            "crest": "https://crests.football-data.org/5890.png",
+            "position": 16,
+            "points": 13,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "L",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558454",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-10T14:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 112,
+            "name": "Parma Calcio 1913",
+            "short_name": "Parma",
+            "crest": "https://crests.football-data.org/112.png",
+            "position": 20,
+            "points": 11,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "W",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 454,
+            "name": "Venezia FC",
+            "short_name": "Venezia FC",
+            "crest": "https://crests.football-data.org/454.png",
+            "position": 19,
+            "points": 11,
+            "played": 16,
+            "form": [
+              "L",
+              "D",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558451",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-10T17:00:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 586,
+            "name": "Torino FC",
+            "short_name": "Torino",
+            "crest": "https://crests.football-data.org/586.png",
+            "position": 11,
+            "points": 19,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 102,
+            "name": "Atalanta BC",
+            "short_name": "Atalanta",
+            "crest": "https://crests.football-data.org/102.png",
+            "position": 9,
+            "points": 23,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "D",
+              "W",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558453",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-10T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 108,
+            "name": "FC Internazionale Milano",
+            "short_name": "Inter",
+            "crest": "https://crests.football-data.org/108.png",
+            "position": 2,
+            "points": 37,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "D",
+              "D",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 109,
+            "name": "Juventus FC",
+            "short_name": "Juventus",
+            "crest": "https://crests.football-data.org/109.png",
+            "position": 6,
+            "points": 27,
+            "played": 16,
+            "form": [
+              "W",
+              "L",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558456",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-11T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 104,
+            "name": "Cagliari Calcio",
+            "short_name": "Cagliari",
+            "crest": "https://crests.football-data.org/104.png",
+            "position": 13,
+            "points": 17,
+            "played": 16,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "D",
+              "L"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 471,
+            "name": "US Sassuolo Calcio",
+            "short_name": "Sassuolo",
+            "crest": "https://crests.football-data.org/471.png",
+            "position": 15,
+            "points": 15,
+            "played": 16,
+            "form": [
+              "L",
+              "D",
+              "L",
+              "W",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-558450",
+          "league": "Serie A",
+          "utc_kickoff": "2027-01-11T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 19,
+          "venue": null,
+          "home": {
+            "id": 115,
+            "name": "Udinese Calcio",
+            "short_name": "Udinese",
+            "crest": "https://crests.football-data.org/115.png",
+            "position": 18,
+            "points": 12,
+            "played": 16,
+            "form": [
+              "D",
+              "W",
+              "L",
+              "L",
+              "W"
+            ],
+            "table_size": 20
+          },
+          "away": {
+            "id": 113,
+            "name": "SSC Napoli",
+            "short_name": "Napoli",
+            "crest": "https://crests.football-data.org/113.png",
+            "position": 10,
+            "points": 21,
+            "played": 16,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "D",
+              "D"
+            ],
+            "table_size": 20
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-27T19:52:08.355360+00:00",
+      "window_days": 14,
+      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -3003,7 +5506,13 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 6,
+            "away_wins": 2,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -3047,7 +5556,13 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 9,
+            "verified_scores": true,
+            "home_wins": 8,
+            "away_wins": 0,
+            "draws": 1
+          },
           "source": "football-data.org"
         },
         {
@@ -3313,9 +5828,54 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-565903",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-10T16:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 7,
+            "name": "Hamburger SV",
+            "short_name": "HSV",
+            "crest": "https://crests.football-data.org/7.png",
+            "position": 14,
+            "points": 17,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 3,
+            "name": "Bayer 04 Leverkusen",
+            "short_name": "Leverkusen",
+            "crest": "https://crests.football-data.org/3.png",
+            "position": 1,
+            "points": 31,
+            "played": 14,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-27T19:52:08.355360+00:00",
+      "window_days": 14,
+      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -3612,7 +6172,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "position": 13,
           "points": 15,
           "form": [
@@ -3796,7 +6356,13 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 4,
+            "away_wins": 5,
+            "draws": 1
+          },
           "source": "football-data.org"
         },
         {
@@ -3840,7 +6406,13 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 4,
+            "verified_scores": true,
+            "home_wins": 0,
+            "away_wins": 2,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -4106,9 +6678,54 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-559585",
+          "league": "Ligue 1",
+          "utc_kickoff": "2027-01-03T19:45:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 15,
+          "venue": null,
+          "home": {
+            "id": 546,
+            "name": "Racing Club de Lens",
+            "short_name": "RC Lens",
+            "crest": "https://crests.football-data.org/546.png",
+            "position": 10,
+            "points": 20,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 524,
+            "name": "Paris Saint-Germain FC",
+            "short_name": "PSG",
+            "crest": "https://crests.football-data.org/524.png",
+            "position": 1,
+            "points": 35,
+            "played": 14,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
-      "source_updated_at": "2026-12-27T19:52:08.355360+00:00",
+      "window_days": 14,
+      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
       "source_status": "fresh"
     }
   }
