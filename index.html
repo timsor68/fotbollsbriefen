@@ -402,7 +402,9 @@ function cardHTML(x,q){
  const targetUrl=storyUrl(source?.url);
  const title=highlight(x.title,q);
  const lang=storyLang(x,source);
- const summary=localSummary(x.summary,source,targetUrl);
+ const clean=t=>String(t||"").replace(/\s+/g," ").trim().toLowerCase();
+ const repeated=[x.title,x.title+" "+source?.name].some(t=>clean(t)===clean(x.summary));
+ const summary=repeated?{text:""}:localSummary(x.summary,source,targetUrl);
  const headline=targetUrl?`<a href="${esc(targetUrl)}" target="_blank" rel="noopener">${title}</a>`:title;
  const shownStatus=x.status==="Confirmed"?"Reported":x.status;
  const related=(x.confirmed_by||[]).filter(s=>storyUrl(s.url));
@@ -480,6 +482,7 @@ function renderDaily(){
  } else {
   match.textContent=matchState==="loading"?"Hämtar dagens matchprogram…":matchState==="ready"?"Inga matcher för i dag i briefens matchflöde.":"Inget aktuellt matchprogram tillgängligt.";
  }
+ if(matchesData&&limitedSchedule()) match.append(" Matchprogrammet kan vara ofullständigt.");
  const recent=(data.items||[]).filter(s=>Number.isFinite(Date.parse(s.published_at))&&dailyDay.format(new Date(s.published_at))===today&&storyUrl((s.main_source??s.sources?.[0])?.url))
   .sort((a,b)=>Date.parse(b.published_at)-Date.parse(a.published_at)).slice(0,3);
  document.getElementById("dailyNews").innerHTML=recent.length?"<strong>Senaste nytt i dag</strong><br>"+recent.map(s=>'<a href="'+esc(storyUrl((s.main_source??s.sources?.[0])?.url))+'">'+esc(s.title)+'</a>').join("<br>"):"";
@@ -523,7 +526,7 @@ function renderMyClub(){
  const next=(chosen.b.matches||[]).filter(m=>m.kickoff_confirmed&&Date.parse(m.utc_kickoff)>Date.now()&&[m.home?.id,m.away?.id].some(id=>String(id)===chosen.id)).sort((a,b)=>Date.parse(a.utc_kickoff)-Date.parse(b.utc_kickoff))[0];
  const stale=matchState==="saved"||matchState==="saved-error"||leagueSnapshotIsOld(chosen.b);
  const date=chosen.b.source_updated_at||matchesData.updated_at;
- let html=next?'<p><strong>Nästa match i flödet</strong><br>'+esc(next.home.name+" – "+next.away.name+" · "+formatMatchStamp(next.utc_kickoff)+" svensk tid")+'</p>':'<p>Ingen kommande match med bekräftad tid i flödet.</p>';
+ let html=next?'<p><strong>Nästa match i flödet</strong><br>'+esc(next.home.name+" – "+next.away.name+" · "+formatMatchStamp(next.utc_kickoff)+" svensk tid")+'</p>':'<p>Ingen bekräftad tid i urvalet. Kontrollera även klubbens spelschema.</p>';
  if(stale&&Number.isFinite(Date.parse(date))) html+='<p>Visar sparade matchuppgifter från '+esc(formatMatchStamp(date))+'.</p>';
  const stories=myClubStories(chosen.t,data.items||[]);
  html+=stories.length?'<p><strong>'+(newsState==="saved"?"Om laget i det sparade nyhetsflödet":"Om laget i nyhetsflödet")+'</strong><br>'+stories.map(x=>{const src=x.main_source??x.sources?.[0];return '<a lang="'+esc(storyLang(x,src))+'" href="'+esc(storyUrl(src.url))+'">'+esc(x.title)+'</a>';}).join("<br>")+'</p>':(newsState==="loading"?"<p>Hämtar nyheter…</p>":newsState==="error"?"<p>Nyhetsflödet är inte tillgängligt just nu.</p>":"<p>Inga matchande rubriker i nyhetsflödet.</p>");
@@ -656,8 +659,8 @@ function matchCardHTML(m){
    ? kickoff.toLocaleDateString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short"})+" · tid ej fastställd"
    : kickoff.toLocaleString("sv-SE",{timeZone:"Europe/Stockholm",weekday:"short",day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"});
  const h=m.h2h;
- const headToHead=h&&Number.isInteger(h.matches)&&h.matches>0&&h.home_wins+h.away_wins>0
-   ? `<div class="match-extra-stats">Inbördes möten i källan: ${h.matches}.</div>`:"";
+ const headToHead=h?.verified_scores===true&&Number.isInteger(h.matches)&&h.matches>0&&h.home_wins+h.away_wins+h.draws===h.matches
+   ? `<div class="match-extra-stats">${h.matches} inbördes möten · ${esc(m.home.name)} ${h.home_wins} segrar · ${h.draws} oavgjorda · ${esc(m.away.name)} ${h.away_wins} segrar</div>`:"";
  return `<div class="match-kickoff">
    <span>${esc(kickoffStr)}${m.venue?` · ${esc(m.venue)}`:''}</span>
  </div>
@@ -885,12 +888,16 @@ function syncRefreshControl(){
  refresh.disabled=loading;
  refresh.textContent=loading?"↻ Uppdaterar…":"↻ Uppdatera";
 }
+function limitedSchedule(){
+ const leagues=Object.values(matchesData?.leagues||{});
+ return leagues.length<5||leagues.some(l=>!l.window_days||leagueSnapshotIsOld(l));
+}
 function reportMatchState(){
  renderDaily();
  renderMyClub();
  syncRefreshControl();
  const message={loading:"Hämtar matcher och tabeller…",ready:"Matcher och tabeller hämtade.",saved:"Visar senast sparade uppgifter.","saved-error":"Kunde inte uppdatera. Visar tidigare hämtade uppgifter.",error:"Kunde inte hämta matcher och tabeller."}[matchState];
- for(const id of ["matchesMessage","statsMessage"])document.getElementById(id).textContent=message;
+ for(const id of ["matchesMessage","statsMessage"])document.getElementById(id).textContent=message+(id==="matchesMessage"&&matchesData&&limitedSchedule()?" Matchprogrammet kan vara ofullständigt.":"");
 }
 async function loadMatches(){
  try {
