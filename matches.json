@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T01:19:28.557888+00:00",
+  "updated_at": "2026-12-28T11:48:55.363805+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -13,9 +13,9 @@
           "form": [
             "D",
             "D",
-            "D",
             "W",
-            "W"
+            "W",
+            "D"
           ],
           "played": 17,
           "won": 11,
@@ -179,11 +179,11 @@
           "position": 8,
           "points": 26,
           "form": [
-            "L",
             "W",
             "W",
             "D",
-            "L"
+            "L",
+            "W"
           ],
           "played": 17,
           "won": 8,
@@ -299,11 +299,11 @@
           "position": 13,
           "points": 18,
           "form": [
+            "D",
+            "D",
+            "D",
             "W",
-            "D",
-            "D",
-            "D",
-            "W"
+            "L"
           ],
           "played": 17,
           "won": 4,
@@ -371,11 +371,11 @@
           "position": 16,
           "points": 16,
           "form": [
-            "L",
             "W",
             "L",
             "L",
-            "D"
+            "D",
+            "L"
           ],
           "played": 17,
           "won": 5,
@@ -396,10 +396,10 @@
           "points": 14,
           "form": [
             "L",
-            "L",
             "W",
             "L",
-            "L"
+            "L",
+            "W"
           ],
           "played": 17,
           "won": 3,
@@ -444,9 +444,9 @@
           "points": 13,
           "form": [
             "L",
-            "L",
             "D",
             "W",
+            "D",
             "D"
           ],
           "played": 17,
@@ -665,9 +665,9 @@
             "form": [
               "D",
               "D",
-              "D",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -690,11 +690,11 @@
             "points": 16,
             "played": 17,
             "form": [
-              "L",
               "W",
               "L",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -751,11 +751,11 @@
             "points": 18,
             "played": 17,
             "form": [
+              "D",
+              "D",
+              "D",
               "W",
-              "D",
-              "D",
-              "D",
-              "W"
+              "L"
             ],
             "table_size": 20
           },
@@ -779,10 +779,10 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -823,9 +823,9 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "W",
+              "D",
               "D"
             ],
             "table_size": 20
@@ -927,11 +927,11 @@
             "points": 26,
             "played": 17,
             "form": [
-              "L",
               "W",
               "W",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1016,10 +1016,10 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1060,9 +1060,9 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "W",
+              "D",
               "D"
             ],
             "table_size": 20
@@ -1088,9 +1088,9 @@
             "form": [
               "D",
               "D",
-              "D",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1191,11 +1191,11 @@
             "points": 16,
             "played": 17,
             "form": [
-              "L",
               "W",
               "L",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -1218,11 +1218,11 @@
             "points": 18,
             "played": 17,
             "form": [
+              "D",
+              "D",
+              "D",
               "W",
-              "D",
-              "D",
-              "D",
-              "W"
+              "L"
             ],
             "table_size": 20
           },
@@ -1306,11 +1306,11 @@
             "points": 26,
             "played": 17,
             "form": [
-              "L",
               "W",
               "W",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1396,9 +1396,9 @@
             "form": [
               "D",
               "D",
-              "D",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1482,11 +1482,11 @@
             "points": 18,
             "played": 17,
             "form": [
+              "D",
+              "D",
+              "D",
               "W",
-              "D",
-              "D",
-              "D",
-              "W"
+              "L"
             ],
             "table_size": 20
           },
@@ -1659,9 +1659,9 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "W",
+              "D",
               "D"
             ],
             "table_size": 20
@@ -1675,11 +1675,11 @@
             "points": 26,
             "played": 17,
             "form": [
-              "L",
               "W",
               "W",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1719,11 +1719,11 @@
             "points": 16,
             "played": 17,
             "form": [
-              "L",
               "W",
               "L",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -1791,10 +1791,10 @@
             "played": 17,
             "form": [
               "L",
-              "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1820,7 +1820,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
+      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -2400,13 +2400,7 @@
             ],
             "table_size": 20
           },
-          "h2h": {
-            "matches": 7,
-            "verified_scores": true,
-            "home_wins": 1,
-            "away_wins": 4,
-            "draws": 2
-          },
+          "h2h": null,
           "source": "football-data.org"
         },
         {
@@ -3203,7 +3197,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
+      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -5025,7 +5019,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
+      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -5876,7 +5870,7 @@
       ],
       "window_days": 14,
       "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
-      "source_status": "fresh"
+      "source_status": "saved"
     },
     "Ligue 1": {
       "competition_code": "FL1",
@@ -6172,7 +6166,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "position": 13,
           "points": 15,
           "form": [
@@ -6725,7 +6719,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
+      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
       "source_status": "fresh"
     }
   }
