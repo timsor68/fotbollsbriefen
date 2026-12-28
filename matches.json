@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:48:55.363805+00:00",
+  "updated_at": "2026-12-28T22:38:45.398120+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -1820,7 +1820,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
+      "source_updated_at": "2026-12-28T22:38:45.398120+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -2400,7 +2400,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 7,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 4,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -3197,7 +3203,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
+      "source_updated_at": "2026-12-28T22:38:45.398120+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -5019,7 +5025,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
+      "source_updated_at": "2026-12-28T22:38:45.398120+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -5869,8 +5875,8 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T01:19:28.557888+00:00",
-      "source_status": "saved"
+      "source_updated_at": "2026-12-28T22:38:45.398120+00:00",
+      "source_status": "fresh"
     },
     "Ligue 1": {
       "competition_code": "FL1",
@@ -6719,7 +6725,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-28T11:48:55.363805+00:00",
+      "source_updated_at": "2026-12-28T22:38:45.398120+00:00",
       "source_status": "fresh"
     }
   }
