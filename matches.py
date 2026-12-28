@@ -47,7 +47,6 @@ LEAGUES: list[tuple[str, str]] = [
 # ofta hela ligor under perioder mellan spelomgångar/landslagsuppehåll,
 # särskilt tidigt på säsongen innan alla ligor kommit igång.
 DAYS_AHEAD = 14
-MAX_MATCHES_PER_LEAGUE = 8
 H2H_LOOKUP_LIMIT = 2     # bara de N närmaste matcherna per liga får inbördes-möten (rate limit-hänsyn)
 FOOTBALL_DATA_MIN_INTERVAL = 6.2  # sekunder mellan anrop, håller oss under 10/min med marginal
 
@@ -243,30 +242,47 @@ def get_league_fixtures(competition_code: str) -> tuple[list[dict[str, Any]], di
         form.setdefault(away, []).append("W" if y > x else "L" if y < x else "D")
 
     upcoming.sort(key=lambda item: item[0])
-    return ([fixture for _, fixture in upcoming[:MAX_MATCHES_PER_LEAGUE]],
+    return ([fixture for _, fixture in upcoming],
             {team: results[-5:] for team, results in form.items()})
 
 
-def get_head_to_head(match_id: int) -> dict[str, Any] | None:
+def get_head_to_head(match_id: int, home_id: int, away_id: int) -> dict[str, Any] | None:
     try:
         payload = fetch_football_data(f"/matches/{match_id}/head2head?limit=10")
     except Exception:
         return None
-    aggregates = payload.get("aggregates") if isinstance(payload, dict) else None
-    if not isinstance(aggregates, dict):
+    rows = payload.get("matches") if isinstance(payload, dict) else None
+    if not isinstance(rows, list) or home_id == away_id:
         return None
-    home, away = aggregates.get("homeTeam"), aggregates.get("awayTeam")
-    total = aggregates.get("numberOfMatches")
-    if not isinstance(home, dict) or not isinstance(away, dict) or not isinstance(total, int) or total < 1:
+    if not all(type(i) is int and i > 0 for i in (match_id, home_id, away_id)):
         return None
-    home_wins, away_wins = home.get("wins"), away.get("wins")
-    if not all(isinstance(value, int) and 0 <= value <= total for value in (home_wins, away_wins)):
+    now = dt.datetime.now(dt.timezone.utc)
+    results = {}
+    for row in rows:
+        if not isinstance(row, dict) or row.get("status") != "FINISHED":
+            continue
+        mid = row.get("id")
+        when = match_time(row.get("utcDate"))
+        h = nested_dict(row, "homeTeam").get("id")
+        a = nested_dict(row, "awayTeam").get("id")
+        if not all(type(i) is int and i > 0 for i in (mid, h, a)):
+            continue
+        if mid == match_id or not when or when >= now or {h, a} != {home_id, away_id}:
+            continue
+        score = nested_dict(nested_dict(row, "score"), "fullTime")
+        x, y = score.get("home"), score.get("away")
+        if not all(type(i) is int and i >= 0 for i in (x, y)):
+            continue
+        pair = (x, y) if h == home_id else (y, x)
+        if mid in results and results[mid] != pair:
+            return None
+        results[mid] = pair
+    if not results:
         return None
-    if home_wins + away_wins > total:
-        return None
-    return {"matches": total, "home_wins": home_wins, "away_wins": away_wins,
-            "draws": total - home_wins - away_wins}
-
+    return {"matches": len(results), "verified_scores": True,
+            "home_wins": sum(x > y for x, y in results.values()),
+            "away_wins": sum(x < y for x, y in results.values()),
+            "draws": sum(x == y for x, y in results.values())}
 
 
 def team_snapshot(team: dict[str, Any], standings: dict[int, dict[str, Any]]) -> dict[str, Any]:
@@ -365,7 +381,7 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
         home = team_snapshot(home_team, standings)
         away = team_snapshot(away_team, standings)
 
-        h2h = get_head_to_head(raw["id"]) if index < H2H_LOOKUP_LIMIT and raw.get("id") else None
+        h2h = get_head_to_head(raw["id"], home["id"], away["id"]) if index < H2H_LOOKUP_LIMIT and raw.get("id") else None
         output_matches.append({
             "id": f"fd-{raw.get('id')}",
             "league": display_name,
@@ -379,7 +395,7 @@ def build_league(display_name: str, code: str) -> dict[str, Any] | None:
             "source": "football-data.org",
         })
 
-    return {"competition_code": code, "table": build_table(standings), "matches": output_matches}
+    return {"competition_code": code, "table": build_table(standings), "matches": output_matches, "window_days": DAYS_AHEAD}
 
 
 def main() -> int:
