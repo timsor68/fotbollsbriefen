@@ -589,7 +589,7 @@ function render(){
  document.getElementById("count").textContent=data.updated_at?`· ${items.length} ${items.length===1?"artikel":"artiklar"}`:"";
  const empty=document.getElementById("empty");
  if(!data.updated_at){empty.style.display="none";return;}
- empty.textContent=q?"Inga artiklar matchar sökningen.":active==="Skador"?"Inga verifierade skadeartiklar i den aktuella nyhetsfilen.":active==="Experter"?"Inga artiklar med verifierad expertbyline i den aktuella nyhetsfilen.":"Inga artiklar i den här kategorin just nu.";
+ empty.textContent=q?"Inga artiklar matchar sökningen.":active==="Skador"?"Inga skadeartiklar i nyhetsflödet just nu.":active==="Experter"?"Inga artiklar av namngivna experter i nyhetsflödet just nu.":"Inga artiklar i den här kategorin just nu.";
  empty.style.display=items.length||hasProviderReport?"none":"block";
 }
 
