@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T17:23:14.119203+00:00",
+  "updated_at": "2026-12-29T23:45:19.616406+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -33,17 +33,17 @@
           "team_name": "Manchester City FC",
           "crest": "https://crests.football-data.org/65.png",
           "position": 2,
-          "points": 34,
+          "points": 35,
           "form": [
-            "W",
             "D",
             "D",
             "W",
-            "W"
+            "W",
+            "D"
           ],
-          "played": 17,
+          "played": 18,
           "won": 10,
-          "draw": 4,
+          "draw": 5,
           "lost": 3,
           "goals_for": 34,
           "goals_against": 22,
@@ -57,21 +57,45 @@
           "team_name": "Brighton & Hove Albion FC",
           "crest": "https://crests.football-data.org/397.png",
           "position": 3,
-          "points": 33,
+          "points": 34,
           "form": [
             "D",
+            "W",
+            "W",
+            "W",
+            "D"
+          ],
+          "played": 18,
+          "won": 10,
+          "draw": 4,
+          "lost": 4,
+          "goals_for": 37,
+          "goals_against": 12,
+          "goal_difference": 25,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
+          "team_id": 341,
+          "team_name": "Leeds United FC",
+          "crest": "https://crests.football-data.org/341.png",
+          "position": 4,
+          "points": 30,
+          "form": [
+            "W",
             "D",
             "W",
-            "W",
+            "L",
             "W"
           ],
-          "played": 17,
-          "won": 10,
-          "draw": 3,
+          "played": 18,
+          "won": 8,
+          "draw": 6,
           "lost": 4,
-          "goals_for": 36,
-          "goals_against": 11,
-          "goal_difference": 25,
+          "goals_for": 27,
+          "goals_against": 14,
+          "goal_difference": 13,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -80,7 +104,7 @@
           "team_id": 64,
           "team_name": "Liverpool FC",
           "crest": "https://crests.football-data.org/64.png",
-          "position": 4,
+          "position": 5,
           "points": 30,
           "form": [
             "W",
@@ -104,7 +128,7 @@
           "team_id": 58,
           "team_name": "Aston Villa FC",
           "crest": "https://crests.football-data.org/58.png",
-          "position": 5,
+          "position": 6,
           "points": 28,
           "form": [
             "W",
@@ -119,30 +143,6 @@
           "lost": 3,
           "goals_for": 31,
           "goals_against": 23,
-          "goal_difference": 8,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 341,
-          "team_name": "Leeds United FC",
-          "crest": "https://crests.football-data.org/341.png",
-          "position": 6,
-          "points": 27,
-          "form": [
-            "L",
-            "W",
-            "D",
-            "W",
-            "L"
-          ],
-          "played": 17,
-          "won": 7,
-          "draw": 6,
-          "lost": 4,
-          "goals_for": 22,
-          "goals_against": 14,
           "goal_difference": 8,
           "total_teams": 20,
           "home": null,
@@ -197,34 +197,10 @@
           "away": null
         },
         {
-          "team_id": 322,
-          "team_name": "Hull City AFC",
-          "crest": "https://crests.football-data.org/322.png",
-          "position": 9,
-          "points": 25,
-          "form": [
-            "D",
-            "W",
-            "W",
-            "L",
-            "D"
-          ],
-          "played": 17,
-          "won": 6,
-          "draw": 7,
-          "lost": 4,
-          "goals_for": 23,
-          "goals_against": 17,
-          "goal_difference": 6,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 67,
           "team_name": "Newcastle United FC",
           "crest": "https://crests.football-data.org/67.png",
-          "position": 10,
+          "position": 9,
           "points": 25,
           "form": [
             "W",
@@ -245,24 +221,48 @@
           "away": null
         },
         {
+          "team_id": 322,
+          "team_name": "Hull City AFC",
+          "crest": "https://crests.football-data.org/322.png",
+          "position": 10,
+          "points": 25,
+          "form": [
+            "W",
+            "W",
+            "L",
+            "D",
+            "L"
+          ],
+          "played": 18,
+          "won": 6,
+          "draw": 7,
+          "lost": 5,
+          "goals_for": 23,
+          "goals_against": 22,
+          "goal_difference": 1,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 73,
           "team_name": "Tottenham Hotspur FC",
           "crest": "https://crests.football-data.org/73.png",
           "position": 11,
-          "points": 23,
+          "points": 24,
           "form": [
             "D",
-            "D",
             "L",
             "L",
-            "W"
+            "W",
+            "D"
           ],
-          "played": 17,
+          "played": 18,
           "won": 6,
-          "draw": 5,
+          "draw": 6,
           "lost": 6,
-          "goals_for": 18,
-          "goals_against": 17,
+          "goals_for": 19,
+          "goals_against": 18,
           "goal_difference": 1,
           "total_teams": 20,
           "home": null,
@@ -293,10 +293,34 @@
           "away": null
         },
         {
+          "team_id": 62,
+          "team_name": "Everton FC",
+          "crest": "https://crests.football-data.org/62.png",
+          "position": 13,
+          "points": 19,
+          "form": [
+            "D",
+            "L",
+            "L",
+            "L",
+            "D"
+          ],
+          "played": 18,
+          "won": 4,
+          "draw": 7,
+          "lost": 7,
+          "goals_for": 18,
+          "goals_against": 25,
+          "goal_difference": -7,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 351,
           "team_name": "Nottingham Forest FC",
           "crest": "https://crests.football-data.org/351.png",
-          "position": 13,
+          "position": 14,
           "points": 18,
           "form": [
             "D",
@@ -312,30 +336,6 @@
           "goals_for": 17,
           "goals_against": 23,
           "goal_difference": -6,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 62,
-          "team_name": "Everton FC",
-          "crest": "https://crests.football-data.org/62.png",
-          "position": 14,
-          "points": 18,
-          "form": [
-            "L",
-            "D",
-            "L",
-            "L",
-            "L"
-          ],
-          "played": 17,
-          "won": 4,
-          "draw": 6,
-          "lost": 7,
-          "goals_for": 18,
-          "goals_against": 25,
-          "goal_difference": -7,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -487,150 +487,6 @@
       ],
       "matches": [
         {
-          "id": "fd-560716",
-          "league": "Premier League",
-          "utc_kickoff": "2026-12-29T19:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 18,
-          "venue": null,
-          "home": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "short_name": "Hull City",
-            "crest": "https://crests.football-data.org/322.png",
-            "position": 9,
-            "points": 25,
-            "played": 17,
-            "form": [
-              "D",
-              "W",
-              "W",
-              "L",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "short_name": "Leeds United",
-            "crest": "https://crests.football-data.org/341.png",
-            "position": 6,
-            "points": 27,
-            "played": 17,
-            "form": [
-              "L",
-              "W",
-              "D",
-              "W",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 5,
-            "verified_scores": true,
-            "home_wins": 0,
-            "away_wins": 3,
-            "draws": 2
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560719",
-          "league": "Premier League",
-          "utc_kickoff": "2026-12-29T19:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 18,
-          "venue": null,
-          "home": {
-            "id": 73,
-            "name": "Tottenham Hotspur FC",
-            "short_name": "Tottenham",
-            "crest": "https://crests.football-data.org/73.png",
-            "position": 11,
-            "points": 23,
-            "played": 17,
-            "form": [
-              "D",
-              "D",
-              "L",
-              "L",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC",
-            "short_name": "Brighton Hove",
-            "crest": "https://crests.football-data.org/397.png",
-            "position": 3,
-            "points": 33,
-            "played": 17,
-            "form": [
-              "D",
-              "D",
-              "W",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "verified_scores": true,
-            "home_wins": 4,
-            "away_wins": 4,
-            "draws": 2
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560720",
-          "league": "Premier League",
-          "utc_kickoff": "2026-12-29T20:15:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 18,
-          "venue": null,
-          "home": {
-            "id": 62,
-            "name": "Everton FC",
-            "short_name": "Everton",
-            "crest": "https://crests.football-data.org/62.png",
-            "position": 14,
-            "points": 18,
-            "played": 17,
-            "form": [
-              "L",
-              "D",
-              "L",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 65,
-            "name": "Manchester City FC",
-            "short_name": "Man City",
-            "crest": "https://crests.football-data.org/65.png",
-            "position": 2,
-            "points": 34,
-            "played": 17,
-            "form": [
-              "W",
-              "D",
-              "D",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-560712",
           "league": "Premier League",
           "utc_kickoff": "2026-12-30T19:30:00Z",
@@ -671,7 +527,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 6,
+            "draws": 3
+          },
           "source": "football-data.org"
         },
         {
@@ -715,7 +577,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 2,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 1,
+            "draws": 0
+          },
           "source": "football-data.org"
         },
         {
@@ -730,7 +598,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 10,
+            "position": 9,
             "points": 25,
             "played": 17,
             "form": [
@@ -747,7 +615,7 @@
             "name": "Nottingham Forest FC",
             "short_name": "Nottingham",
             "crest": "https://crests.football-data.org/351.png",
-            "position": 13,
+            "position": 14,
             "points": 18,
             "played": 17,
             "form": [
@@ -862,7 +730,7 @@
             "name": "Aston Villa FC",
             "short_name": "Aston Villa",
             "crest": "https://crests.football-data.org/58.png",
-            "position": 5,
+            "position": 6,
             "points": 28,
             "played": 17,
             "form": [
@@ -879,7 +747,7 @@
             "name": "Liverpool FC",
             "short_name": "Liverpool",
             "crest": "https://crests.football-data.org/64.png",
-            "position": 4,
+            "position": 5,
             "points": 30,
             "played": 17,
             "form": [
@@ -950,15 +818,15 @@
             "name": "Leeds United FC",
             "short_name": "Leeds United",
             "crest": "https://crests.football-data.org/341.png",
-            "position": 6,
-            "points": 27,
-            "played": 17,
+            "position": 4,
+            "points": 30,
+            "played": 18,
             "form": [
-              "L",
               "W",
               "D",
               "W",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -967,15 +835,15 @@
             "name": "Everton FC",
             "short_name": "Everton",
             "crest": "https://crests.football-data.org/62.png",
-            "position": 14,
-            "points": 18,
-            "played": 17,
+            "position": 13,
+            "points": 19,
+            "played": 18,
             "form": [
-              "L",
               "D",
               "L",
               "L",
-              "L"
+              "L",
+              "D"
             ],
             "table_size": 20
           },
@@ -995,14 +863,14 @@
             "short_name": "Brighton Hove",
             "crest": "https://crests.football-data.org/397.png",
             "position": 3,
-            "points": 33,
-            "played": 17,
+            "points": 34,
+            "played": 18,
             "form": [
               "D",
-              "D",
               "W",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1143,15 +1011,15 @@
             "name": "Hull City AFC",
             "short_name": "Hull City",
             "crest": "https://crests.football-data.org/322.png",
-            "position": 9,
+            "position": 10,
             "points": 25,
-            "played": 17,
+            "played": 18,
             "form": [
-              "D",
               "W",
               "W",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -1170,7 +1038,7 @@
             "name": "Liverpool FC",
             "short_name": "Liverpool",
             "crest": "https://crests.football-data.org/64.png",
-            "position": 4,
+            "position": 5,
             "points": 30,
             "played": 17,
             "form": [
@@ -1214,7 +1082,7 @@
             "name": "Nottingham Forest FC",
             "short_name": "Nottingham",
             "crest": "https://crests.football-data.org/351.png",
-            "position": 13,
+            "position": 14,
             "points": 18,
             "played": 17,
             "form": [
@@ -1275,7 +1143,7 @@
             "name": "Aston Villa FC",
             "short_name": "Aston Villa",
             "crest": "https://crests.football-data.org/58.png",
-            "position": 5,
+            "position": 6,
             "points": 28,
             "played": 17,
             "form": [
@@ -1319,7 +1187,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 10,
+            "position": 9,
             "points": 25,
             "played": 17,
             "form": [
@@ -1347,14 +1215,14 @@
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
             "position": 2,
-            "points": 34,
-            "played": 17,
+            "points": 35,
+            "played": 18,
             "form": [
-              "W",
               "D",
               "D",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1364,14 +1232,14 @@
             "short_name": "Tottenham",
             "crest": "https://crests.football-data.org/73.png",
             "position": 11,
-            "points": 23,
-            "played": 17,
+            "points": 24,
+            "played": 18,
             "form": [
               "D",
-              "D",
               "L",
               "L",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1435,14 +1303,14 @@
             "short_name": "Brighton Hove",
             "crest": "https://crests.football-data.org/397.png",
             "position": 3,
-            "points": 33,
-            "played": 17,
+            "points": 34,
+            "played": 18,
             "form": [
               "D",
-              "D",
               "W",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1478,7 +1346,7 @@
             "name": "Nottingham Forest FC",
             "short_name": "Nottingham",
             "crest": "https://crests.football-data.org/351.png",
-            "position": 13,
+            "position": 14,
             "points": 18,
             "played": 17,
             "form": [
@@ -1495,15 +1363,15 @@
             "name": "Hull City AFC",
             "short_name": "Hull City",
             "crest": "https://crests.football-data.org/322.png",
-            "position": 9,
+            "position": 10,
             "points": 25,
-            "played": 17,
+            "played": 18,
             "form": [
-              "D",
               "W",
               "W",
               "L",
-              "D"
+              "D",
+              "L"
             ],
             "table_size": 20
           },
@@ -1522,15 +1390,15 @@
             "name": "Everton FC",
             "short_name": "Everton",
             "crest": "https://crests.football-data.org/62.png",
-            "position": 14,
-            "points": 18,
-            "played": 17,
+            "position": 13,
+            "points": 19,
+            "played": 18,
             "form": [
-              "L",
               "D",
               "L",
               "L",
-              "L"
+              "L",
+              "D"
             ],
             "table_size": 20
           },
@@ -1539,7 +1407,7 @@
             "name": "Aston Villa FC",
             "short_name": "Aston Villa",
             "crest": "https://crests.football-data.org/58.png",
-            "position": 5,
+            "position": 6,
             "points": 28,
             "played": 17,
             "form": [
@@ -1583,7 +1451,7 @@
             "name": "Liverpool FC",
             "short_name": "Liverpool",
             "crest": "https://crests.football-data.org/64.png",
-            "position": 4,
+            "position": 5,
             "points": 30,
             "played": 17,
             "form": [
@@ -1628,14 +1496,14 @@
             "short_name": "Tottenham",
             "crest": "https://crests.football-data.org/73.png",
             "position": 11,
-            "points": 23,
-            "played": 17,
+            "points": 24,
+            "played": 18,
             "form": [
               "D",
-              "D",
               "L",
               "L",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1742,15 +1610,15 @@
             "name": "Leeds United FC",
             "short_name": "Leeds United",
             "crest": "https://crests.football-data.org/341.png",
-            "position": 6,
-            "points": 27,
-            "played": 17,
+            "position": 4,
+            "points": 30,
+            "played": 18,
             "form": [
-              "L",
               "W",
               "D",
               "W",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -1760,14 +1628,14 @@
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
             "position": 2,
-            "points": 34,
-            "played": 17,
+            "points": 35,
+            "played": 18,
             "form": [
-              "W",
               "D",
               "D",
               "W",
-              "W"
+              "W",
+              "D"
             ],
             "table_size": 20
           },
@@ -1803,7 +1671,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 10,
+            "position": 9,
             "points": 25,
             "played": 17,
             "form": [
@@ -1820,7 +1688,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T17:23:14.119203+00:00",
+      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -3203,7 +3071,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T17:23:14.119203+00:00",
+      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -5025,7 +4893,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T17:23:14.119203+00:00",
+      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -6051,7 +5919,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T17:23:14.119203+00:00",
+      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -6348,7 +6216,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "position": 13,
           "points": 15,
           "form": [
@@ -6901,7 +6769,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T17:23:14.119203+00:00",
+      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
       "source_status": "fresh"
     }
   }
