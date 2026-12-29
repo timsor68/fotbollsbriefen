@@ -1,42 +1,223 @@
 {
-  "updated_at": "2026-12-29T11:00:03.817866+00:00",
+  "updated_at": "2026-12-29T18:50:48.757026+00:00",
   "source_health": {
-    "failed": 3,
+    "failed": 2,
     "total": 14
   },
   "items": [
     {
-      "published_at": "2026-12-29T10:23:00+00:00",
-      "updated_at": "2026-12-29T10:23:00+00:00",
-      "title": "Everton latest: LaLiga striker added to shortlist for January",
-      "summary": "Everton transfers, latest news, rumours and gossip: Live updates, goals and highlights",
+      "published_at": "2026-12-29T18:42:00+00:00",
+      "updated_at": "2026-12-29T18:42:00+00:00",
+      "title": "Man Utd latest: Juve defender on January transfer shortlist",
+      "summary": "Man Utd transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
       "category": [
-        "Premier League"
+        "Transfer"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "everton",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-everton-club-blog_7326698.jpg?20260820165259&outputformat=webp",
+      "club": "manchester-united",
+      "image": "https://e0.365dm.com/26/11/1600x900/skysports-premier-league-manchester-united_7403807.jpg?20261111114625&outputformat=webp",
       "sources": [
         {
           "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+          "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13279303/everton-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+        "url": "https://www.skysports.com/football/live-blog/11095/13025492/man-utd-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
       },
       "confirmed_by": [],
-      "id": "everton-latest-laliga-striker-added-to-shortlist-for-january"
+      "id": "man-utd-latest-juve-defender-on-january-transfer-shortlist"
     },
     {
-      "published_at": "2026-12-29T10:12:20+00:00",
-      "updated_at": "2026-12-29T10:12:20+00:00",
-      "title": "Report: Donnarumma ‘says yes’ to Inter but January deal remains unlikely",
-      "summary": "Tuesday’s reports claim that Gianluigi Donnarumma has ‘said yes’ to the idea of joining Inter",
+      "published_at": "2026-12-29T18:10:37+00:00",
+      "updated_at": "2026-12-29T18:10:37+00:00",
+      "title": "Report De Bruyne eager for Paris FC after PSV talks with Napoli stall",
+      "summary": "Paris FC have reportedly dived in for Napoli outcast Kevin De Bruyne, claim reports in",
+      "category": [
+        "Serie A",
+        "Ligue 1",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Kevin-De-Bruyne-bench.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/report-de-bruyne-eager-paris-fc-psv-napoli/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/report-de-bruyne-eager-paris-fc-psv-napoli/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "report-de-bruyne-eager-for-paris-fc-after-psv-talks-with-napoli-stall"
+    },
+    {
+      "published_at": "2026-12-29T17:56:32+00:00",
+      "updated_at": "2026-12-29T17:56:32+00:00",
+      "title": "SVENSKKOLLEN: Succé för förre Dif-löftet Isak Alemayehu",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWFmS2pPMlk1bjFscHZhX1FEM3RZTmdVZXJvNWZEeUV2X2RyT29qNjdIR3RaZXdWVks1eElnbmVta0Q3QllDX29FeFBVd1Z0UFhwU0RWbHJGUC1tZlZuZ1FEQ2ZNbHhEQW1rTzJ0MVhDcnNDRG9YZjR0TGJtRHhmT0x1Yzg3WnZYT3ByMDBOZWh5YUYwMklCZE5PX1VwY05abTdJX2o0RF9UTXc?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVWFmS2pPMlk1bjFscHZhX1FEM3RZTmdVZXJvNWZEeUV2X2RyT29qNjdIR3RaZXdWVks1eElnbmVta0Q3QllDX29FeFBVd1Z0UFhwU0RWbHJGUC1tZlZuZ1FEQ2ZNbHhEQW1rTzJ0MVhDcnNDRG9YZjR0TGJtRHhmT0x1Yzg3WnZYT3ByMDBOZWh5YUYwMklCZE5PX1VwY05abTdJX2o0RF9UTXc?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "svenskkollen-succ-f-r-f-rre-dif-l-ftet-isak-alemayehu"
+    },
+    {
+      "published_at": "2026-12-29T17:11:51+00:00",
+      "updated_at": "2026-12-29T17:11:51+00:00",
+      "title": "Paulos Abraham lämnar Hammarby – klar för Frosinone",
+      "summary": "Allsvenskans skyttekung är klar för Serie A-klubben Frosinone. – Jag vill tacka så mycket för tiden här, säger Abraham i ett pressmeddelande",
+      "category": [
+        "Sverige",
+        "Football"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.56/0.44/1e5a771582a1de48be085732524c62b95262ea2a5127c3ee25ac046df8199599",
+      "sources": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/paulos-abraham-lamnar-hammarby-klar-for-frosinone"
+        },
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/official-frosinone-buy-abraham-from-hammarby/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/paulos-abraham-lamnar-hammarby-klar-for-frosinone"
+      },
+      "confirmed_by": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/official-frosinone-buy-abraham-from-hammarby/"
+        }
+      ],
+      "id": "paulos-abraham-l-mnar-hammarby-klar-f-r-frosinone"
+    },
+    {
+      "published_at": "2026-12-29T17:06:39+00:00",
+      "updated_at": "2026-12-29T17:06:39+00:00",
+      "title": "Official: Fiorentina hire Antonello as new CEO from January 4",
+      "summary": "Fiorentina have officially appointed Alessandro Antonello as their new CEO, after his roles at Inter",
+      "category": [
+        "Serie A",
+        "Club management"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2025/01/aic-oscar-del-calcio-awards.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/official-fiorentina-hire-antonello-as-new-ceo/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/official-fiorentina-hire-antonello-as-new-ceo/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "official-fiorentina-hire-antonello-as-new-ceo-from-january-4"
+    },
+    {
+      "published_at": "2026-12-29T16:58:00+00:00",
+      "updated_at": "2026-12-29T16:58:00+00:00",
+      "title": "Coaches on the move: Titz heads to NEC, Rohr extends Benin deal, Regensburg hire Wildersinn",
+      "summary": "Christian Titz and Marco Wildersinn are announced as the next head coaches of NEC Nijmegen and Jahn Regensburg on Tuesday",
+      "category": [
+        "Transfer",
+        "Coach",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/23358.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/coaches-the-move-titz-heads-nec-rohr-extends-benin-deal-regensburg-hire-wildersinn?bn_feed_preview=1798563480.ae39677a3e24fe3587b7162b044f1ce72bf90c47833345c66ccc6db383fc2ab5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/coaches-the-move-titz-heads-nec-rohr-extends-benin-deal-regensburg-hire-wildersinn?bn_feed_preview=1798563480.ae39677a3e24fe3587b7162b044f1ce72bf90c47833345c66ccc6db383fc2ab5"
+      },
+      "byline": "Eskender Tamrat",
+      "confirmed_by": [],
+      "id": "coaches-on-the-move-titz-heads-to-nec-rohr-extends-benin-deal-regensburg-hire-wildersinn"
+    },
+    {
+      "published_at": "2026-12-29T16:51:13+00:00",
+      "updated_at": "2026-12-29T16:51:13+00:00",
+      "title": "Official Serie A Week 17 referees including Roma-Frosinone and Bologna-Juventus",
+      "summary": "Serie A returns on January 2 and the referees with their VAR officials have been",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/10/como-1907-v-as-roma-serie-a-2026-27-2.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/official-serie-a-week-17-referees-including/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/official-serie-a-week-17-referees-including/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "official-serie-a-week-17-referees-including-roma-frosinone-and-bologna-juventus"
+    },
+    {
+      "published_at": "2026-12-29T16:30:05+00:00",
+      "updated_at": "2026-12-29T16:30:05+00:00",
+      "title": "Oosterwolde back in Roma talks, Fenerbahce confirm imminent exit",
+      "summary": "Jayden Oosterwolde is back in talks for an exit from Fenerbahce, confirmed coach Emre Belozoglu,",
       "category": [
         "Serie A",
         "Transfer"
@@ -45,27 +226,112 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-city-v-hull-city-prem-1.jpg",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/08/Jayden-Oosterwolde.jpg",
       "sources": [
         {
           "name": "Football Italia",
-          "url": "https://football-italia.net/report-donnarumma-says-yes-to-inter/"
+          "url": "https://football-italia.net/oosterwolde-back-in-roma-talks-fenerbahce/"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Football Italia",
-        "url": "https://football-italia.net/report-donnarumma-says-yes-to-inter/"
+        "url": "https://football-italia.net/oosterwolde-back-in-roma-talks-fenerbahce/"
       },
-      "byline": "Peter Young",
+      "byline": "Susy Campanale",
       "confirmed_by": [],
-      "id": "report-donnarumma-says-yes-to-inter-but-january-deal-remains-unlikely"
+      "id": "oosterwolde-back-in-roma-talks-fenerbahce-confirm-imminent-exit"
     },
     {
-      "published_at": "2026-12-29T09:54:00+00:00",
-      "updated_at": "2026-12-29T09:54:00+00:00",
-      "title": "Uppgifter: Kannegaard väldigt nära Falkenbergs FF",
-      "summary": "FFF uppges vara på väg att värva försvarare. Enligt uppgifter är den danske mittbacken Mikkel Kannegaard detaljer från att skriva på för klubben",
+      "published_at": "2026-12-29T16:19:00+00:00",
+      "updated_at": "2026-12-29T16:19:00+00:00",
+      "title": "Slovenian international leaves 2. Bundesliga on initial loan deal to Red Star Belgrade",
+      "summary": "David Zec completed his move to Red Star Belgrade (FK Crvena zvezda) from Holstein Kiel",
+      "category": [
+        "Bundesliga",
+        "Transfer",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/23356.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/slovenian-international-leaves-2-bundesliga-initial-loan-deal-red-star-belgrade?bn_feed_preview=1798561140.466339e843176fcaf0cb05f42182db99e3a6f644358e533d188057b0bee11fe9"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/slovenian-international-leaves-2-bundesliga-initial-loan-deal-red-star-belgrade?bn_feed_preview=1798561140.466339e843176fcaf0cb05f42182db99e3a6f644358e533d188057b0bee11fe9"
+      },
+      "byline": "Eskender Tamrat",
+      "confirmed_by": [],
+      "id": "slovenian-international-leaves-2-bundesliga-on-initial-loan-deal-to-red-star-belgrade"
+    },
+    {
+      "id": "youtube-l4EUCGaIX-g",
+      "title": "STRATEGY CHANGE! SAMU PROPOSAL! UTD: NOT HIM! DREAM MATETA! LISANDRO-BARÇA, TOMORI, GARNA DEAL…",
+      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
+      "published_at": "2026-12-29T16:18:53+00:00",
+      "updated_at": "2026-12-29T16:18:53+00:00",
+      "category": [
+        "Experter"
+      ],
+      "status": "Originalkälla",
+      "content_format": "video",
+      "experts": [
+        "Fabrizio Romano"
+      ],
+      "main_source": {
+        "name": "Fabrizio Romano på YouTube",
+        "url": "https://www.youtube.com/watch?v=l4EUCGaIX-g"
+      },
+      "sources": [
+        {
+          "name": "Fabrizio Romano på YouTube",
+          "url": "https://www.youtube.com/watch?v=l4EUCGaIX-g"
+        }
+      ],
+      "confirmed_by": [],
+      "language": "en"
+    },
+    {
+      "published_at": "2026-12-29T15:57:19+00:00",
+      "updated_at": "2026-12-29T15:57:19+00:00",
+      "title": "Uppgifter: Everton redo med miljonbud på Fernandez",
+      "summary": "Uppgifter: Everton redo att värva Fernandez Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "everton",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3p1VmlvdHhlR0VqX1dBN3laZTZmU2hwdXVyRmZKcXFNVk9xWDUxN0JfSEYyQUF2Z0hWcm9WWWxSN1p2eEhCaTBFQTZnR0NaWjMtbDNMNHNKZklaalhrcFVkdVpYOHl6NDhzdnZ0aEdvVnhJbEZpd3MxMG9RWW8xUUhGcDJiYXdVMlBtamNtM1c0RDRuV1VESGFmTWZjclFqVk1B?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb3p1VmlvdHhlR0VqX1dBN3laZTZmU2hwdXVyRmZKcXFNVk9xWDUxN0JfSEYyQUF2Z0hWcm9WWWxSN1p2eEhCaTBFQTZnR0NaWjMtbDNMNHNKZklaalhrcFVkdVpYOHl6NDhzdnZ0aEdvVnhJbEZpd3MxMG9RWW8xUUhGcDJiYXdVMlBtamNtM1c0RDRuV1VESGFmTWZjclFqVk1B?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-everton-redo-med-miljonbud-p-fernandez"
+    },
+    {
+      "published_at": "2026-12-29T15:51:00+00:00",
+      "updated_at": "2026-12-29T15:51:00+00:00",
+      "title": "Norsk media: Två Hammarby-bud på Alvheim",
+      "summary": "Norsk media: Två Hammarby-bud på Alvheim Fotbollskanalen",
       "category": [
         "Sverige"
       ],
@@ -73,27 +339,283 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/eRN0UyTSIWmY3wc10bOibtsqwXxJnXvAyVzXWL7p.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/uppgifter-kannegaard-valdigt-nara-falkenbergs-ff-704529"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGNQb2V1U2xJdGNnS200THhaYmVkLWh2LWFIbmxQOENVd1FQQW5LRGU5bjBzU19vSTk2UE5ReGNNdHV4bUc4b2xlbkxIX3hmV1FDcDlpb1E5NEFNQ3pwMDF6TUZ4UEROTlRVUFZpdXRidkVORTNtcGg4VVprZGVZdEpiVlBiVUpicDVnYkhrRGhfQlNBUWc?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/uppgifter-kannegaard-valdigt-nara-falkenbergs-ff-704529"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGNQb2V1U2xJdGNnS200THhaYmVkLWh2LWFIbmxQOENVd1FQQW5LRGU5bjBzU19vSTk2UE5ReGNNdHV4bUc4b2xlbkxIX3hmV1FDcDlpb1E5NEFNQ3pwMDF6TUZ4UEROTlRVUFZpdXRidkVORTNtcGg4VVprZGVZdEpiVlBiVUpicDVnYkhrRGhfQlNBUWc?oc=5"
       },
       "confirmed_by": [],
-      "id": "uppgifter-kannegaard-v-ldigt-n-ra-falkenbergs-ff"
+      "id": "norsk-media-tv-hammarby-bud-p-alvheim"
     },
     {
-      "published_at": "2026-12-29T09:18:19+00:00",
-      "updated_at": "2026-12-29T09:18:19+00:00",
-      "title": "Mixed reports as Juventus await official Yildiz offer from PSG",
-      "summary": "Tuesday’s updates claim that Juventus are expecting to receive an official offer from Paris Saint-Germain",
+      "published_at": "2026-12-29T14:59:33+00:00",
+      "updated_at": "2026-12-29T14:59:33+00:00",
+      "title": "André medical tests with Napoli scheduled for Dec 30",
+      "summary": "As expected, André is flying out today and will undergo his Napoli medical tomorrow following",
       "category": [
+        "Serie A",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/02/Andre-Corinthians.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/andre-medical-tests-with-napoli-scheduled/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/andre-medical-tests-with-napoli-scheduled/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "andr-medical-tests-with-napoli-scheduled-for-dec-30"
+    },
+    {
+      "published_at": "2026-12-29T14:46:25+00:00",
+      "updated_at": "2026-12-29T14:46:25+00:00",
+      "title": "Tare: ‘Milan are on the right track, Isaksen was the first name on my list’",
+      "summary": "Former Milan and Lazio director Igli Tare says that the Rossoneri are ‘on the right",
+      "category": [
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/04/Igli-Tare-sky.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/tare-milan-are-on-the-right-track-isaksen-list/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/tare-milan-are-on-the-right-track-isaksen-list/"
+      },
+      "byline": "Peter Young",
+      "confirmed_by": [],
+      "id": "tare-milan-are-on-the-right-track-isaksen-was-the-first-name-on-my-list"
+    },
+    {
+      "published_at": "2026-12-29T14:19:40+00:00",
+      "updated_at": "2026-12-29T14:19:40+00:00",
+      "title": "Italy star Palestra out ‘for a few weeks’ with new injury, confirm Chelsea",
+      "summary": "Italy international Marco Palestra has sustained another injury and ‘is going to be out for",
+      "category": [
+        "Premier League",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "chelsea",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Palestra-Chelsea.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/palestra-out-for-a-few-weeks-injury-chelsea/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/palestra-out-for-a-few-weeks-injury-chelsea/"
+      },
+      "byline": "Susy Campanale",
+      "confirmed_by": [],
+      "id": "italy-star-palestra-out-for-a-few-weeks-with-new-injury-confirm-chelsea"
+    },
+    {
+      "published_at": "2026-12-29T14:05:59+00:00",
+      "updated_at": "2026-12-29T14:05:59+00:00",
+      "title": "Report: Lucca agreement reached between Napoli and Genoa",
+      "summary": "Tuesday’s reports claim that Napoli and Genoa have come to an agreement over a loan",
+      "category": [
+        "Serie A",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Lorenzo-Lucca.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/lucca-agreement-between-napoli-and-genoa/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/lucca-agreement-between-napoli-and-genoa/"
+      },
+      "byline": "Peter Young",
+      "confirmed_by": [],
+      "id": "report-lucca-agreement-reached-between-napoli-and-genoa"
+    },
+    {
+      "published_at": "2026-12-29T14:00:33+00:00",
+      "updated_at": "2026-12-29T14:00:33+00:00",
+      "title": "Balogun World Cup ban row backfired on USA - Pochettino",
+      "summary": "Folarin Baloguns hävda avstängning blev fotbolls-VM:s största snackis. USA:s dåvarande förbundskapten Mauricio Pochettino, numera i Manchester United, bryter nu tystnaden kring härvan. – Det hade en väldigt negativ påverkan på laget, säger han",
+      "category": [
+        "Football",
+        "Sverige"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "folarin-balogun",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/e60f/live/a5085e40-0376-11f2-83aa-1be806eb3ef7.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/mauricio-pochettino-om-balogun-gate-det-paverkade-oss"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c3dxx25428v0o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/mauricio-pochettino-om-balogun-gate-det-paverkade-oss"
+        }
+      ],
+      "id": "balogun-world-cup-ban-row-backfired-on-usa-pochettino"
+    },
+    {
+      "published_at": "2026-12-29T13:51:00+00:00",
+      "updated_at": "2026-12-29T13:51:00+00:00",
+      "title": "RB Leipzig boss open to extending Baku's contract after his Champions League goals against Manchester clubs",
+      "summary": "Ridle Baku will likely be given a new contract at RB Leipzig as Marccel Schäfer revealed plans for further talks",
+      "category": [
+        "Premier League",
+        "Bundesliga",
+        "Transfer",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://bulinews.com/i/1280/23352.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs?bn_feed_preview=1798552260.e1a0d071d9775f0cb7443a5251ca06602f312c61d1eca2c847ceeb73e797d6ec"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/leipzig-boss-open-extending-baku-contract-after-his-champions-league-goals-against-manchester-clubs?bn_feed_preview=1798552260.e1a0d071d9775f0cb7443a5251ca06602f312c61d1eca2c847ceeb73e797d6ec"
+      },
+      "byline": "Eskender Tamrat",
+      "confirmed_by": [],
+      "id": "rb-leipzig-boss-open-to-extending-baku-s-contract-after-his-champions-league-goals-against"
+    },
+    {
+      "published_at": "2026-12-29T13:30:54+00:00",
+      "updated_at": "2026-12-29T13:30:54+00:00",
+      "title": "Wesley Fofana apologises to Chelsea fans after being booed over interview",
+      "summary": "Defender acknowledges his comments were ‘a mistake’ ‘I need to say sorry to the fans, sorry to the club’ Wesley Fofana has apologised to Chelsea’s fans for an interview in which he appeared to joke about missing a penalty against Liverpool and revealed he almost quit football before his agents pointed out how much money was left on his contract. Fofana has been booed by Chelsea supporters since the YouTube interview, given without the club’s permission, was aired last month. After the game at Coventry on Sunday, Xabi Alonso urged the defender to “explain himself” and “accept the responsibility",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported by several outlets",
+      "entity": "",
+      "entity_type": "players",
+      "club": "chelsea",
+      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/a113/live/5eb52350-0390-11f2-961e-b970dd85c568.jpg",
+      "sources": [
+        {
+          "name": "BBC Sport",
+          "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+        },
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "BBC Sport",
+        "url": "https://www.bbc.co.uk/sport/football/articles/c90kkgz05eg3o?at_medium=RSS&at_campaign=rss"
+      },
+      "confirmed_by": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13628325/wesley-fofana-chelsea-defender-apologises-to-fans-and-the-club-and-admits-his-message-was-wrong-in-youtube-interview"
+        },
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/football/2026/dec/29/wesley-fofana-apologises-to-chelsea-fans-interview"
+        }
+      ],
+      "id": "wesley-fofana-apologises-to-chelsea-fans-after-being-booed-over-interview"
+    },
+    {
+      "published_at": "2026-12-29T13:12:00+00:00",
+      "updated_at": "2026-12-29T13:12:00+00:00",
+      "title": "Chelseas smäll - Palestra borta flera veckor",
+      "summary": "Chelseas smäll - Palestra borta flera veckor Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1FTbGUxMkFibm1RY09DYXdLcjQ3UjBYMXRVNUxITkNRN20wb1RObnhWLW5KTlZmQUx0UDFld2dGU01NSF9Ebm43WXJQTFlSaFNsMG1sZE9BTWltWkRMTE9wY3FqajZsU0JMTmwxdG81b0JtZ1NLeC04MC04VFMzZWJmdW1BZlllblp1WDJ3?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOc1FTbGUxMkFibm1RY09DYXdLcjQ3UjBYMXRVNUxITkNRN20wb1RObnhWLW5KTlZmQUx0UDFld2dGU01NSF9Ebm43WXJQTFlSaFNsMG1sZE9BTWltWkRMTE9wY3FqajZsU0JMTmwxdG81b0JtZ1NLeC04MC04VFMzZWJmdW1BZlllblp1WDJ3?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "chelseas-sm-ll-palestra-borta-flera-veckor"
+    },
+    {
+      "published_at": "2026-12-29T12:58:11+00:00",
+      "updated_at": "2026-12-29T12:58:11+00:00",
+      "title": "Milan learn asking price for Amad Diallo but face competition from PSG and Atletico",
+      "summary": "Tuesday’s reports claim that it will take an offer in the region of €60m to",
+      "category": [
+        "La Liga",
         "Serie A",
         "Ligue 1"
       ],
@@ -101,21 +623,137 @@
       "entity": "",
       "entity_type": "players",
       "club": "psg",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/05/juventus-fc-v-acf-fiorentina-serie-a-3.jpg",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Amad-Diallo-frustrated.jpg",
       "sources": [
         {
           "name": "Football Italia",
-          "url": "https://football-italia.net/mixed-reports-juventus-await-yildiz-offer-psg/"
+          "url": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo/"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Football Italia",
-        "url": "https://football-italia.net/mixed-reports-juventus-await-yildiz-offer-psg/"
+        "url": "https://football-italia.net/milan-learn-asking-price-for-amad-diallo/"
       },
       "byline": "Peter Young",
       "confirmed_by": [],
-      "id": "mixed-reports-as-juventus-await-official-yildiz-offer-from-psg"
+      "id": "milan-learn-asking-price-for-amad-diallo-but-face-competition-from-psg-and-atletico"
+    },
+    {
+      "published_at": "2026-12-29T12:19:20+00:00",
+      "updated_at": "2026-12-29T12:19:20+00:00",
+      "title": "Agent confirms Real Madrid reluctance to sell Endrick despite ‘big’ Milan offer",
+      "summary": "Endrick’s agent has confirmed that Real Madrid remain reluctant to sell during the January transfer",
+      "category": [
+        "La Liga",
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "real-madrid",
+      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Endrick-hmm.jpg",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://football-italia.net/agent-confirms-madrid-reluctance-sell-endrick/"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://football-italia.net/agent-confirms-madrid-reluctance-sell-endrick/"
+      },
+      "byline": "Peter Young",
+      "confirmed_by": [],
+      "id": "agent-confirms-real-madrid-reluctance-to-sell-endrick-despite-big-milan-offer"
+    },
+    {
+      "published_at": "2026-12-29T12:19:00+00:00",
+      "updated_at": "2026-12-29T12:19:00+00:00",
+      "title": "Chelsea latest: Joao Pedro avoids serious knee injury",
+      "summary": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
+      "category": [
+        "Premier League",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "chelsea",
+      "image": "https://e0.365dm.com/26/10/1600x900/skysports-chelsea-transfer_7378358.jpg?20261016150829&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
+      },
+      "confirmed_by": [],
+      "id": "chelsea-latest-joao-pedro-avoids-serious-knee-injury"
+    },
+    {
+      "published_at": "2026-12-29T11:50:00+00:00",
+      "updated_at": "2026-12-29T11:50:00+00:00",
+      "title": "Uppgifter: Nottingham intresserat av Ederson",
+      "summary": "Uppgifter: Sunderland intresserat av Amad Diallo Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0lDSmxNR3B1WTlQVDRhd0NBaDgxbkx6VktyUHJnOVhwY1RqVDVaNmJTc2RWQjFUYjQxV0JfeFYtZ1dnZ1FSeVAzUGs0a0tiVHE2ZFpXVEhvalJLYjFJLWdJX05uZnpDUzNXaC1sZTJRcnB6OWx5SXowUm5RZldFZ3VVRVZKaW1QcmMyU3o1U0p5NDYySWNYM2VUMA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQX0lDSmxNR3B1WTlQVDRhd0NBaDgxbkx6VktyUHJnOVhwY1RqVDVaNmJTc2RWQjFUYjQxV0JfeFYtZ1dnZ1FSeVAzUGs0a0tiVHE2ZFpXVEhvalJLYjFJLWdJX05uZnpDUzNXaC1sZTJRcnB6OWx5SXowUm5RZldFZ3VVRVZKaW1QcmMyU3o1U0p5NDYySWNYM2VUMA?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-nottingham-intresserat-av-ederson"
+    },
+    {
+      "published_at": "2026-12-29T11:30:00+00:00",
+      "updated_at": "2026-12-29T11:30:00+00:00",
+      "title": "Bayern prodigy linked with Chelsea and Arsenal hit by fresh injury blow",
+      "summary": "17-year-old FC Bayern youngster Leonard Prescott, who has been linked with clubs such as Chelsea and Arsenal, has suffered a fresh injury setback",
+      "category": [
+        "Premier League",
+        "Bundesliga",
+        "Injury",
+        "Experter"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "arsenal",
+      "image": "https://bulinews.com/i/1280/23350.jpg",
+      "sources": [
+        {
+          "name": "Bulinews",
+          "url": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow?bn_feed_preview=1798543800.a30a9e97b374d6380482c97f781864d978462458ec387485752b654fd4dc36af"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Bulinews",
+        "url": "https://bulinews.com/bayern-prodigy-linked-chelsea-and-arsenal-hit-fresh-injury-blow?bn_feed_preview=1798543800.a30a9e97b374d6380482c97f781864d978462458ec387485752b654fd4dc36af"
+      },
+      "byline": "Rune Gjerulff",
+      "confirmed_by": [],
+      "id": "bayern-prodigy-linked-with-chelsea-and-arsenal-hit-by-fresh-injury-blow"
     },
     {
       "published_at": "2026-12-29T08:15:00+00:00",
@@ -284,24 +922,46 @@
       "id": "graham-potters-skratt-efter-elangas-miss-fantastiskt"
     },
     {
+      "published_at": "2026-12-29T05:43:33+00:00",
+      "updated_at": "2026-12-29T05:43:33+00:00",
+      "title": "Uppgifter: Örgryte har erbjudit Rygaard kontrakt",
+      "summary": "Uppgifter: Örgryte har erbjudit Rygaard kontrakt Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFZRDZwNTg4NnJscHZoYmNqNWZMdmdjaXI1ZkxfOE1acWp1a2QzQTRob2Z3SkVMWENmM3pfdk90bzQ4WWlaSWpnUHFNb0JWRW9vVXlsenZhem1nR3RmS2R3Vkl0cWtPZHpteEMwSWRGVFRUX0NaMzRWamo4akFrTEE5Ym02eG52VnNrbEJZM2htelNEcGs2OUc2bkpRMWtF?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFZRDZwNTg4NnJscHZoYmNqNWZMdmdjaXI1ZkxfOE1acWp1a2QzQTRob2Z3SkVMWENmM3pfdk90bzQ4WWlaSWpnUHFNb0JWRW9vVXlsenZhem1nR3RmS2R3Vkl0cWtPZHpteEMwSWRGVFRUX0NaMzRWamo4akFrTEE5Ym02eG52VnNrbEJZM2htelNEcGs2OUc2bkpRMWtF?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-rgryte-har-erbjudit-rygaard-kontrakt"
+    },
+    {
       "published_at": "2026-12-28T23:18:38+00:00",
       "updated_at": "2026-12-28T23:18:38+00:00",
       "title": "Fulham eye Vítor Pereira as replacement for under-fire Arbeloa",
       "summary": "Arbeloa winless in nine as relegation threat grows Pereira kept up Wolves and Forest in previous roles Fulham have identified Vítor Pereira as a potential replacement for Álvaro Arbeloa, who is under intense ­pressure after his side’s slide into relegation trouble. Arbeloa is clinging on to his job after nine league games without a win and, although the ­Spaniard is expected to take charge of ­tomorrow’s home game against ­Arsenal, a change of manager is being considered by Fulham’s board. Pereira, who kept Nottingham ­Forest and Wolves in the Premier League in his previous two jobs, is a lead",
       "category": [
-        "Football",
-        "Premier League"
+        "Football"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-fulham-news-rumours_7331920.jpg?20260826153855&outputformat=webp",
+      "image": "https://i.guim.co.uk/img/media/d62b876faee0b88a406dcf71a2f3688aae341d4f/698_0_4798_3840/master/4798.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=ec0d811b5129b8ff78d4326b4225c95d",
       "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
-        },
         {
           "name": "The Guardian",
           "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league"
@@ -309,15 +969,11 @@
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13279313/fulham-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/28/fulham-vitor-pereira-alvaro-arbeloa-replacement-premier-league"
-        }
-      ],
+      "byline": "Jacob Steinberg",
+      "confirmed_by": [],
       "id": "fulham-eye-v-tor-pereira-as-replacement-for-under-fire-arbeloa"
     },
     {
@@ -348,33 +1004,6 @@
       "id": "truppgenomg-ng-inf-r-s-songen-2027"
     },
     {
-      "published_at": "2026-12-28T22:15:00+00:00",
-      "updated_at": "2026-12-28T22:15:00+00:00",
-      "title": "Papers: Cherki considering his Man City future",
-      "summary": "Plus: Everton are in talks over Espanyols £29m striker Roberto Fernandez; Amad Diallo is wanted by PSG, AC Milan and Atletico Madrid; Inter Milan want Gianluigi Donnarumma in the summer; Man Utd may reconsider signing a left-back in January; Joao Pedro has avoided serious injury",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-city",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-paper-talk-football_7317647.jpg?20260809160824&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/news/11095/13628206/rayan-cherki-considering-his-future-at-manchester-city-after-losing-starting-place-paper-talk"
-      },
-      "confirmed_by": [],
-      "id": "papers-cherki-considering-his-man-city-future"
-    },
-    {
       "published_at": "2026-12-28T21:40:00+00:00",
       "updated_at": "2026-12-28T21:40:00+00:00",
       "title": "Stuttgart midfielder joins new agency amid links with AC Milan and Manchester United",
@@ -386,7 +1015,7 @@
         "Bundesliga",
         "Experter"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "manchester-united",
@@ -395,10 +1024,6 @@
         {
           "name": "Bulinews",
           "url": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united?bn_feed_preview=1798494000.b8c2abc29b2ea42acada9d70ce9e32891544b614f66c52156a614edea43b5bce"
-        },
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/report-amad-diallo-targeted-milan-man-utd/"
         }
       ],
       "language": "en",
@@ -407,12 +1032,7 @@
         "url": "https://bulinews.com/stuttgart-midfielder-joins-new-agency-amid-links-milan-and-manchester-united?bn_feed_preview=1798494000.b8c2abc29b2ea42acada9d70ce9e32891544b614f66c52156a614edea43b5bce"
       },
       "byline": "Rune Gjerulff",
-      "confirmed_by": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/report-amad-diallo-targeted-milan-man-utd/"
-        }
-      ],
+      "confirmed_by": [],
       "id": "stuttgart-midfielder-joins-new-agency-amid-links-with-ac-milan-and-manchester-united"
     },
     {
@@ -443,6 +1063,35 @@
       "byline": "Sid Lowe",
       "confirmed_by": [],
       "id": "spain-s-luis-de-la-fuente-i-don-t-believe-in-luck-that-s-a-word-the-mediocre-use"
+    },
+    {
+      "published_at": "2026-12-28T20:52:00+00:00",
+      "updated_at": "2026-12-28T20:52:00+00:00",
+      "title": "Chelseas glädjebesked: Pedro lindrigt skadad",
+      "summary": "Chelseas glädjebesked: Pedro lindrigt skadad Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League",
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHgwX1dhYllhNzgxSUFrbGxtYnZfRnRiWHBxOE9lcnVrYUgyX2U1MS1UVHJfeGkwWFgwdk80OWlMekNoLXBEbWRiQVpONGx3SWx0SnQ4MnRXb2luVmxpRk0zbkU4SDZYSVJtNDFxTHlIc3pJTWEySmZzMlA2VlllQW1XbGw0QVkwZHJUdjlXRHZuajNsMFJaTm5lR1dXTEE?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMHgwX1dhYllhNzgxSUFrbGxtYnZfRnRiWHBxOE9lcnVrYUgyX2U1MS1UVHJfeGkwWFgwdk80OWlMekNoLXBEbWRiQVpONGx3SWx0SnQ4MnRXb2luVmxpRk0zbkU4SDZYSVJtNDFxTHlIc3pJTWEySmZzMlA2VlllQW1XbGw0QVkwZHJUdjlXRHZuajNsMFJaTm5lR1dXTEE?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "chelseas-gl-djebesked-pedro-lindrigt-skadad"
     },
     {
       "id": "youtube-8vATWyIbw5A",
@@ -527,35 +1176,6 @@
       "id": "everton-owners-at-heart-of-crisis-but-moyes-must-also-take-blame"
     },
     {
-      "published_at": "2026-12-28T19:06:14+00:00",
-      "updated_at": "2026-12-28T19:06:14+00:00",
-      "title": "Intermediary: ‘Milan intensity for Endrick, but Real Madrid refusing to discuss sale’",
-      "summary": "Transfer intermediary Giovanni Branchini confirms Milan ‘are pressing with great intensity’ and ‘made important offers",
-      "category": [
-        "La Liga",
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Endrick-bench.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/intermediary-milan-intense-endrick-real-madrid/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/intermediary-milan-intense-endrick-real-madrid/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "intermediary-milan-intensity-for-endrick-but-real-madrid-refusing-to-discuss-sale"
-    },
-    {
       "published_at": "2026-12-28T19:01:00+00:00",
       "updated_at": "2026-12-28T19:01:00+00:00",
       "title": "Official: Ex-Karlsruhe coach Christian Eichner takes over FC Basel",
@@ -584,36 +1204,6 @@
       "id": "official-ex-karlsruhe-coach-christian-eichner-takes-over-fc-basel"
     },
     {
-      "published_at": "2026-12-28T18:47:44+00:00",
-      "updated_at": "2026-12-28T18:47:44+00:00",
-      "title": "Dovbyk targeted by Valencia on free loan with option to buy for €17m",
-      "summary": "Valencia have reportedly asked to take Artem Dovbyk on loan from Roma, interrupting the Bologna",
-      "category": [
-        "La Liga",
-        "Transfer",
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/09/Artem-Dovbyk-scream.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/dovbyk-targeted-by-valencia-on-free-loan-17m/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/dovbyk-targeted-by-valencia-on-free-loan-17m/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "dovbyk-targeted-by-valencia-on-free-loan-with-option-to-buy-for-17m"
-    },
-    {
       "published_at": "2026-12-28T18:23:00+00:00",
       "updated_at": "2026-12-28T18:23:00+00:00",
       "title": "Official: Greuther Fürth dismiss Heiko Vogel with replacement already lined up",
@@ -640,33 +1230,6 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "official-greuther-f-rth-dismiss-heiko-vogel-with-replacement-already-lined-up"
-    },
-    {
-      "id": "youtube--aEETpUA2KU",
-      "title": "28 December 2026",
-      "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
-      "published_at": "2026-12-28T18:12:43+00:00",
-      "updated_at": "2026-12-28T18:12:43+00:00",
-      "category": [
-        "Experter"
-      ],
-      "status": "Originalkälla",
-      "content_format": "video",
-      "experts": [
-        "Fabrizio Romano"
-      ],
-      "main_source": {
-        "name": "Fabrizio Romano på YouTube",
-        "url": "https://www.youtube.com/watch?v=-aEETpUA2KU"
-      },
-      "sources": [
-        {
-          "name": "Fabrizio Romano på YouTube",
-          "url": "https://www.youtube.com/watch?v=-aEETpUA2KU"
-        }
-      ],
-      "confirmed_by": [],
-      "language": "en"
     },
     {
       "published_at": "2026-12-28T18:00:00+00:00",
@@ -781,33 +1344,6 @@
       "id": "should-players-be-sent-off-for-feigning-injury"
     },
     {
-      "published_at": "2026-12-28T17:45:00+00:00",
-      "updated_at": "2026-12-28T17:45:00+00:00",
-      "title": "Forest latest: Glasner warns Forest after Man Utd performance",
-      "summary": "Nottingham Forest transfers, latest news, rumours and gossip: Live updates, goals and highlights",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-nottingham-forest_7331923.jpg?20260826154014&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13279316/nottingham-forest-transfers-latest-news-rumours-and-gossip-live-updates-goals-and-highlights"
-      },
-      "confirmed_by": [],
-      "id": "forest-latest-glasner-warns-forest-after-man-utd-performance"
-    },
-    {
       "published_at": "2026-12-28T17:25:57+00:00",
       "updated_at": "2026-12-28T17:25:57+00:00",
       "title": "Man Utd transfer stance could open door to Amad exit",
@@ -835,35 +1371,6 @@
       "id": "man-utd-transfer-stance-could-open-door-to-amad-exit"
     },
     {
-      "published_at": "2026-12-28T17:07:40+00:00",
-      "updated_at": "2026-12-28T17:07:40+00:00",
-      "title": "Napoli director Manna inviting Besiktas bids for Rrahmani and Politano",
-      "summary": "Napoli director Giovanni Manna was quoted as telling Turkish media and Besiktas that Amir Rrahmani’s",
-      "category": [
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/Politano-warm-up.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/napoli-manna-invite-besiktas-rrahmani-politano/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "napoli-director-manna-inviting-besiktas-bids-for-rrahmani-and-politano"
-    },
-    {
       "published_at": "2026-12-28T16:11:30+00:00",
       "updated_at": "2026-12-28T16:11:30+00:00",
       "title": "Tomasson will not 'throw away' Clement's Norwich work",
@@ -889,93 +1396,6 @@
       },
       "confirmed_by": [],
       "id": "tomasson-will-not-throw-away-clement-s-norwich-work"
-    },
-    {
-      "published_at": "2026-12-28T15:53:23+00:00",
-      "updated_at": "2026-12-28T15:53:23+00:00",
-      "title": "Report David Neres receives €12m Palmeiras offer, while Inter want Anguissa",
-      "summary": "David Neres is reportedly the subject of a €12m offer from Palmeiras, while Andre Frank",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2025/12/David-Neres-woo.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/david-neres-12m-palmeiras-inter-want-anguissa/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/david-neres-12m-palmeiras-inter-want-anguissa/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "report-david-neres-receives-12m-palmeiras-offer-while-inter-want-anguissa"
-    },
-    {
-      "published_at": "2026-12-28T15:32:48+00:00",
-      "updated_at": "2026-12-28T15:32:48+00:00",
-      "title": "Manchester United reject Dorgu and Zirkzee loan proposals from Juventus and Como",
-      "summary": "Manchester United are frustrating Juventus for Patrick Dorgu and Como for Joshua Zirkzee by refusing",
-      "category": [
-        "Premier League",
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/12/manchester-united-v-manchester-city-premier-league-2026-27.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/manchester-united-reject-dorgu-zirkzee-loan/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/manchester-united-reject-dorgu-zirkzee-loan/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "manchester-united-reject-dorgu-and-zirkzee-loan-proposals-from-juventus-and-como"
-    },
-    {
-      "published_at": "2026-12-28T14:53:50+00:00",
-      "updated_at": "2026-12-28T14:53:50+00:00",
-      "title": "Mastantuono idea for Napoli and Real Madrid after Fiorentina tension",
-      "summary": "Sky Sport Italia suggest Napoli could ask Real Madrid for Franco Mastantuono on loan in",
-      "category": [
-        "La Liga",
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "real-madrid",
-      "image": "https://icdn.football-italia.net/wp-content/uploads/2026/10/argentina-v-burkina-faso-interna.jpg",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://football-italia.net/mastantuono-idea-napoli-real-madrid-fiorentina/"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://football-italia.net/mastantuono-idea-napoli-real-madrid-fiorentina/"
-      },
-      "byline": "Susy Campanale",
-      "confirmed_by": [],
-      "id": "mastantuono-idea-for-napoli-and-real-madrid-after-fiorentina-tension"
     },
     {
       "published_at": "2026-12-28T14:00:21+00:00",
@@ -1007,34 +1427,6 @@
       "id": "socceroos-lose-their-man-as-timing-of-tony-popovic-s-exit-heralds-uncertain-times-for-fa-j"
     },
     {
-      "published_at": "2026-12-28T13:39:54+00:00",
-      "updated_at": "2026-12-28T13:39:54+00:00",
-      "title": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A",
-        "Injury"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Rm9BQWlUbDJsQWY4VHF1M1hTRjl0RHhLYVAyRnozSXo3VHNNVHFpMGx6MDJZdWNneHN1VkpLbU1EOTFmZjJfWWk3dkxsUDdjd0NDVHZCR3lYOGYxblJxVkdfNTBVcU1OVW14dnU0SVhyX03SAXhBVV95cUxQbXo4ZTBUaGFHZWE0OGdHY3pBa0s1U0xCWnYxV0tTQ1lLZ2l6bzBPajU1VGhCcFhteC0wRnNEandDTEVPNjR1alUwN25YZE1SOXhjZDlrSnhBcElxdjR0SGhzMUk5MkQ2NXN5ZkdDVzBtdGp3elBPVmo?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Rm9BQWlUbDJsQWY4VHF1M1hTRjl0RHhLYVAyRnozSXo3VHNNVHFpMGx6MDJZdWNneHN1VkpLbU1EOTFmZjJfWWk3dkxsUDdjd0NDVHZCR3lYOGYxblJxVkdfNTBVcU1OVW14dnU0SVhyX03SAXhBVV95cUxQbXo4ZTBUaGFHZWE0OGdHY3pBa0s1U0xCWnYxV0tTQ1lLZ2l6bzBPajU1VGhCcFhteC0wRnNEandDTEVPNjR1alUwN25YZE1SOXhjZDlrSnhBcElxdjR0SGhzMUk5MkQ2NXN5ZkdDVzBtdGp3elBPVmo?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "inter-confirm-dimarco-injury-as-defender-ruled-out-of-lazio-showdown"
-    },
-    {
       "published_at": "2026-12-28T13:18:45+00:00",
       "updated_at": "2026-12-28T13:18:45+00:00",
       "title": "Bristol City given permission to hold talks with Ramsey",
@@ -1060,64 +1452,6 @@
       },
       "confirmed_by": [],
       "id": "bristol-city-given-permission-to-hold-talks-with-ramsey"
-    },
-    {
-      "published_at": "2026-12-28T11:33:00+00:00",
-      "updated_at": "2026-12-28T11:33:00+00:00",
-      "title": "What it would take for Bayern Munich to sign Marcus Rashford from Manchester United",
-      "summary": "The 29-year-old Manchester United forward is capable of playing up top or on the wing – both could be useful in a season where Bayern are suffering from injuries",
-      "category": [
-        "Premier League",
-        "Bundesliga",
-        "Transfer",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "manchester-united",
-      "image": "https://bulinews.com/i/1280/23331.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united?bn_feed_preview=1798457580.6600ec0da9bb11683b3df19ea96c47a02bdd1bae2683cd1b0979277324cec545"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/what-take-for-bayern-munich-sign-marcus-rashford-manchester-united?bn_feed_preview=1798457580.6600ec0da9bb11683b3df19ea96c47a02bdd1bae2683cd1b0979277324cec545"
-      },
-      "byline": "Rune Gjerulff",
-      "confirmed_by": [],
-      "id": "what-it-would-take-for-bayern-munich-to-sign-marcus-rashford-from-manchester-united"
-    },
-    {
-      "published_at": "2026-12-28T11:15:00+00:00",
-      "updated_at": "2026-12-28T11:15:00+00:00",
-      "title": "Should Havertz goal vs Palace have been disallowed for handball?",
-      "summary": "Ref Watch takes a closer look at Kai Havertz goal against Crystal Palace and whether or not VAR made the correct decision to allow the goal to stand",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-ref-watch-kai-havertz_7442977.jpg?20261228111849&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/watch/video/13628048/ref-watch-should-kai-havertz-goal-vs-crystal-palace-have-been-disallowed-for-handball"
-      },
-      "confirmed_by": [],
-      "id": "should-havertz-goal-vs-palace-have-been-disallowed-for-handball"
     },
     {
       "published_at": "2026-12-28T10:00:19+00:00",
@@ -1152,11 +1486,11 @@
       "published_at": "2026-12-28T09:29:00+00:00",
       "updated_at": "2026-12-28T09:29:00+00:00",
       "title": "Why Gomez is the Premier League's most unusual player",
-      "summary": "Not everyone can be Alexia Putellas or Harry Kane: here’s a sideways glance at some quirky statistical top-flight trends We’ve reached the time of year when individual awards are handed out. But not everyone can be Alexia Putellas or Harry Kane and top the Guardian’s polls of the 100 best footballers in the world. Some players achieve unlikely feats that others can’t imagine – and not all of them are positive.",
+      "summary": "Alvaro Arbeloa had warned his Fulham players to be wary of Brighton's diagonal passes out to Diego Gomez. \"We knew that they like to play long to the right side and try to win the second ball,\" he said afterwards.",
       "category": [
         "Premier League"
       ],
-      "status": "Reported by several outlets",
+      "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
@@ -1165,10 +1499,6 @@
         {
           "name": "Sky Sports",
           "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player"
-        },
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics"
         }
       ],
       "language": "en",
@@ -1176,12 +1506,7 @@
         "name": "Sky Sports",
         "url": "https://www.skysports.com/football/news/11095/13628030/diego-gomez-brightons-midfielder-turned-winger-is-the-premier-leagues-most-unique-player"
       },
-      "confirmed_by": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/24/alternative-premier-league-awards-2026-statistics"
-        }
-      ],
+      "confirmed_by": [],
       "id": "why-gomez-is-the-premier-league-s-most-unusual-player"
     },
     {
@@ -1295,33 +1620,6 @@
       "id": "levante-move-early-for-little-used-porto-defender-prpi-with-7-million-option"
     },
     {
-      "published_at": "2026-12-28T06:16:24+00:00",
-      "updated_at": "2026-12-28T06:16:24+00:00",
-      "title": "'Totally obsessed' Fabregas tipped for top as coach",
-      "summary": "Como's head of development tips Cesc Fabregas to rise to the very top of the coaching game and believes the Spaniard is already among the elite",
-      "category": [
-        "Coach"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/d308/live/b4f1bf90-0209-11f2-857b-116d6e26972c.png",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/articles/cmrrr0zeq18eo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "totally-obsessed-fabregas-tipped-for-top-as-coach"
-    },
-    {
       "published_at": "2026-12-27T21:50:12+00:00",
       "updated_at": "2026-12-27T21:50:12+00:00",
       "title": "Arsenal goal was handball - Frank",
@@ -1348,62 +1646,6 @@
       },
       "confirmed_by": [],
       "id": "arsenal-goal-was-handball-frank"
-    },
-    {
-      "published_at": "2026-12-27T21:50:09+00:00",
-      "updated_at": "2026-12-27T21:50:09+00:00",
-      "title": "Arteta unhappy with 'messy' Arsenal performance",
-      "summary": "Arsenal head coach Mikel Arteta says he is unhappy with the \"messy\" performance of his side as they drew 1-1 with Crystal Palace at Selhurst Park",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "mikel-arteta",
-      "entity_type": "coaches",
-      "club": "arsenal",
-      "image": "https://ichef.bbci.co.uk/ace/branded_sport/1200/cpsprodpb/1dce/live/0a481230-023e-11f2-b462-6bbda1ac84cb.jpg",
-      "sources": [
-        {
-          "name": "BBC Sport",
-          "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "BBC Sport",
-        "url": "https://www.bbc.co.uk/sport/football/videos/cx4gg49g0edyo?at_medium=RSS&at_campaign=rss"
-      },
-      "confirmed_by": [],
-      "id": "arteta-unhappy-with-messy-arsenal-performance"
-    },
-    {
-      "published_at": "2026-12-27T19:59:00+00:00",
-      "updated_at": "2026-12-27T19:59:00+00:00",
-      "title": "\"Things always happen at football clubs...\" – Pochettino addresses Bayern's interest in Rashford",
-      "summary": "Manchester United manager Mauricio Pochettino has addressed reports linking Marcus Rashford with a move to Bayern Munich and whether he would be willing to let the forward leave in January",
-      "category": [
-        "Bundesliga",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://bulinews.com/i/1280/23327.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford?bn_feed_preview=1798401540.39f9eb26328dedfe99e01bb5172fbb606c8b8ce6235e198ec41b2201683a7f37"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/things-happen-football-clubs-pochettino-addresses-bayern-interest-rashford?bn_feed_preview=1798401540.39f9eb26328dedfe99e01bb5172fbb606c8b8ce6235e198ec41b2201683a7f37"
-      },
-      "byline": "Rune Gjerulff",
-      "confirmed_by": [],
-      "id": "things-always-happen-at-football-clubs-pochettino-addresses-bayern-s-interest-in-rashford"
     },
     {
       "published_at": "2026-12-27T18:24:14+00:00",
@@ -1486,34 +1728,6 @@
       },
       "confirmed_by": [],
       "id": "joao-pedros-succ-hattrick-i-f-rsta-starten-p-tv-m-nader"
-    },
-    {
-      "published_at": "2026-12-27T11:24:13+00:00",
-      "updated_at": "2026-12-27T11:24:13+00:00",
-      "title": "Why the 2027 Serie A winter transfer window opens earlier than usual",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56MU8yT0t1T0ViMm1kUjRDWEF3bUctTUM4U1FRdDl0WWsxVG1sNTdabWhoRHJIclJTVmJqc2h6U0U3VU94Q0FLaTFtREdhdVkzdUZfMUZfSU1lTWZpRTcwM3M1ZEF4QXA3bWNtYW1vZ2xXcjB4UUEtSlZ6Y3LSAYIBQVVfeXFMTWd1TFZOOTUyMW05ZE9kazFCa25DQ3dWeTZGa0JJS19HZ0hlc0tEMDBPSDNfZFpKellZc0NkQm1ENmJEZXNWTXI4VEZnTmhrN2U3X3VmVzVEZXl0alZaT1d6Y0ZaWW94eDEyQW0zUmlrSTMtblI2RjJKeGxwYWZObUNjdw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56MU8yT0t1T0ViMm1kUjRDWEF3bUctTUM4U1FRdDl0WWsxVG1sNTdabWhoRHJIclJTVmJqc2h6U0U3VU94Q0FLaTFtREdhdVkzdUZfMUZfSU1lTWZpRTcwM3M1ZEF4QXA3bWNtYW1vZ2xXcjB4UUEtSlZ6Y3LSAYIBQVVfeXFMTWd1TFZOOTUyMW05ZE9kazFCa25DQ3dWeTZGa0JJS19HZ0hlc0tEMDBPSDNfZFpKellZc0NkQm1ENmJEZXNWTXI4VEZnTmhrN2U3X3VmVzVEZXl0alZaT1d6Y0ZaWW94eDEyQW0zUmlrSTMtblI2RjJKeGxwYWZObUNjdw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "why-the-2027-serie-a-winter-transfer-window-opens-earlier-than-usual"
     },
     {
       "published_at": "2026-12-27T10:33:03+00:00",
@@ -1659,86 +1873,33 @@
       "id": "lille-and-racing-santander-battling-for-loan-of-bayern-s-sapoko-ndiaye"
     },
     {
-      "published_at": "2026-12-26T17:52:40+00:00",
-      "updated_at": "2026-12-26T17:52:40+00:00",
-      "title": "Championship roundup: Leaders Middlesbrough beaten; Wolves held by Swansea",
-      "summary": "Boro lose 1-0 at Sheffield United; Wolves 2-2 Swansea Birmingham win away; eight-goal thriller at Portsmouth Kim Hellberg admitted his Middlesbrough players “weren’t good enough” as the leaders fell to a 1-0 defeat to Sheffield United at Bramall Lane. Ben Brereton Díaz scored the winner in the 18th minute with a downward header after getting on the end of a fine cross from Jordan Ayew. Hellberg said: “We weren’t good enough in creating chances.",
+      "published_at": "2026-12-26T08:28:00+00:00",
+      "updated_at": "2026-12-26T08:28:00+00:00",
+      "title": "Spurs latest: Tottenham in talks to appoint second sporting director",
+      "summary": "Tottenham transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
       "category": [
-        "Premier League"
+        "Premier League",
+        "Transfer",
+        "Club management"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/9a18f39f15af62c6b4f279c578c578a1c56cd088/469_148_2775_2220/master/2775.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=48cce05ac134332d7b2190b3230969e0",
+      "club": "tottenham",
+      "image": "https://e0.365dm.com/26/08/1600x900/skysports-tottenham-club-blog_7326708.jpg?20260820165557&outputformat=webp",
       "sources": [
         {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham"
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/26/championship-roundup-middlesbrough-burnley-wolves-west-brom-norwich-west-ham"
-      },
-      "byline": "Press Association",
-      "confirmed_by": [],
-      "id": "championship-roundup-leaders-middlesbrough-beaten-wolves-held-by-swansea"
-    },
-    {
-      "published_at": "2026-12-26T16:53:34+00:00",
-      "updated_at": "2026-12-26T16:53:34+00:00",
-      "title": "Yasin Ayari målskytt i Brightons kross",
-      "summary": "Succé för Brighton – och Yasin Ayari. Svensken gjorde det sista målet i krossen mot Fulham",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/702c5786816c57bff267e35774fc3d42a01e42a812c55c18919d792982ab3b62",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/yasin-ayari-malskytt-i-brightons-kross"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/yasin-ayari-malskytt-i-brightons-kross"
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/live-blog/11095/13025489/tottenham-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
       },
       "confirmed_by": [],
-      "id": "yasin-ayari-m-lskytt-i-brightons-kross"
-    },
-    {
-      "published_at": "2026-12-26T08:36:00+00:00",
-      "updated_at": "2026-12-26T08:36:00+00:00",
-      "title": "Årets Bilder 2 (Peter)",
-      "summary": "Efter ett år som i år har jag framförallt valt lite ovanliga och småroliga bilder",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/6oD0IQAlVRjH5gnh9bKMRGzk3wD4Gi9Om194Ys8y.jpg",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/arets-bilder-2-peter-704481"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/arets-bilder-2-peter-704481"
-      },
-      "confirmed_by": [],
-      "id": "rets-bilder-2-peter"
+      "id": "spurs-latest-tottenham-in-talks-to-appoint-second-sporting-director"
     },
     {
       "published_at": "2026-12-26T07:18:32+00:00",
@@ -1767,66 +1928,6 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "rodrygo-trains-with-group-in-december-as-return-against-getafe-on-3-january-comes-into-vie"
-    },
-    {
-      "published_at": "2026-12-25T15:44:00+00:00",
-      "updated_at": "2026-12-25T15:44:00+00:00",
-      "title": "Marseille keen on Elversberg striker David Mokwa as potential replacement for Bayern-linked Gouiri",
-      "summary": "Reports from French media outlets linked David Mokwa with Olympique de Marseille",
-      "category": [
-        "Bundesliga",
-        "Ligue 1",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "bayern-munich",
-      "image": "https://bulinews.com/i/1280/23302.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri?bn_feed_preview=1798213440.074c688d620a227deccd1dbe8ebc3e5ef88ad2156248090db99febcc24de9857"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/marseille-keen-elversberg-striker-david-mokwa-potential-replacement-for-bayern-linked-gouiri?bn_feed_preview=1798213440.074c688d620a227deccd1dbe8ebc3e5ef88ad2156248090db99febcc24de9857"
-      },
-      "byline": "Eskender Tamrat",
-      "confirmed_by": [],
-      "id": "marseille-keen-on-elversberg-striker-david-mokwa-as-potential-replacement-for-bayern-linke"
-    },
-    {
-      "published_at": "2026-12-25T13:46:00+00:00",
-      "updated_at": "2026-12-25T13:46:00+00:00",
-      "title": "Juranović could leave Union Berlin in January as Serie A clubs and Sheffield United showing interest",
-      "summary": "Josip Juranović is likely to depart Union Berlin in the winter transfer market",
-      "category": [
-        "Serie A",
-        "Bundesliga",
-        "Experter"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://bulinews.com/i/1280/23303.jpg",
-      "sources": [
-        {
-          "name": "Bulinews",
-          "url": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest?bn_feed_preview=1798206360.1f36e94430411c8bb5e8e2c9742d14fb52f8a81977d581f78e47fd56008cc71b"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Bulinews",
-        "url": "https://bulinews.com/juranovic-leave-union-berlin-january-serie-clubs-and-sheffield-united-showing-interest?bn_feed_preview=1798206360.1f36e94430411c8bb5e8e2c9742d14fb52f8a81977d581f78e47fd56008cc71b"
-      },
-      "byline": "Eskender Tamrat",
-      "confirmed_by": [],
-      "id": "juranovi-could-leave-union-berlin-in-january-as-serie-a-clubs-and-sheffield-united-showing"
     },
     {
       "published_at": "2026-12-25T06:09:53+00:00",
@@ -1914,113 +2015,32 @@
       "id": "harry-kane-and-the-gamble-that-paid-off-to-make-him-the-best-in-the-world"
     },
     {
-      "published_at": "2026-12-24T07:00:00+00:00",
-      "updated_at": "2026-12-24T07:00:00+00:00",
-      "title": "Il Canonieres Julrim",
-      "summary": "Så var det åter dags för årets poetiska höjdpunkt, eller dess absoluta botten, men oavsett, här kommer de traditionella julrimmen från Himmelriket",
+      "published_at": "2026-12-23T12:12:00+00:00",
+      "updated_at": "2026-12-23T12:12:00+00:00",
+      "title": "Officiellt: Hincapie förlänger med Arsenal",
+      "summary": "Officiellt: Hincapie förlänger med Arsenal Fotbollskanalen",
       "category": [
-        "Sverige"
+        "Sverige",
+        "Premier League"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/52014.jpg",
+      "club": "arsenal",
+      "image": "",
       "sources": [
         {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/il-canonieres-julrim-704385"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWk9uVzByQ1E2X2Vja1pVS2R2cldVV0RwakpJWU9vS0FZVkZKSllPVTR5M1hUV1VtNGdEVmY5cU9hWEJvYmVxY3lnV2t6V2ZLLVZDenRubF8tQ1g1TWdfU1FLSDVjYlB0R01QLThjMWE3VG5CQWZUZ0ZyeTdsUW9TUDA0VTNkZVR4c3JodVkwS3JyR2dibDRtcll2RXo?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/il-canonieres-julrim-704385"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWk9uVzByQ1E2X2Vja1pVS2R2cldVV0RwakpJWU9vS0FZVkZKSllPVTR5M1hUV1VtNGdEVmY5cU9hWEJvYmVxY3lnV2t6V2ZLLVZDenRubF8tQ1g1TWdfU1FLSDVjYlB0R01QLThjMWE3VG5CQWZUZ0ZyeTdsUW9TUDA0VTNkZVR4c3JodVkwS3JyR2dibDRtcll2RXo?oc=5"
       },
       "confirmed_by": [],
-      "id": "il-canonieres-julrim"
-    },
-    {
-      "published_at": "2026-12-23T20:31:35+00:00",
-      "updated_at": "2026-12-23T20:31:35+00:00",
-      "title": "Silly Season! 2026-12-23! UPPDATERAD!",
-      "summary": "Detta är en av sammanställning över ÖIS Silly-Season inför säsongen 2027. Senaste nyheterna är markerade i rött.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/7ErbarECCMTiBk9kvrFa6VJyClLnfY1wfoOvUyYj.png",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/silly-season-704270"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/silly-season-704270"
-      },
-      "confirmed_by": [],
-      "id": "silly-season-2026-12-23-uppdaterad"
-    },
-    {
-      "published_at": "2026-12-23T19:33:45+00:00",
-      "updated_at": "2026-12-23T19:33:45+00:00",
-      "title": "Spelarbetyg 2026: Mittfältare och anfallare",
-      "summary": "I denna text betygsätts IFK Värnamos mittfältare och offensiva spelare utifrån deras prestationer under säsongen. Genomgången visar ett lag som präglats av ojämnhet, begränsat samspel och svårigheter att skapa ett varierat anfallsspel. Tränarbytet har dessutom inneburit förändrade förutsättningar för flera spelare, både vad gäller roller och speltid.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/RW5s6GJJbxlgg88soMBquMaREOb2dKNcBDRjTzG0.jpg",
-      "sources": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/spelarbetyg-2026-mittfaltare-och-anfallare-704464"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/spelarbetyg-2026-mittfaltare-och-anfallare-704464"
-      },
-      "confirmed_by": [],
-      "id": "spelarbetyg-2026-mittf-ltare-och-anfallare"
-    },
-    {
-      "published_at": "2026-12-23T13:00:33+00:00",
-      "updated_at": "2026-12-23T13:00:33+00:00",
-      "title": "‘Shut up and start pedalling’: Gattuso’s Lazio cast-offs ride to Supercoppa glory | Nicky Bandini",
-      "summary": "Win against Inter shows how far the Serie A leaders have come since a humiliating start to head coach’s reign in August Four months have passed since Lazio were knocked out of the Coppa Italia by Mantova. It was the first official game of Gennaro Gattuso’s tenure as manager, which many people assumed would be short. The Biancocelesti had played the final of that same competition in May but now could not even beat a Serie B team at home.",
-      "category": [
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/887fbee22fc3a173e8b8838cc7bf3c1dad05dd67/502_0_6602_5283/master/6602.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=199188db9cbf880de38cd0338ac8122d",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/23/lazio-revival-gennaro-gattuso-supercoppa-italiana-inter"
-      },
-      "byline": "Nicky Bandini",
-      "confirmed_by": [],
-      "id": "shut-up-and-start-pedalling-gattuso-s-lazio-cast-offs-ride-to-supercoppa-glory-nicky-bandi"
+      "id": "officiellt-hincapie-f-rl-nger-med-arsenal"
     },
     {
       "published_at": "2026-12-23T10:00:31+00:00",
@@ -2081,37 +2101,38 @@
       "id": "atl-tico-end-2026-third-after-bala-dos-win-as-simeone-s-contract-stays-unresolved"
     },
     {
-      "published_at": "2026-12-22T14:00:00+00:00",
-      "updated_at": "2026-12-22T14:00:00+00:00",
-      "title": "FFF börjar borta mot AIK!",
-      "summary": "Spelordningen för Allsvenskan 2027 är nu klar. FFF ställs mot följande motstånd i de 30 omgångarna:",
+      "published_at": "2026-12-23T06:31:00+00:00",
+      "updated_at": "2026-12-23T06:31:00+00:00",
+      "title": "Uppgifter: Hammarby i kontakt om Eliasson-värvning",
+      "summary": "Uppgifter: Hammarby i kontakt om Eliasson-värvning Fotbollskanalen",
       "category": [
-        "Sverige"
+        "Sverige",
+        "Transfer"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://imgk.svenskafans.com/articlemedia/image-original/bl5myBD0y4ijuylc4GPI2bdoOuXQBKUQcJtlR511.jpg",
+      "image": "",
       "sources": [
         {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/fff-borjar-borta-mot-aik-704454"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/fff-borjar-borta-mot-aik-704454"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
       },
       "confirmed_by": [],
-      "id": "fff-b-rjar-borta-mot-aik"
+      "id": "uppgifter-hammarby-i-kontakt-om-eliasson-v-rvning"
     },
     {
-      "published_at": "2026-12-22T12:21:58+00:00",
-      "updated_at": "2026-12-22T12:21:58+00:00",
-      "title": "Svartvit silly season 2027: Nytt nybygge på gång på nytt",
-      "summary": "I vinter kommer spelare komma till ÖSK och andra kommer lämna. Här kan ni följa alla rykten och klara övergångar inför säsongen 2027",
+      "published_at": "2026-12-22T21:35:00+00:00",
+      "updated_at": "2026-12-22T21:35:00+00:00",
+      "title": "Lindell klar för Woody's FC",
+      "summary": "Read the full report at Fotbollskanalen.",
       "category": [
         "Sverige"
       ],
@@ -2122,17 +2143,17 @@
       "image": "",
       "sources": [
         {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/2022-det-svartvita-bygget-ar-snart-komplett-564581"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "SvenskaFans",
-        "url": "https://www.svenskafans.com/fotboll/2022-det-svartvita-bygget-ar-snart-komplett-564581"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOWlQtNlpfZHVBS2hBZ3VwVmY3NWFSNS1lN1RlZ21pZE4wZmhYWk1TZVh2WWNDMXI0dGNPbkEydjJiZlpPdGVnVTRTYTBMUjNCeEVudGRqaHdNNnJxMmtEUVJhenFDSTFpY0RORHhlckZmeUV4SExNUkc0SHZjUGdTeE0wdkN0QQ?oc=5"
       },
       "confirmed_by": [],
-      "id": "svartvit-silly-season-2027-nytt-nybygge-p-g-ng-p-nytt"
+      "id": "lindell-klar-f-r-woody-s-fc"
     }
   ]
 }
