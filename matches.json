@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:45:19.616406+00:00",
+  "updated_at": "2026-12-30T06:46:06.626922+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -1688,7 +1688,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
+      "source_updated_at": "2026-12-30T06:46:06.626922+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -3071,7 +3071,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
+      "source_updated_at": "2026-12-30T06:46:06.626922+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -4893,7 +4893,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
+      "source_updated_at": "2026-12-30T06:46:06.626922+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -5916,10 +5916,186 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-565918",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-13T17:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 719,
+            "name": "SV 07 Elversberg",
+            "short_name": "Elversberg",
+            "crest": "https://crests.football-data.org/719.png",
+            "position": 7,
+            "points": 20,
+            "played": 14,
+            "form": [
+              "L",
+              "L",
+              "W",
+              "W",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 19,
+            "name": "Eintracht Frankfurt",
+            "short_name": "Frankfurt",
+            "crest": "https://crests.football-data.org/19.png",
+            "position": 8,
+            "points": 20,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "W",
+              "D",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-565912",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-13T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 17,
+            "name": "SC Freiburg",
+            "short_name": "Freiburg",
+            "crest": "https://crests.football-data.org/17.png",
+            "position": 2,
+            "points": 30,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "D",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 7,
+            "name": "Hamburger SV",
+            "short_name": "HSV",
+            "crest": "https://crests.football-data.org/7.png",
+            "position": 14,
+            "points": 17,
+            "played": 14,
+            "form": [
+              "L",
+              "D",
+              "W",
+              "L",
+              "D"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-565915",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-13T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 28,
+            "name": "1. FC Union Berlin",
+            "short_name": "Union Berlin",
+            "crest": "https://crests.football-data.org/28.png",
+            "position": 17,
+            "points": 7,
+            "played": 14,
+            "form": [
+              "L",
+              "L",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 29,
+            "name": "SC Paderborn 07",
+            "short_name": "SC Paderborn",
+            "crest": "https://crests.football-data.org/29.png",
+            "position": 15,
+            "points": 13,
+            "played": 14,
+            "form": [
+              "L",
+              "W",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
+        },
+        {
+          "id": "fd-565916",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-13T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 5,
+            "name": "FC Bayern München",
+            "short_name": "Bayern",
+            "crest": "https://crests.football-data.org/5.png",
+            "position": 4,
+            "points": 29,
+            "played": 14,
+            "form": [
+              "D",
+              "D",
+              "W",
+              "L",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 3,
+            "name": "Bayer 04 Leverkusen",
+            "short_name": "Leverkusen",
+            "crest": "https://crests.football-data.org/3.png",
+            "position": 1,
+            "points": 31,
+            "played": 14,
+            "form": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
+      "source_updated_at": "2026-12-30T06:46:06.626922+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -6216,7 +6392,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://crests.football-data.org/535.png",
+          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
           "position": 13,
           "points": 15,
           "form": [
@@ -6769,7 +6945,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-29T23:45:19.616406+00:00",
+      "source_updated_at": "2026-12-30T06:46:06.626922+00:00",
       "source_status": "fresh"
     }
   }
