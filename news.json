@@ -1,10 +1,65 @@
 {
-  "updated_at": "2026-12-30T00:40:02.886544+00:00",
+  "updated_at": "2026-12-30T07:55:26.520374+00:00",
   "source_health": {
     "failed": 2,
     "total": 14
   },
   "items": [
+    {
+      "published_at": "2026-12-30T06:53:25+00:00",
+      "updated_at": "2026-12-30T06:53:25+00:00",
+      "title": "Uppgifter: Isaksen-bud nobbat",
+      "summary": "Uppgifter: Isaksen-bud nobbat Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0FlS2hFck55eDZvakc0eS13bHRScFNVZ3JaRUFfcHpIYURqY2F1a0U0c1BRb2pVaXFPWkh2MHlXdlR6VjNQTWM3T1JUUTdWejRlOC1zcTQ1NWpGOVp6b0NiUVVnQzhtS0FlU2tnQjJZTEN4ZURFV2dYSGRfLXZsS1VxZmViNWs?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPU0FlS2hFck55eDZvakc0eS13bHRScFNVZ3JaRUFfcHpIYURqY2F1a0U0c1BRb2pVaXFPWkh2MHlXdlR6VjNQTWM3T1JUUTdWejRlOC1zcTQ1NWpGOVp6b0NiUVVnQzhtS0FlU2tnQjJZTEN4ZURFV2dYSGRfLXZsS1VxZmViNWs?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-isaksen-bud-nobbat"
+    },
+    {
+      "published_at": "2026-12-30T06:00:14+00:00",
+      "updated_at": "2026-12-30T06:00:14+00:00",
+      "title": "The alternative 2026 sports awards: quotes, gaffes and animal cameos",
+      "summary": "The best and worst of 2026 – featuring Manchester City’s budget, 53 red cards and a duck who met the president “Tuesday will be Power Plant Day, and Bridge Day … There will be nothing like it!!! Open the Fuckin’ Strait, you crazy bastards, or you’ll be living in Hell – JUST WATCH! Praise be to Allah” – Fifa peace prize winner , Easter Sunday .",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://i.guim.co.uk/img/media/3c56f73f262d599678e97f272981964af23e066a/0_0_15000_12000/master/15000.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=be0a1863bd6e0406a5b5bcd2e187af81",
+      "sources": [
+        {
+          "name": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "The Guardian",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos"
+      },
+      "byline": "David Hills",
+      "confirmed_by": [],
+      "id": "the-alternative-2026-sports-awards-quotes-gaffes-and-animal-cameos"
+    },
     {
       "published_at": "2026-12-29T23:53:50+00:00",
       "updated_at": "2026-12-29T23:53:50+00:00",
@@ -324,60 +379,6 @@
       "id": "burnley-finally-win-their-first-home-game-of-2026-at-the-last-time-of-asking"
     },
     {
-      "published_at": "2026-12-29T21:45:00+00:00",
-      "updated_at": "2026-12-29T21:45:00+00:00",
-      "title": "Millwall hit back to beat Portsmouth in thriller",
-      "summary": "Two late goals from Tairyk Arconte completed a dramatic comeback as Millwall stunned Portsmouth 4-2 in a thrilling Championship clash at The Den",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-efl-millwall-portsmouth_7443978.jpg?20261229214618&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/millwall-vs-portsmouth/report/560779"
-      },
-      "confirmed_by": [],
-      "id": "millwall-hit-back-to-beat-portsmouth-in-thriller"
-    },
-    {
-      "published_at": "2026-12-29T21:45:00+00:00",
-      "updated_at": "2026-12-29T21:45:00+00:00",
-      "title": "Wolves drop out of top two after draw at Watford",
-      "summary": "Wolves were booed off by their travelling fans after a gritty 0-0 draw at Watford, their fourth game without a win",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-watford-wolves_7443934.jpg?20261229211259&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/watford-vs-wolverhampton-wanderers/report/560783"
-      },
-      "confirmed_by": [],
-      "id": "wolves-drop-out-of-top-two-after-draw-at-watford"
-    },
-    {
       "id": "youtube-UxSaTHhY7zk",
       "title": "OLISE BOMBA: THE TRUTH! BIG CASE: LEAVING IN 2027! CHERKI, DONNARUMMA, FLORENTINO, REAL AND PSG…",
       "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
@@ -405,31 +406,58 @@
       "language": "en"
     },
     {
-      "published_at": "2026-12-29T21:30:00+00:00",
-      "updated_at": "2026-12-29T21:30:00+00:00",
-      "title": "Bottom side Preston stun West Brom with six-goal thrashing",
-      "summary": "Preston turned the form book on its head to thrash West Brom 6-0 in the Sky Bet Championship at The Hawthorns",
+      "published_at": "2026-12-29T21:39:00+00:00",
+      "updated_at": "2026-12-29T21:39:00+00:00",
+      "title": "Middlesbrough skapar avstånd i tabellen",
+      "summary": "Middlesbrough skapar avstånd i tabellen Fotbollskanalen",
       "category": [
-        "Football"
+        "Sverige"
       ],
       "status": "Reported",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "https://e0.365dm.com/26/12/1600x900/skysports-preston-north-end_7444015.jpg?20261229215710&outputformat=webp",
+      "image": "",
       "sources": [
         {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784"
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGRwYjNFMGFOTlNSVU1PRTQ2dWxVczRlZDJJbXhuaExkMFF6U1JqV2RqYWs0UENiZERRM1k3cXRTdkQ3d0pfcFA4eGhLUTRCWlZKczNzdGhqaEFSYjNPQjFwNWlWbVU3VGFBTUVUT29iTjN0S19lTHBRSUJzV3hxSFIxUzk5dVVPRkdvTDA2Mnd0Zw?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/west-bromwich-albion-vs-preston-north-end/report/560784"
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGRwYjNFMGFOTlNSVU1PRTQ2dWxVczRlZDJJbXhuaExkMFF6U1JqV2RqYWs0UENiZERRM1k3cXRTdkQ3d0pfcFA4eGhLUTRCWlZKczNzdGhqaEFSYjNPQjFwNWlWbVU3VGFBTUVUT29iTjN0S19lTHBRSUJzV3hxSFIxUzk5dVVPRkdvTDA2Mnd0Zw?oc=5"
       },
       "confirmed_by": [],
-      "id": "bottom-side-preston-stun-west-brom-with-six-goal-thrashing"
+      "id": "middlesbrough-skapar-avst-nd-i-tabellen"
+    },
+    {
+      "published_at": "2026-12-29T21:39:00+00:00",
+      "updated_at": "2026-12-29T21:39:00+00:00",
+      "title": "Burnleys mardrömssvit bruten - vann på hemmaplan",
+      "summary": "Burnleys mardrömssvit bruten - vann på hemmaplan Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDM5NlpLVDBwek5xeS1NYzRjWExYWDN4V1NmMC1lVGkwMmVhWjE3YTQyUy1ybWVCelFJbDNSLU5iU29MNHVRZlJUYmhfcDNaUWQ3MWxEbTdITnB1V2FQZ01VRXNGWG9XcFQzWk8zaUhVeXJySFJWMDVybGp6NGhUeXFwa0J1RXdEZEln?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxONDM5NlpLVDBwek5xeS1NYzRjWExYWDN4V1NmMC1lVGkwMmVhWjE3YTQyUy1ybWVCelFJbDNSLU5iU29MNHVRZlJUYmhfcDNaUWQ3MWxEbTdITnB1V2FQZ01VRXNGWG9XcFQzWk8zaUhVeXJySFJWMDVybGp6NGhUeXFwa0J1RXdEZEln?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "burnleys-mardr-mssvit-bruten-vann-p-hemmaplan"
     },
     {
       "published_at": "2026-12-29T21:27:00+00:00",
@@ -517,33 +545,6 @@
       "id": "rulli-justifies-donnarumma-call-but-man-city-fail-to-put-pressure-on-arsenal"
     },
     {
-      "published_at": "2026-12-29T19:49:49+00:00",
-      "updated_at": "2026-12-29T19:49:49+00:00",
-      "title": "Andersson: \"Hade jag varit kvar hade Djurgården vunnit SM-guld\" - Allsvenskan",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9qYVp0ZmtSZWd5UkpDLWhYU3BpeV9hM2dmb0ZnaEJDbFRvOVdLbTFjallWV3lMYS1Fa1ZKa1lwQlI4c3FOV2lHMDFGTThpaEZOVnlwMlNpeXZmcXZfczFoQktHZ1hXcWtuUTJzZkJFT2hRSW9iNGZNeUtxOER3UnFOLV9kck1aSzdGUW5WeFhIcFFJMFVMa0VjQUZEZEwxcUVHM095QjB4Y01yNFZkTWVB?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSU9qYVp0ZmtSZWd5UkpDLWhYU3BpeV9hM2dmb0ZnaEJDbFRvOVdLbTFjallWV3lMYS1Fa1ZKa1lwQlI4c3FOV2lHMDFGTThpaEZOVnlwMlNpeXZmcXZfczFoQktHZ1hXcWtuUTJzZkJFT2hRSW9iNGZNeUtxOER3UnFOLV9kck1aSzdGUW5WeFhIcFFJMFVMa0VjQUZEZEwxcUVHM095QjB4Y01yNFZkTWVB?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "andersson-hade-jag-varit-kvar-hade-djurg-rden-vunnit-sm-guld-allsvenskan"
-    },
-    {
       "published_at": "2026-12-29T19:46:06+00:00",
       "updated_at": "2026-12-29T19:46:06+00:00",
       "title": "Le Normand intriguing Inter idea or Coppola swap with Paris FC",
@@ -571,33 +572,6 @@
       "byline": "Susy Campanale",
       "confirmed_by": [],
       "id": "le-normand-intriguing-inter-idea-or-coppola-swap-with-paris-fc"
-    },
-    {
-      "published_at": "2026-12-29T19:45:00+00:00",
-      "updated_at": "2026-12-29T19:45:00+00:00",
-      "title": "Middlesbrough drar i väg i tabellen efter ny seger",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGRwYjNFMGFOTlNSVU1PRTQ2dWxVczRlZDJJbXhuaExkMFF6U1JqV2RqYWs0UENiZERRM1k3cXRTdkQ3d0pfcFA4eGhLUTRCWlZKczNzdGhqaEFSYjNPQjFwNWlWbVU3VGFBTUVUT29iTjN0S19lTHBRSUJzV3hxSFIxUzk5dVVPRkdvTDA2Mnd0Zw?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWGRwYjNFMGFOTlNSVU1PRTQ2dWxVczRlZDJJbXhuaExkMFF6U1JqV2RqYWs0UENiZERRM1k3cXRTdkQ3d0pfcFA4eGhLUTRCWlZKczNzdGhqaEFSYjNPQjFwNWlWbVU3VGFBTUVUT29iTjN0S19lTHBRSUJzV3hxSFIxUzk5dVVPRkdvTDA2Mnd0Zw?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "middlesbrough-drar-i-v-g-i-tabellen-efter-ny-seger"
     },
     {
       "published_at": "2026-12-29T19:25:32+00:00",
@@ -987,10 +961,10 @@
       "id": "report-lucca-agreement-reached-between-napoli-and-genoa"
     },
     {
-      "published_at": "2026-12-29T15:51:00+00:00",
-      "updated_at": "2026-12-29T15:51:00+00:00",
-      "title": "Norsk media: Två Hammarby-bud på Alvheim",
-      "summary": "Norsk media: Två Hammarby-bud på Alvheim Fotbollskanalen",
+      "published_at": "2026-12-29T16:06:38+00:00",
+      "updated_at": "2026-12-29T16:06:38+00:00",
+      "title": "Näringskedjan, mellandagsintervju med ordförande Peter Svensson",
+      "summary": "Vi är i mellandagarna och det betyder för ARAR:s del såklart att det är dags för det långa, utförliga samtalet. Ordförande och sportchef Peter Svenssons state of the union om ni så vill",
       "category": [
         "Sverige"
       ],
@@ -998,20 +972,20 @@
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/2090008.jpg",
       "sources": [
         {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGNQb2V1U2xJdGNnS200THhaYmVkLWh2LWFIbmxQOENVd1FQQW5LRGU5bjBzU19vSTk2UE5ReGNNdHV4bUc4b2xlbkxIX3hmV1FDcDlpb1E5NEFNQ3pwMDF6TUZ4UEROTlRVUFZpdXRidkVORTNtcGg4VVprZGVZdEpiVlBiVUpicDVnYkhrRGhfQlNBUWc?oc=5"
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/naringskedjan-mellandagsintervju-med-ordforande-peter-svensson-704538"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOGNQb2V1U2xJdGNnS200THhaYmVkLWh2LWFIbmxQOENVd1FQQW5LRGU5bjBzU19vSTk2UE5ReGNNdHV4bUc4b2xlbkxIX3hmV1FDcDlpb1E5NEFNQ3pwMDF6TUZ4UEROTlRVUFZpdXRidkVORTNtcGg4VVprZGVZdEpiVlBiVUpicDVnYkhrRGhfQlNBUWc?oc=5"
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/naringskedjan-mellandagsintervju-med-ordforande-peter-svensson-704538"
       },
       "confirmed_by": [],
-      "id": "norsk-media-tv-hammarby-bud-p-alvheim"
+      "id": "n-ringskedjan-mellandagsintervju-med-ordf-rande-peter-svensson"
     },
     {
       "published_at": "2026-12-29T14:59:33+00:00",
@@ -1205,6 +1179,33 @@
       "id": "bayern-prodigy-linked-with-chelsea-and-arsenal-hit-by-fresh-injury-blow"
     },
     {
+      "published_at": "2026-12-29T09:54:00+00:00",
+      "updated_at": "2026-12-29T09:54:00+00:00",
+      "title": "Uppgifter: Kannegaard väldigt nära Falkenbergs FF",
+      "summary": "FFF uppges vara på väg att värva försvarare. Enligt uppgifter är den danske mittbacken Mikkel Kannegaard detaljer från att skriva på för klubben",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://imgk.svenskafans.com/articlemedia/image-original/eRN0UyTSIWmY3wc10bOibtsqwXxJnXvAyVzXWL7p.jpg",
+      "sources": [
+        {
+          "name": "SvenskaFans",
+          "url": "https://www.svenskafans.com/fotboll/uppgifter-kannegaard-valdigt-nara-falkenbergs-ff-704529"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "SvenskaFans",
+        "url": "https://www.svenskafans.com/fotboll/uppgifter-kannegaard-valdigt-nara-falkenbergs-ff-704529"
+      },
+      "confirmed_by": [],
+      "id": "uppgifter-kannegaard-v-ldigt-n-ra-falkenbergs-ff"
+    },
+    {
       "published_at": "2026-12-29T08:15:00+00:00",
       "updated_at": "2026-12-29T08:15:00+00:00",
       "title": "Sané's brother next to leave Braunschweig after Duisburg-bound Ba and New York City loanee Mijatović",
@@ -1232,34 +1233,6 @@
       "byline": "Eskender Tamrat",
       "confirmed_by": [],
       "id": "san-s-brother-next-to-leave-braunschweig-after-duisburg-bound-ba-and-new-york-city-loanee-"
-    },
-    {
-      "published_at": "2026-12-29T08:00:43+00:00",
-      "updated_at": "2026-12-29T08:00:43+00:00",
-      "title": "Donnarumma’s yips leaves reluctant Maresca with no choice but to act | John Brewin",
-      "summary": "Having initially defended his goalkeeper, Manchester City manager cannot allow his error-strewn run to continue Gianluigi Donnarumma’s dose of the goalkeeping yips throws up a series of questions. First, just who is Gerónimo Rulli, the backup Manchester City keeper in line to replace the Italian? Anyone asking may recognise a familiar face, even if they have not caught his appearances in the Carabao Cup this season.",
-      "category": [
-        "Football"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://i.guim.co.uk/img/media/4c178a50d00c81b7e5a755cd565c14261782e028/337_0_2442_1953/master/2442.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctb3BpbmlvbnMucG5n&enable=upscale&s=e3b741529ab1955656e3d5cf155e1931",
-      "sources": [
-        {
-          "name": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "The Guardian",
-        "url": "https://www.theguardian.com/football/2026/dec/29/gianluigi-donnarumma-mistakes-errors-manchester-city-enzo-maresca"
-      },
-      "byline": "John Brewin",
-      "confirmed_by": [],
-      "id": "donnarumma-s-yips-leaves-reluctant-maresca-with-no-choice-but-to-act-john-brewin"
     },
     {
       "id": "youtube-4n9Ovg_dNoM",
@@ -1543,6 +1516,33 @@
       "id": "official-greuther-f-rth-dismiss-heiko-vogel-with-replacement-already-lined-up"
     },
     {
+      "published_at": "2026-12-28T18:00:00+00:00",
+      "updated_at": "2026-12-28T18:00:00+00:00",
+      "title": "PL Predictions: How will your team fare this midweek?",
+      "summary": "Our top tipster Lewis Jones, aka Jones Knows, provides his analysis and betting insight across the Premier League",
+      "category": [
+        "Football"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/26/10/1600x900/skysports-premier-league-predictions_7385438.jpg?20261024123906&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/news/11095/13627892/premier-league-predictions-jones-knows-best-bets-manchester-united-vs-sunderland-aston-villa-vs-liverpool-and-more"
+      },
+      "confirmed_by": [],
+      "id": "pl-predictions-how-will-your-team-fare-this-midweek"
+    },
+    {
       "published_at": "2026-12-28T17:54:04+00:00",
       "updated_at": "2026-12-28T17:54:04+00:00",
       "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
@@ -1570,6 +1570,33 @@
       "byline": "Jacob Steinberg and Ben Fisher",
       "confirmed_by": [],
       "id": "ipswich-in-advanced-talks-with-carlos-corber-n-over-becoming-head-coach"
+    },
+    {
+      "published_at": "2026-12-28T15:38:03+00:00",
+      "updated_at": "2026-12-28T15:38:03+00:00",
+      "title": "Klart: AIK går bet på Stjopin - klar för Falkirk",
+      "summary": "Klart: AIK går bet på Stjopin - klar för Falkirk Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxMQ1NkVVhDOXBjeU02OG9jOXNTMHdUMWc2UHVGTlNpNVYySkhjdHFBdDFQT2d4aU1YQ1V6Z3d0ODU3LWZKTkVQX242dXlNY2l3OS15TWNHYlRKTGRWUklxbXBlUk9GZ1duc19PYWZpZWxqNkNLdlF3YUNOLTdHZ0Fwdmt3Tkt1MXVpVA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxMQ1NkVVhDOXBjeU02OG9jOXNTMHdUMWc2UHVGTlNpNVYySkhjdHFBdDFQT2d4aU1YQ1V6Z3d0ODU3LWZKTkVQX242dXlNY2l3OS15TWNHYlRKTGRWUklxbXBlUk9GZ1duc19PYWZpZWxqNkNLdlF3YUNOLTdHZ0Fwdmt3Tkt1MXVpVA?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-aik-g-r-bet-p-stjopin-klar-f-r-falkirk"
     },
     {
       "published_at": "2026-12-28T14:00:21+00:00",
@@ -1992,6 +2019,33 @@
       "id": "richarlison-l-mnar-tottenham-klar-f-r-salahs-klubb"
     },
     {
+      "published_at": "2026-12-24T11:19:00+00:00",
+      "updated_at": "2026-12-24T11:19:00+00:00",
+      "title": "Klart: Penders förlänger",
+      "summary": "Read the full report at Fotbollskanalen.",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWZMWExUcW9STUMzTkhDWjRZbERYMFFFcDlOSFhVLUZCOVl5dGF2ZHdWQTFxN1JpRGJqYXpXYXRuSUpPcWlOd3lQMS1CN19mVjBMLWktTlJxeE56dEdWazVpY2NkbXhTQlBpTmRZRkdIWENaNUQzNGxMYXNoMWxITg?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPYWZMWExUcW9STUMzTkhDWjRZbERYMFFFcDlOSFhVLUZCOVl5dGF2ZHdWQTFxN1JpRGJqYXpXYXRuSUpPcWlOd3lQMS1CN19mVjBMLWktTlJxeE56dEdWazVpY2NkbXhTQlBpTmRZRkdIWENaNUQzNGxMYXNoMWxITg?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-penders-f-rl-nger"
+    },
+    {
       "published_at": "2026-12-24T08:28:46+00:00",
       "updated_at": "2026-12-24T08:28:46+00:00",
       "title": "Barcelona extend Marc Bernal’s contract to 2031 during Flick’s longest winning run",
@@ -2132,63 +2186,6 @@
       "byline": "Tom Garry",
       "confirmed_by": [],
       "id": "chelsea-decide-the-best-option-to-replace-sam-kerr-is-to-sign-sam-kerr"
-    },
-    {
-      "published_at": "2026-12-23T07:18:28+00:00",
-      "updated_at": "2026-12-23T07:18:28+00:00",
-      "title": "Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved",
-      "summary": "Atlético Madrid beat Celta 2-0 at Balaídos to end a four-game winless run and close 2026 third in LaLiga. The win came days before Diego Simeone's 15th anniversary in charge, with his renewal still unsettled. The post Atlético end 2026 third after Balaídos win as Simeone’s contract stays unresolved appeared first on Football España",
-      "category": [
-        "La Liga",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.football-espana.net/wp-content/uploads/2026/12/football-1.jpg",
-      "sources": [
-        {
-          "name": "Football España",
-          "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football España",
-        "url": "https://www.football-espana.net/2026/12/23/atletico-end-2026-third-after-balaidos-win-as-simeones-contract-stays-unresolved"
-      },
-      "byline": "Football España Editor",
-      "confirmed_by": [],
-      "id": "atl-tico-end-2026-third-after-bala-dos-win-as-simeone-s-contract-stays-unresolved"
-    },
-    {
-      "published_at": "2026-12-23T06:31:00+00:00",
-      "updated_at": "2026-12-23T06:31:00+00:00",
-      "title": "Uppgifter: Hammarby i kontakt om Eliasson-värvning",
-      "summary": "Uppgifter: Hammarby i kontakt om Eliasson-värvning Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS1N4Y0ViOS00TTlwdFIzSm15Q3pfbkNOcEduNFdKUHQwcFRWaWR6NllCbFhQd0VmNHhvMmJRMlVXS1dsQjZYZko1eUppcmJ1TldieFcxeFVlNUN0ZDJLVERFT1pGUkFVVXg1ZGNCV0lxYlcxXzJ4dTFpUHVCb04zRWNWcW55NWpoODZweEZMM3lMa3Q4d0dWY2NmekJjRUNMT3NJ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "uppgifter-hammarby-i-kontakt-om-eliasson-v-rvning"
     }
   ]
 }
