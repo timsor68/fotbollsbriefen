@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T23:44:38.555253+00:00",
+  "updated_at": "2026-12-31T06:44:23.365663+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -1380,7 +1380,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-30T23:44:38.555253+00:00",
+      "source_updated_at": "2026-12-31T06:44:23.365663+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -2763,7 +2763,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-30T23:44:38.555253+00:00",
+      "source_updated_at": "2026-12-31T06:44:23.365663+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -4585,7 +4585,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-30T23:44:38.555253+00:00",
+      "source_updated_at": "2026-12-31T06:44:23.365663+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -5784,10 +5784,54 @@
           },
           "h2h": null,
           "source": "football-data.org"
+        },
+        {
+          "id": "fd-565913",
+          "league": "Bundesliga",
+          "utc_kickoff": "2027-01-14T19:30:00Z",
+          "kickoff_confirmed": true,
+          "matchday": 16,
+          "venue": null,
+          "home": {
+            "id": 6,
+            "name": "FC Schalke 04",
+            "short_name": "Schalke",
+            "crest": "https://crests.football-data.org/6.png",
+            "position": 16,
+            "points": 13,
+            "played": 14,
+            "form": [
+              "D",
+              "L",
+              "L",
+              "W",
+              "W"
+            ],
+            "table_size": 18
+          },
+          "away": {
+            "id": 12,
+            "name": "SV Werder Bremen",
+            "short_name": "Bremen",
+            "crest": "https://crests.football-data.org/12.png",
+            "position": 9,
+            "points": 19,
+            "played": 14,
+            "form": [
+              "W",
+              "D",
+              "L",
+              "L",
+              "L"
+            ],
+            "table_size": 18
+          },
+          "h2h": null,
+          "source": "football-data.org"
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-30T23:44:38.555253+00:00",
+      "source_updated_at": "2026-12-31T06:44:23.365663+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -6637,7 +6681,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2026-12-30T23:44:38.555253+00:00",
+      "source_updated_at": "2026-12-31T06:44:23.365663+00:00",
       "source_status": "fresh"
     }
   }
