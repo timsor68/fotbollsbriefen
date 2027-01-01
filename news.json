@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T23:39:16.690895+00:00",
+  "updated_at": "2027-01-01T23:40:17.949289+00:00",
   "source_health": {
-    "failed": 2,
+    "failed": 1,
     "total": 14
   },
   "items": [
@@ -87,6 +87,35 @@
       },
       "confirmed_by": [],
       "id": "my-family-received-death-threats-calvert-lewin"
+    },
+    {
+      "published_at": "2027-01-01T23:00:48+00:00",
+      "updated_at": "2027-01-01T23:00:48+00:00",
+      "title": "Transfer needs for the Premier League's Big Six, ranked by urgency",
+      "summary": "Some of the Big Six richest Premier League clubs need to make a January transfer more than the others. We rank who needs a move the most",
+      "category": [
+        "Premier League",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a4.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766164_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50925180/january-transfer-window-arsenal-liverpool-chelsea-man-united-city"
+      },
+      "byline": "Ryan O'Hanlon",
+      "confirmed_by": [],
+      "id": "transfer-needs-for-the-premier-league-s-big-six-ranked-by-urgency"
     },
     {
       "published_at": "2027-01-01T22:55:23+00:00",
@@ -254,61 +283,6 @@
       "id": "papers-man-utd-open-talks-for-defender-amid-psg-interest"
     },
     {
-      "published_at": "2027-01-01T22:00:00+00:00",
-      "updated_at": "2027-01-01T22:00:00+00:00",
-      "title": "Chelsea latest: Alonso explains FPL ban for staff and players",
-      "summary": "Chelsea transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-      "category": [
-        "Premier League"
-      ],
-      "status": "Reported",
-      "entity": "xabi-alonso",
-      "entity_type": "coaches",
-      "club": "chelsea",
-      "image": "https://e0.365dm.com/26/10/1600x900/skysports-chelsea-transfer_7378358.jpg?20261016150829&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13025497/chelsea-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      },
-      "confirmed_by": [],
-      "id": "chelsea-latest-alonso-explains-fpl-ban-for-staff-and-players"
-    },
-    {
-      "published_at": "2027-01-01T22:00:00+00:00",
-      "updated_at": "2027-01-01T22:00:00+00:00",
-      "title": "Villa latest: 'Roma in talks to sign Garnacho with loan set to be cut short'",
-      "summary": "Aston Villa transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-      "category": [
-        "Serie A",
-        "Transfer"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-aston-villa-news_7331919.jpg?20260826153826&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13025491/aston-villa-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      },
-      "confirmed_by": [],
-      "id": "villa-latest-roma-in-talks-to-sign-garnacho-with-loan-set-to-be-cut-short"
-    },
-    {
       "published_at": "2027-01-01T20:38:00+00:00",
       "updated_at": "2027-01-01T20:38:00+00:00",
       "title": "Klopp targets further success with Germany in 2027: \"We're not done yet\"",
@@ -368,6 +342,146 @@
       "id": "expected-return-dates-for-bayern-munich-s-injured-stars-revealed"
     },
     {
+      "published_at": "2027-01-01T19:53:09+00:00",
+      "updated_at": "2027-01-01T19:53:09+00:00",
+      "title": "Montréal rescind contract of Alexis Sánchez amid U of Chile reports",
+      "summary": "CF Montréal said on Friday that it has mutually agreed to terminate the contract of Alexis Sánchez amid reports that he will sign with Universidad de Chile",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a1.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766249_1080x1080_1%2D1.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50939643/montreal-rescind-contract-alexis-sanchez-u-chile"
+      },
+      "byline": "ESPN News Services",
+      "confirmed_by": [],
+      "id": "montr-al-rescind-contract-of-alexis-s-nchez-amid-u-of-chile-reports"
+    },
+    {
+      "published_at": "2027-01-01T19:53:09+00:00",
+      "updated_at": "2027-01-01T19:53:09+00:00",
+      "title": "Flick confirms Lamine Yamal fit for Barcelona vs. Espanyol",
+      "summary": "Barcelona manager Hansi Flick has confirmed that Lamine Yamal is available to start in Saturday's LaLiga derby match against Espanyol",
+      "category": [
+        "La Liga"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "barcelona",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766239_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50938487/flick-confirms-lamine-yamal-fit-barcelona-espanyol-derby"
+      },
+      "byline": "ESPN News Services",
+      "confirmed_by": [],
+      "id": "flick-confirms-lamine-yamal-fit-for-barcelona-vs-espanyol"
+    },
+    {
+      "published_at": "2027-01-01T19:53:08+00:00",
+      "updated_at": "2027-01-01T19:53:08+00:00",
+      "title": "Sundowns striker Sales dies aged 24 after head injury in training",
+      "summary": "Mamelodi Sundowns announced on Friday that Brazilian forward Arthur Sales has died aged 24, 13 days after sustaining a head injury in a collision during training",
+      "category": [
+        "Injury"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766241_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50938459/mamelodi-sundowns-arthur-sales"
+      },
+      "byline": "Leonard Solms",
+      "confirmed_by": [],
+      "id": "sundowns-striker-sales-dies-aged-24-after-head-injury-in-training"
+    },
+    {
+      "published_at": "2027-01-01T19:53:08+00:00",
+      "updated_at": "2027-01-01T19:53:08+00:00",
+      "title": "Pochettino: Man United must accept criticism from club's former stars",
+      "summary": "Mauricio Pochettino has said the Manchester United squad must accept criticism from the club's former stars",
+      "category": [
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766207_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50937693/manchester-united-criticism-club-ex-stars-pochettino"
+      },
+      "byline": "Rob Dawson",
+      "confirmed_by": [],
+      "id": "pochettino-man-united-must-accept-criticism-from-club-s-former-stars"
+    },
+    {
+      "published_at": "2027-01-01T19:53:08+00:00",
+      "updated_at": "2027-01-01T19:53:08+00:00",
+      "title": "Ashley Hatch joins Utah Royals after eight seasons with Washington Spirit",
+      "summary": "The Utah Royals on Friday announced they have signed forward Ashley Hatch through 2029 from the Washington Spirit in exchange for an international roster spot",
+      "category": [
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766262_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50939148/ashley-hatch-joins-utah-royals-8-seasons-washington-spirit"
+      },
+      "byline": "ESPN News Services",
+      "confirmed_by": [],
+      "id": "ashley-hatch-joins-utah-royals-after-eight-seasons-with-washington-spirit"
+    },
+    {
       "published_at": "2027-01-01T19:47:00+00:00",
       "updated_at": "2027-01-01T19:47:00+00:00",
       "title": "Union Berlin complete Selke signing",
@@ -423,34 +537,6 @@
       },
       "confirmed_by": [],
       "id": "brazilian-striker-sales-24-dies-after-suffering-head-injury-in-training"
-    },
-    {
-      "published_at": "2027-01-01T17:17:00+00:00",
-      "updated_at": "2027-01-01T17:17:00+00:00",
-      "title": "Liverpool latest: Van Dijk injury update ahead of Coventry game",
-      "summary": "Liverpool transfer news, rumours and gossip: Live updates and latest on deals, signings, loans and contracts",
-      "category": [
-        "Premier League",
-        "Injury"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "liverpool",
-      "image": "https://e0.365dm.com/26/08/1600x900/skysports-liverpool-club-blog_7326701.jpg?20260820165421&outputformat=webp",
-      "sources": [
-        {
-          "name": "Sky Sports",
-          "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Sky Sports",
-        "url": "https://www.skysports.com/football/live-blog/11095/13025501/liverpool-transfer-news-rumours-and-gossip-live-updates-and-latest-on-deals-signings-loans-and-contracts"
-      },
-      "confirmed_by": [],
-      "id": "liverpool-latest-van-dijk-injury-update-ahead-of-coventry-game"
     },
     {
       "published_at": "2027-01-01T17:13:53+00:00",
@@ -564,6 +650,36 @@
       "id": "arthur-sales-mamelodi-sundowns-brazilian-forward-dies-aged-24-after-training-collision"
     },
     {
+      "published_at": "2027-01-01T16:16:58+00:00",
+      "updated_at": "2027-01-01T16:16:58+00:00",
+      "title": "Transfer rumors, news: Barcelona, Man United eye Benfica's Vangelis Pavlidis",
+      "summary": "Manchester United are reportedly monitoring Myles Lewis-Skelly's situation at Arsenal.",
+      "category": [
+        "La Liga",
+        "Transfer",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "barcelona",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2027%2F0101%2Fr1766334_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50936180/transfer-rumors-news-barcelona-manchester-united-pavlidis"
+      },
+      "byline": "ESPN",
+      "confirmed_by": [],
+      "id": "transfer-rumors-news-barcelona-man-united-eye-benfica-s-vangelis-pavlidis"
+    },
+    {
       "published_at": "2027-01-01T15:44:39+00:00",
       "updated_at": "2027-01-01T15:44:39+00:00",
       "title": "Now not the time for Shaw and Maguire contract talks - Pochettino",
@@ -589,6 +705,35 @@
       },
       "confirmed_by": [],
       "id": "now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino"
+    },
+    {
+      "published_at": "2027-01-01T15:39:07+00:00",
+      "updated_at": "2027-01-01T15:39:07+00:00",
+      "title": "As JJ Gabriel joins Real Madrid, how have other rising teen stars fared at Bernabéu?",
+      "summary": "Real Madrid's high-profile teen signings have produced stars, flops and everything in between. How will JJ Gabriel cope on his arrival from Man United?",
+      "category": [
+        "La Liga",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "real-madrid",
+      "image": "https://a2.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F0512%2Fr1657348_1296x729_16%2D9.jpg",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50569291/jj-gabriel-real-madrid-transfers"
+      },
+      "byline": "Alex Kirkland",
+      "confirmed_by": [],
+      "id": "as-jj-gabriel-joins-real-madrid-how-have-other-rising-teen-stars-fared-at-bernab-u"
     },
     {
       "published_at": "2027-01-01T12:50:54+00:00",
@@ -700,33 +845,6 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "real-madrid-start-2027-without-courtois-and-endrick-after-training-ground-injuries"
-    },
-    {
-      "published_at": "2027-01-01T02:31:48+00:00",
-      "updated_at": "2027-01-01T02:31:48+00:00",
-      "title": "Klart: Parker-Price förlänger med Örgryte",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTFzVEpnLWhiemYwSmdkOTRmRnZqYnVKQjIyYXRucXdCSlhlY2lsVkp6WUx4M0RYVVRWTm11QVBSTWJ6VjBjaE1MbkFfem10ZFp6MmpyMkJ6dWp4bDdtZUdxbFZ4d2ZTU1FrV3Y1WEUxVFR1OXpWOFFYTTJGWlFlVl9wNzhwRElOM2FmS09UblFObFhDZmNV?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTFzVEpnLWhiemYwSmdkOTRmRnZqYnVKQjIyYXRucXdCSlhlY2lsVkp6WUx4M0RYVVRWTm11QVBSTWJ6VjBjaE1MbkFfem10ZFp6MmpyMkJ6dWp4bDdtZUdxbFZ4d2ZTU1FrV3Y1WEUxVFR1OXpWOFFYTTJGWlFlVl9wNzhwRElOM2FmS09UblFObFhDZmNV?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "klart-parker-price-f-rl-nger-med-rgryte"
     },
     {
       "published_at": "2027-01-01T02:15:57+00:00",
@@ -1015,6 +1133,35 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "klopp-hails-bayern-for-staying-in-title-race-after-incredibly-difficult-season-to-date"
+    },
+    {
+      "published_at": "2026-12-31T15:25:14+00:00",
+      "updated_at": "2026-12-31T15:25:14+00:00",
+      "title": "Key transfer questions Man United must answer this January",
+      "summary": "Kobbie Mainoo to go? Sign Robert Lewandowski? With relegation still a risk, what do Man United need?",
+      "category": [
+        "Transfer",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://a3.espncdn.com/combiner/i?img=%2Fphoto%2F2026%2F1231%2Fr1765900_1295x729_16%2D9.png",
+      "sources": [
+        {
+          "name": "ESPN",
+          "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "ESPN",
+        "url": "https://www.espn.com/soccer/story/_/id/50911361/manchester-united-january-transfers-signings-exits"
+      },
+      "byline": "Mark Ogden and Gabriele Marcotti",
+      "confirmed_by": [],
+      "id": "key-transfer-questions-man-united-must-answer-this-january"
     },
     {
       "published_at": "2026-12-31T15:13:00+00:00",
@@ -1466,6 +1613,35 @@
       "id": "storklubbens-b-sta-v-rvning-p-flera-r-d-rf-r-v-ntar-tung-seger"
     },
     {
+      "published_at": "2026-12-30T19:48:17+00:00",
+      "updated_at": "2026-12-30T19:48:17+00:00",
+      "title": "Valencia ready to pay part of Dovbyk loan fee to convince Roma",
+      "summary": "Read the full report at Football Italia.",
+      "category": [
+        "La Liga",
+        "Serie A",
+        "Transfer"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Football Italia",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iWUNxeENLWkd0ZE1TMm92a2FQaHptc2RkZGwxdTRvM1RoUXNodGxMMUk4eGpKdTlMYUJYcE1laVRWSnpnQk8wd21sMGxkaTB2WFBzMHdVUHc2WlRhWjJBcjJkQy1uYWQ5akI2Z0Z0QS0zZkhXOERsWkJB0gF_QVVfeXFMUHhjMDdiZUdaM0NRUWU3TF9GNURNeEJYeHFaLUhPd0hxMmhTRHJyOHBabkxrRnRsQ2kxNm5jVVpsLUJDM19Ra1k4LU0xeXE0MFZFTms5dWJ6cTU4Z1laUlA0WmlFWnRMaEhuQUZHeTZ5ZmxsMlBCbVBCbC12LVBSMA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Football Italia",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iWUNxeENLWkd0ZE1TMm92a2FQaHptc2RkZGwxdTRvM1RoUXNodGxMMUk4eGpKdTlMYUJYcE1laVRWSnpnQk8wd21sMGxkaTB2WFBzMHdVUHc2WlRhWjJBcjJkQy1uYWQ5akI2Z0Z0QS0zZkhXOERsWkJB0gF_QVVfeXFMUHhjMDdiZUdaM0NRUWU3TF9GNURNeEJYeHFaLUhPd0hxMmhTRHJyOHBabkxrRnRsQ2kxNm5jVVpsLUJDM19Ra1k4LU0xeXE0MFZFTms5dWJ6cTU4Z1laUlA0WmlFWnRMaEhuQUZHeTZ5ZmxsMlBCbVBCbC12LVBSMA?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "valencia-ready-to-pay-part-of-dovbyk-loan-fee-to-convince-roma"
+    },
+    {
       "published_at": "2026-12-30T17:52:58+00:00",
       "updated_at": "2026-12-30T17:52:58+00:00",
       "title": "Uppgifter: Bellingham förlänger med Real Madrid",
@@ -1520,33 +1696,6 @@
       },
       "confirmed_by": [],
       "id": "de-rossi-already-asked-for-lucca-in-june-as-napoli-striker-arrives-for-medical"
-    },
-    {
-      "published_at": "2026-12-30T16:08:47+00:00",
-      "updated_at": "2026-12-30T16:08:47+00:00",
-      "title": "Widell Zetterströms reaktion på oväntade beskedet: ”Pulsen gick upp”",
-      "summary": "Förbundskapten Graham Potter gjorde en drastisk förändring till avgörande gruppspelsmatchen i VM. – Det hade varit fel att tänka att det blir som vilken match som helst, säger Jacob Widell Zetterström i SVT:s VM-krönikan 2026",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.76/0.42/3493a58e8f0c164afa2e86619dc30a157e2e07b9d1f10dc925c873adbb2ec8d9",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/widell-zetterstroms-reaktion-pa-ovantade-beskedet-pulsen-gick-upp"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/widell-zetterstroms-reaktion-pa-ovantade-beskedet-pulsen-gick-upp"
-      },
-      "confirmed_by": [],
-      "id": "widell-zetterstr-ms-reaktion-p-ov-ntade-beskedet-pulsen-gick-upp"
     },
     {
       "published_at": "2026-12-30T11:15:00+00:00",
@@ -1606,33 +1755,6 @@
       },
       "confirmed_by": [],
       "id": "klart-ifk-g-teborg-f-rl-nger-med-mucolli"
-    },
-    {
-      "published_at": "2026-12-30T09:02:40+00:00",
-      "updated_at": "2026-12-30T09:02:40+00:00",
-      "title": "Fotbollsspelaren Diogenes Vinicius död efter båtolycka",
-      "summary": "Den brasilianska fotbollsmålvakten Diogenes Vinicius har dött efter en båtolycka utanför Rio de Janeiro, det skriver ESPN. Vinicius spelade för klubben Santos och var lagkamrat med bland annat fotbollsstjärnan Neymar",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.53/0.29/409020e21661292e034982cb40c13ea7e88cf54ef1b2b2121e0aa0f4a354ed77",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/neymars-lagkamrat-saknas-efter-batolycka"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/neymars-lagkamrat-saknas-efter-batolycka"
-      },
-      "confirmed_by": [],
-      "id": "fotbollsspelaren-diogenes-vinicius-d-d-efter-b-tolycka"
     },
     {
       "published_at": "2026-12-30T00:41:16+00:00",
@@ -1743,87 +1865,6 @@
       "id": "paulos-abraham-l-mnar-hammarby-klar-f-r-frosinone"
     },
     {
-      "published_at": "2026-12-29T14:54:08+00:00",
-      "updated_at": "2026-12-29T14:54:08+00:00",
-      "title": "Mauricio Pochettino om Balogun-gate: ”Det påverkade oss”",
-      "summary": "Folarin Baloguns hävda avstängning blev fotbolls-VM:s största snackis. USA:s dåvarande förbundskapten Mauricio Pochettino, numera i Manchester United, bryter nu tystnaden kring härvan. – Det hade en väldigt negativ påverkan på laget, säger han",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "folarin-balogun",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.76/0.21/6272c0482c52883a279769a3a4c5af47e90d4a6a8a1c25505788e70852b08dac",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/mauricio-pochettino-om-balogun-gate-det-paverkade-oss"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/mauricio-pochettino-om-balogun-gate-det-paverkade-oss"
-      },
-      "confirmed_by": [],
-      "id": "mauricio-pochettino-om-balogun-gate-det-p-verkade-oss"
-    },
-    {
-      "published_at": "2026-12-29T07:31:19+00:00",
-      "updated_at": "2026-12-29T07:31:19+00:00",
-      "title": "Cristiano Ronaldos vädjan till världsledarna: ”Sluta kriga”",
-      "summary": "Cristiano Ronaldo har något på hjärtat. På en fotbollsgala i Dubai vädjade han till världsledare. Världen förtjänar fred, säger 41-åringen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.5/54a606634a3ab6ad207d72cb6abeb694953008573909eee7f53cc3f49614f4b0",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/cristiano-ronaldos-vadjan-till-varldsledarna-sluta-kriga"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/cristiano-ronaldos-vadjan-till-varldsledarna-sluta-kriga"
-      },
-      "confirmed_by": [],
-      "id": "cristiano-ronaldos-v-djan-till-v-rldsledarna-sluta-kriga"
-    },
-    {
-      "published_at": "2026-12-29T06:00:09+00:00",
-      "updated_at": "2026-12-29T06:00:09+00:00",
-      "title": "Graham Potters skratt efter Elangas miss: ”Fantastiskt”",
-      "summary": "Anthony Elanga sköt Sverige vidare till sextondelsfinal. Men satte sig uppgivet i gräset efter slutsignalen mot Japan. – Jag visste inte att en poäng räckte, sade Anthony Elanga efter matchen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.8/0.52/97308b009e34abe048616417b1a99b10d637ee3a958e67a085abc5d4d3040fc2",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/graham-potters-skratt-efter-elangas-miss-fantastiskt"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/graham-potters-skratt-efter-elangas-miss-fantastiskt"
-      },
-      "confirmed_by": [],
-      "id": "graham-potters-skratt-efter-elangas-miss-fantastiskt"
-    },
-    {
       "published_at": "2026-12-28T22:56:20+00:00",
       "updated_at": "2026-12-28T22:56:20+00:00",
       "title": "Truppgenomgång inför säsongen 2027",
@@ -1905,34 +1946,6 @@
       },
       "confirmed_by": [],
       "id": "klart-aik-g-r-bet-p-stjopin-klar-f-r-falkirk"
-    },
-    {
-      "published_at": "2026-12-28T13:39:54+00:00",
-      "updated_at": "2026-12-28T13:39:54+00:00",
-      "title": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
-      "summary": "Read the full report at Football Italia.",
-      "category": [
-        "Serie A",
-        "Injury"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Football Italia",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Rm9BQWlUbDJsQWY4VHF1M1hTRjl0RHhLYVAyRnozSXo3VHNNVHFpMGx6MDJZdWNneHN1VkpLbU1EOTFmZjJfWWk3dkxsUDdjd0NDVHZCR3lYOGYxblJxVkdfNTBVcU1OVW14dnU0SVhyX03SAXhBVV95cUxQbXo4ZTBUaGFHZWE0OGdHY3pBa0s1U0xCWnYxV0tTQ1lLZ2l6bzBPajU1VGhCcFhteC0wRnNEandDTEVPNjR1alUwN25YZE1SOXhjZDlrSnhBcElxdjR0SGhzMUk5MkQ2NXN5ZkdDVzBtdGp3elBPVmo?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Football Italia",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11Rm9BQWlUbDJsQWY4VHF1M1hTRjl0RHhLYVAyRnozSXo3VHNNVHFpMGx6MDJZdWNneHN1VkpLbU1EOTFmZjJfWWk3dkxsUDdjd0NDVHZCR3lYOGYxblJxVkdfNTBVcU1OVW14dnU0SVhyX03SAXhBVV95cUxQbXo4ZTBUaGFHZWE0OGdHY3pBa0s1U0xCWnYxV0tTQ1lLZ2l6bzBPajU1VGhCcFhteC0wRnNEandDTEVPNjR1alUwN25YZE1SOXhjZDlrSnhBcElxdjR0SGhzMUk5MkQ2NXN5ZkdDVzBtdGp3elBPVmo?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "inter-confirm-dimarco-injury-as-defender-ruled-out-of-lazio-showdown"
     },
     {
       "published_at": "2026-12-28T11:10:00+00:00",
