@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T17:34:45.184623+00:00",
+  "updated_at": "2027-01-01T23:49:59.413430+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -77,10 +77,34 @@
           "away": null
         },
         {
+          "team_id": 341,
+          "team_name": "Leeds United FC",
+          "crest": "https://crests.football-data.org/341.png",
+          "position": 4,
+          "points": 33,
+          "form": [
+            "W",
+            "D",
+            "W",
+            "L",
+            "W"
+          ],
+          "played": 19,
+          "won": 9,
+          "draw": 6,
+          "lost": 4,
+          "goals_for": 30,
+          "goals_against": 15,
+          "goal_difference": 15,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 64,
           "team_name": "Liverpool FC",
           "crest": "https://crests.football-data.org/64.png",
-          "position": 4,
+          "position": 5,
           "points": 33,
           "form": [
             "L",
@@ -96,30 +120,6 @@
           "goals_for": 29,
           "goals_against": 19,
           "goal_difference": 10,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 341,
-          "team_name": "Leeds United FC",
-          "crest": "https://crests.football-data.org/341.png",
-          "position": 5,
-          "points": 30,
-          "form": [
-            "W",
-            "D",
-            "W",
-            "L",
-            "W"
-          ],
-          "played": 18,
-          "won": 8,
-          "draw": 6,
-          "lost": 4,
-          "goals_for": 27,
-          "goals_against": 14,
-          "goal_difference": 13,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -329,13 +329,13 @@
             "L",
             "D"
           ],
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 7,
-          "lost": 7,
-          "goals_for": 18,
-          "goals_against": 25,
-          "goal_difference": -7,
+          "lost": 8,
+          "goals_for": 19,
+          "goals_against": 28,
+          "goal_difference": -9,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -487,56 +487,6 @@
       ],
       "matches": [
         {
-          "id": "fd-560724",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-01T20:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 341,
-            "name": "Leeds United FC",
-            "short_name": "Leeds United",
-            "crest": "https://crests.football-data.org/341.png",
-            "position": 5,
-            "points": 30,
-            "played": 18,
-            "form": [
-              "W",
-              "D",
-              "W",
-              "L",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 62,
-            "name": "Everton FC",
-            "short_name": "Everton",
-            "crest": "https://crests.football-data.org/62.png",
-            "position": 14,
-            "points": 19,
-            "played": 18,
-            "form": [
-              "D",
-              "L",
-              "L",
-              "L",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 8,
-            "verified_scores": true,
-            "home_wins": 2,
-            "away_wins": 3,
-            "draws": 3
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-560730",
           "league": "Premier League",
           "utc_kickoff": "2027-01-02T12:30:00Z",
@@ -627,7 +577,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 2,
+            "away_wins": 2,
+            "draws": 6
+          },
           "source": "football-data.org"
         },
         {
@@ -730,7 +686,7 @@
             "name": "Liverpool FC",
             "short_name": "Liverpool",
             "crest": "https://crests.football-data.org/64.png",
-            "position": 4,
+            "position": 5,
             "points": 33,
             "played": 18,
             "form": [
@@ -1084,7 +1040,7 @@
             "crest": "https://crests.football-data.org/62.png",
             "position": 14,
             "points": 19,
-            "played": 18,
+            "played": 19,
             "form": [
               "D",
               "L",
@@ -1143,7 +1099,7 @@
             "name": "Liverpool FC",
             "short_name": "Liverpool",
             "crest": "https://crests.football-data.org/64.png",
-            "position": 4,
+            "position": 5,
             "points": 33,
             "played": 18,
             "form": [
@@ -1302,9 +1258,9 @@
             "name": "Leeds United FC",
             "short_name": "Leeds United",
             "crest": "https://crests.football-data.org/341.png",
-            "position": 5,
-            "points": 30,
-            "played": 18,
+            "position": 4,
+            "points": 33,
+            "played": 19,
             "form": [
               "W",
               "D",
@@ -1380,7 +1336,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-01T17:34:45.184623+00:00",
+      "source_updated_at": "2027-01-01T23:49:59.413430+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -2807,7 +2763,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-01T17:34:45.184623+00:00",
+      "source_updated_at": "2027-01-01T23:49:59.413430+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -4717,7 +4673,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-01T17:34:45.184623+00:00",
+      "source_updated_at": "2027-01-01T23:49:59.413430+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -6007,7 +5963,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-01T17:34:45.184623+00:00",
+      "source_updated_at": "2027-01-01T23:49:59.413430+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -6901,7 +6857,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-01T17:34:45.184623+00:00",
+      "source_updated_at": "2027-01-01T23:49:59.413430+00:00",
       "source_status": "fresh"
     }
   }
