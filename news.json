@@ -94,7 +94,7 @@
       "title": "Ramsey's Bristol City bow ruined by late West Ham winner",
       "summary": "Aaron Ramsey made a losing start as Bristol City boss as Mohamadou Kante's late strike gave West Ham a hard-fought 2-1 Sky Bet Championship win at Ashton Gate",
       "category": [
-        "Premier League",
+        "Championship",
         "Sverige"
       ],
       "status": "Reported by several outlets",
@@ -127,12 +127,11 @@
     },
     {
       "published_at": "2027-01-01T17:00:00+00:00",
-      "updated_at": "2027-01-01T17:00:00+00:00",
+      "updated_at": "2027-01-01T23:38:41.899990+00:00",
       "title": "Manning double steers Southampton past Cardiff",
-      "summary": "Mathis Servais scored both goals as Millwall made it three wins in a row in the Sky Bet Championship by beating a spluttering Wolves 2-0 at The Den",
+      "summary": "Ryan Manning struck twice as Southampton defeated Cardiff City 2–1 at St Mary’s in the Championship.",
       "category": [
-        "Football",
-        "Premier League"
+        "Championship"
       ],
       "status": "Reported",
       "entity": "",
@@ -159,7 +158,7 @@
       "title": "Bolton win at Wrexham",
       "summary": "Phil Parkinson's 1,000th match in management ended in a frustrating defeat to one of his former clubs as Wrexham went down 2-1 to Bolton",
       "category": [
-        "Football"
+        "Championship"
       ],
       "status": "Reported",
       "entity": "",
@@ -186,6 +185,7 @@
       "title": "Derby hold Blackburn in front of possible new owner Alalshikh",
       "summary": "Derby's prospective new owner Turki Alalshikh saw the home side hit back to earn a 1-1 draw with Blackburn in the Championship",
       "category": [
+        "Championship",
         "Club management"
       ],
       "status": "Reported",
@@ -213,7 +213,7 @@
       "title": "QPR net early to win at Watford",
       "summary": "Watford fans turned on their own players after Ilias Chair's fortuitous early goal handed QPR a deserved 1-0 win at Vicarage Road",
       "category": [
-        "Football"
+        "Championship"
       ],
       "status": "Reported",
       "entity": "",
@@ -240,7 +240,7 @@
       "title": "Birmingham turn it around to beat Portsmouth",
       "summary": "Christoph Klarer grabbed an 80th-minute winner as Birmingham came from behind to beat Portsmouth 2-1 in the Sky Bet Championship",
       "category": [
-        "Football"
+        "Championship"
       ],
       "status": "Reported",
       "entity": "",
@@ -315,6 +315,33 @@
       },
       "confirmed_by": [],
       "id": "now-not-the-time-for-shaw-and-maguire-contract-talks-pochettino"
+    },
+    {
+      "published_at": "2027-01-01T15:30:00+00:00",
+      "updated_at": "2027-01-01T23:38:41.899990+00:00",
+      "title": "Servais double steers Millwall past Wolves",
+      "summary": "Mathis Servais scored twice in Millwall’s 2–0 Championship victory against Wolves at The Den.",
+      "category": [
+        "Championship"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "https://e0.365dm.com/27/01/1600x900/skysports-servais-millwall_7445613.jpg?20270101131605&outputformat=webp",
+      "sources": [
+        {
+          "name": "Sky Sports",
+          "url": "https://www.skysports.com/football/millwall-vs-wolves/report/560791"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Sky Sports",
+        "url": "https://www.skysports.com/football/millwall-vs-wolves/report/560791"
+      },
+      "confirmed_by": [],
+      "id": "servais-double-steers-millwall-past-wolves"
     },
     {
       "published_at": "2027-01-01T14:02:00+00:00",

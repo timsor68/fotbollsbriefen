@@ -14,6 +14,7 @@ from html.parser import HTMLParser
 from difflib import SequenceMatcher
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+from functools import lru_cache
 from typing import Any
 
 ROOT = Path(__file__).resolve().parent
@@ -355,6 +356,58 @@ def is_expert_byline(byline: str, publisher: str) -> bool:
     return byline.casefold() in {author.casefold() for author in EXPERT_PUBLISHERS.get(publisher, set())}
 
 
+# Club names are season-dependent. Use our current standings rather than
+# treating every historic Premier League club as a current member.
+PL_ALIASES = {
+    "Manchester City FC": ("man city",), "Manchester United FC": ("man utd", "man united"),
+    "Tottenham Hotspur FC": ("tottenham", "spurs"), "Newcastle United FC": ("newcastle",),
+    "Brighton & Hove Albion FC": ("brighton",), "Leeds United FC": ("leeds",),
+    "AFC Bournemouth": ("bournemouth",), "Hull City AFC": ("hull",),
+    "Coventry City FC": ("coventry",), "Ipswich Town FC": ("ipswich",),
+    "Wolverhampton Wanderers FC": ("wolves", "wolverhampton"),
+    "West Ham United FC": ("west ham",), "Nottingham Forest FC": ("nottingham forest",),
+    "Sunderland AFC": ("sunderland",),
+}
+
+@lru_cache(maxsize=1)
+def premier_league_names() -> tuple[str, ...]:
+    try:
+        data = json.loads((ROOT / "matches.json").read_text(encoding="utf-8"))
+        snapshot = parse_date(data.get("updated_at", ""))
+        if snapshot is None or abs((NOW - snapshot).total_seconds()) > 7 * 86400:
+            return ()  # stale standings must not turn old membership into fact
+        table = data["leagues"]["Premier League"]["table"]
+        if len(table) != 20:
+            return ()
+        names = set()
+        for row in table:
+            team = row["team_name"]
+            names.add(re.sub(r"\b(?:FC|AFC)\b", "", team).strip().lower())
+            names.update(PL_ALIASES.get(team, ()))
+        return tuple(sorted(names))
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        return ()
+
+CHAMPIONSHIP_RE = re.compile(r"\b(?:EFL |Sky Bet )?Championship\b", re.I)
+MATCH_REPORT_RE = re.compile(r"/report/\d+(?:/|$)", re.I)
+GENERIC_STORY_WORDS = {"double", "steers", "past", "win", "wins", "winner", "victory", "beat", "beats", "back", "late", "early", "return", "returns", "goal", "goals", "football", "championship", "premier", "league", "match", "report", "first", "second", "season", "club", "team", "new"}
+
+def story_words(value: str) -> set[str]:
+    return significant_words(value) - GENERIC_STORY_WORDS
+
+def relevant_excerpt(summary: str, title: str) -> bool:
+    # Prefer a source link to an unsupported summary. Generic headline verbs
+    # or competition terminology alone do not identify the actual event.
+    return bool(story_words(summary) & story_words(title))
+
+def match_report_categories(cats: list[str], title: str, summary: str, url: str) -> list[str]:
+    if MATCH_REPORT_RE.search(urllib.parse.urlsplit(url).path) and (
+        CHAMPIONSHIP_RE.search(title) or (relevant_excerpt(summary, title) and CHAMPIONSHIP_RE.search(summary))
+    ):
+        leagues = {"Premier League", "La Liga", "Serie A", "Bundesliga", "Ligue 1", "Football"}
+        return list(dict.fromkeys(["Championship", *(c for c in cats if c not in leagues)]))
+    return cats
+
 def categories(title: str, publisher: str = "") -> list[str]:
     lowered = title.lower()
     output: list[str] = []
@@ -363,7 +416,7 @@ def categories(title: str, publisher: str = "") -> list[str]:
         output.append("Sverige")
 
     pairs = [
-        ("Premier League", r"manchester|liverpool|arsenal|chelsea|tottenham|newcastle|aston villa|premier league|wolves|west ham|everton|crystal palace"),
+        ("Premier League", r"\bpremier league\b"),
         ("La Liga", r"barcelona|real madrid|atl[eé]tico|la liga|sevilla|villarreal|valencia|celta"),
         ("Serie A", r"juventus|milan|\binter\b|napoli|\broma\b|lazio|atalanta|fiorentina|serie a"),
         ("Bundesliga", r"bayern|dortmund|leverkusen|bundesliga|leipzig|frankfurt"),
@@ -376,6 +429,10 @@ def categories(title: str, publisher: str = "") -> list[str]:
         if re.search(pattern, lowered):
             output.append(category)
 
+    if "Premier League" not in output and any(
+        re.search(r"\b" + re.escape(name) + r"\b", lowered) for name in premier_league_names()
+    ):
+        output.append("Premier League")
     if INJURY_NEWS_RE.search(title):
         output.append("Injury")
     return output or ["Football"]
@@ -636,6 +693,7 @@ def article_meta_description(meta: dict[str, str], title: str) -> str:
     candidate = SOURCE_RESIDUE_RE.sub("", candidate).strip(" .-|–—")
     if (
         len(candidate) < 60
+        or not relevant_excerpt(candidate, title)
         or similarity(title, candidate) >= 0.9
         or ARTICLE_BLOCKLIST_RE.search(candidate)
     ):
@@ -643,7 +701,7 @@ def article_meta_description(meta: dict[str, str], title: str) -> str:
     return candidate[:500]
 
 
-def extract_article_metadata(article_url: str, title: str) -> tuple[str, str]:
+def extract_article_metadata(article_url: str, title: str, competition_out: dict[str, str] | None = None) -> tuple[str, str]:
     try:
         if "news.google.com" in article_url:
             return "", ""
@@ -663,6 +721,16 @@ def extract_article_metadata(article_url: str, title: str) -> tuple[str, str]:
         meta_parser = MetaExtractor()
         meta_parser.feed(page)
 
+        page_title = meta_parser.meta.get("og:title") or meta_parser.meta.get("title") or ""
+        # The fetched page itself must identify the story before we trust its photo.
+        if page_title and not relevant_excerpt(page_title, title):
+            return "", ""
+        if competition_out is not None and MATCH_REPORT_RE.search(urllib.parse.urlsplit(article_url).path):
+            for field in ("description", "x:description", "og:description"):
+                value = meta_parser.meta.get(field, "")
+                if relevant_excerpt(value, title) and CHAMPIONSHIP_RE.search(value):
+                    competition_out["league"] = "Championship"
+                    break
         og_image = meta_parser.meta.get("og:image") or ""
 
         meta_summary = article_meta_description(meta_parser.meta, title)
@@ -681,7 +749,7 @@ def extract_article_metadata(article_url: str, title: str) -> tuple[str, str]:
                 continue
             seen.add(key)
 
-            if not usable_article_paragraph(paragraph, title):
+            if not usable_article_paragraph(paragraph, title) or not relevant_excerpt(paragraph, title):
                 continue
 
             selected.append(paragraph)
@@ -695,7 +763,7 @@ def extract_article_metadata(article_url: str, title: str) -> tuple[str, str]:
 
 def rss_only_summary(title: str, rss_description: str) -> str:
     rss_summary = clean_excerpt(rss_description, title)
-    if rss_summary and len(rss_summary) >= 70:
+    if rss_summary and len(rss_summary) >= 70 and relevant_excerpt(rss_summary, title):
         return rss_summary
 
     fragment = clean_text(rss_description)
@@ -703,6 +771,7 @@ def rss_only_summary(title: str, rss_description: str) -> str:
     fragment = SOURCE_RESIDUE_RE.sub("", fragment).strip(" .-|–—")
     if (
         len(fragment) >= 45
+        and relevant_excerpt(fragment, title)
         and similarity(title, fragment) < 0.86
         and not ARTICLE_BLOCKLIST_RE.search(fragment)
     ):
@@ -778,6 +847,7 @@ def parse_feed(xml_bytes: bytes, source: dict[str, Any], cutoff: dt.datetime) ->
             if hint in cues and re.search(cues[hint], combined):
                 cats = [c for c in cats if c != "Football"] + [hint]
 
+        cats = match_report_categories(cats, title, summary, link)
         byline = ""
         if source["type"] == "rss":
             raw_byline = clean_text(node_text(node, ["{http://purl.org/dc/elements/1.1/}creator", "author"]))
@@ -936,23 +1006,23 @@ def load_original_experts(feeds: list[dict[str, Any]], cutoff: dt.datetime,
 
 
 def same_story(first: dict[str, Any], second: dict[str, Any]) -> bool:
-    ratio = similarity(first["title"], second["title"])
-    if ratio >= 0.62:
+    def source_keys(item):
+        return {(normalized_source(src.get("name", "")), urllib.parse.urlsplit(src.get("url", ""))._replace(fragment="").geturl()) for src in item.get("sources", []) if src.get("url")}
+    first_src, second_src = source_keys(first), source_keys(second)
+    if first_src & second_src:
         return True
-
-    first_words = significant_words(first["title"])
-    second_words = significant_words(second["title"])
-    overlap = first_words & second_words
-
-    if len(overlap) >= 3:
+    # Two distinct article URLs from one publisher are independent records.
+    if {name for name, _ in first_src} & {name for name, _ in second_src}:
+        return False
+    words_a, words_b = story_words(first["title"]), story_words(second["title"])
+    overlap = words_a & words_b
+    if not overlap:
+        return False
+    if normalize(first["title"]) == normalize(second["title"]):
         return True
-
-    first_entity = first.get("entity", "")
-    second_entity = second.get("entity", "")
-    if first_entity and first_entity == second_entity and len(overlap) >= 2:
-        return True
-
-    return False
+    # Loose overlap of stock headline wording merged unrelated match reports.
+    # Conservative grouping is safer than silently combining different games.
+    return len(overlap) >= 3 and similarity(first["title"], second["title"]) >= 0.82
 
 
 def detect_entities_and_clubs(item: dict[str, Any]) -> None:
@@ -1000,14 +1070,17 @@ def merge_stories(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         if not ranked_sources:
             continue
 
-        lead["category"] = list(dict.fromkeys(
-            category for item in group for category in item.get("category", []) if category != "Experter"
-        ))
-        lead["sources"] = ranked_sources
-        lead["main_source"] = ranked_sources[0]
         primary = next((item for item in group if any(
             src.get("url") == ranked_sources[0].get("url") for src in item.get("sources", [])
-        )), None)
+        )), group[0])
+        # Title, prose, photo, league and main URL belong to the same entry.
+        # Secondary reports may corroborate; they cannot supply the lead text.
+        lead = dict(primary)
+        lead["category"] = list(dict.fromkeys(c for c in primary.get("category", []) if c != "Experter"))
+        lead["sources"] = ranked_sources
+        lead["main_source"] = ranked_sources[0]
+        if any(src["name"] in {"SVT Sport", "SvenskaFans", "Fotbolltransfers", "Fotbollskanalen"} for src in ranked_sources) and "Sverige" not in lead["category"]:
+            lead["category"].append("Sverige")
         lead.pop("byline", None)
         if primary and primary.get("byline"):
             lead["byline"] = primary["byline"]
@@ -1018,23 +1091,8 @@ def merge_stories(items: list[dict[str, Any]]) -> list[dict[str, Any]]:
         lead["rank_score"] = max(item.get("source_priority", 50) for item in group) + min(30, (len(ranked_sources) - 1) * 10)
         lead["id"] = re.sub(r"[^a-z0-9]+", "-", normalize(lead["title"])).strip("-")[:90]
 
-        summary_candidates = [
-            clean_text(item.get("summary", ""))
-            for item in group
-            if clean_text(item.get("summary", ""))
-            and clean_text(item.get("summary", "")) != "Read the full report from the main source."
-        ]
-        if summary_candidates:
-            summary_candidates.sort(
-                key=lambda text: (
-                    similarity(lead["title"], text) < 0.80,
-                    len(text),
-                ),
-                reverse=True,
-            )
-            lead["summary"] = summary_candidates[0][:850]
-        elif not lead.get("summary"):
-            lead["summary"] = ""
+        summary = clean_text(primary.get("summary", ""))
+        lead["summary"] = summary[:850] if relevant_excerpt(summary, lead["title"]) else ""
 
         lead.pop("source_priority", None)
         merged.append(lead)
@@ -1063,12 +1121,14 @@ def build_fallback(source_name: str) -> str:
 
 def enrich_summary(item: dict[str, Any]) -> None:
     current_summary = clean_text(item.get("summary", ""))
-    needs_intro = len(current_summary) < 70
+    needs_intro = len(current_summary) < 70 or not relevant_excerpt(current_summary, item.get("title", ""))
+    if needs_intro:
+        item["summary"] = ""
 
     source = item.get("main_source") or (item.get("sources") or [{}])[0]
     url = source.get("url", "")
     if not url:
-        if not current_summary:
+        if not clean_text(item.get("summary", "")):
             item["summary"] = build_fallback(source.get("name", ""))
         return
 
@@ -1082,13 +1142,17 @@ def enrich_summary(item: dict[str, Any]) -> None:
 
     detect_entities_and_clubs(item)
 
-    if needs_intro or not item.get("image"):
-        intro, og_image = extract_article_metadata(url, item.get("title", ""))
-        if intro and needs_intro:
+    competition = {}
+    if needs_intro or not item.get("image") or MATCH_REPORT_RE.search(urllib.parse.urlsplit(url).path):
+        intro, og_image = extract_article_metadata(url, item.get("title", ""), competition)
+        if intro and needs_intro and relevant_excerpt(intro, item.get("title", "")):
             item["summary"] = intro
         if og_image:
             item["image"] = og_image
 
+    item["category"] = match_report_categories(item.get("category", []), item.get("title", ""), item.get("summary", ""), url)
+    if competition.get("league") == "Championship":
+        item["category"] = ["Championship"] + [c for c in item["category"] if c not in {"Championship", "Premier League", "Football", "La Liga", "Serie A", "Bundesliga", "Ligue 1"}]
     if not clean_text(item.get("summary", "")):
         item["summary"] = build_fallback(source.get("name", ""))
 
