@@ -1,10 +1,37 @@
 {
-  "updated_at": "2027-01-01T00:38:48.604772+00:00",
+  "updated_at": "2027-01-01T08:22:41.116610+00:00",
   "source_health": {
     "failed": 2,
     "total": 14
   },
   "items": [
+    {
+      "published_at": "2027-01-01T03:10:55+00:00",
+      "updated_at": "2027-01-01T03:10:55+00:00",
+      "title": "Mål: Brasilien - Norge 0-1 - Malmö FF - Videor",
+      "summary": "Mål: Örebro SK - Falkenbergs FF 1-0 - Malmö FF - Videor Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGxKeGE2NWFsOUlGWDg5WUpRS3lBMW9FaTdXZW52dnJQOUhJaVVLNHJFb1B3WTZTeWl4NE1QNVgyXzlIcVVWVFA0SlBFdFFLSVlzaVl5R1JMS0hwYXIyeFlYbi1VVXVINGlfVVRic3h3WVUtVUE3SGZhZjdTMGJIRUI0dFBOVFZMQ3NfRVNIdU9Zc1RsSzZMNzJPSnR5WVFiZllqNjVvd19IbG8?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPRGxKeGE2NWFsOUlGWDg5WUpRS3lBMW9FaTdXZW52dnJQOUhJaVVLNHJFb1B3WTZTeWl4NE1QNVgyXzlIcVVWVFA0SlBFdFFLSVlzaVl5R1JMS0hwYXIyeFlYbi1VVXVINGlfVVRic3h3WVUtVUE3SGZhZjdTMGJIRUI0dFBOVFZMQ3NfRVNIdU9Zc1RsSzZMNzJPSnR5WVFiZllqNjVvd19IbG8?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "m-l-brasilien-norge-0-1-malm-ff-videor"
+    },
     {
       "published_at": "2027-01-01T00:00:05+00:00",
       "updated_at": "2027-01-01T00:00:05+00:00",
@@ -36,7 +63,7 @@
     },
     {
       "id": "youtube-r7O5lPMsSlc",
-      "title": "2027 FREE AGENTS BOMBAS! CRISTIANO, MAN UTD 3 CASES, BASSEY, VAN DIJK, JOÃO FÉLIX, RAUM, MATETA…",
+      "title": "2027 FREE AGENTS BOMBAS! CRISTIANO, MAN UTD 3 CASES, BASSEY, VAN DIJK, JOÃO FÉLIX, RAUM, MATETA",
       "summary": "Se Fabrizio Romanos egen transferuppdatering på YouTube.",
       "published_at": "2026-12-31T23:00:27+00:00",
       "updated_at": "2026-12-31T23:00:27+00:00",
@@ -88,6 +115,34 @@
       "byline": "Guardian sport",
       "confirmed_by": [],
       "id": "fleetwood-town-terminate-harrison-neal-s-contract-over-non-football-incident"
+    },
+    {
+      "published_at": "2026-12-31T22:12:14+00:00",
+      "updated_at": "2026-12-31T22:12:14+00:00",
+      "title": "Höjdpunkter: Frosinone - Torino - Malmö FF - Videor",
+      "summary": "Höjdpunkter: Paraguay - Australien - Malmö FF - Videor Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Serie A"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcENnOF9malBYN2hJUTlrbHVvNEpiRU9IQ0R5N2ZnRk5uUkJBYUJlaS1XMi1TbVVSZjRwbnpDTUFlSWtRdzdpakFORnRnV1hXanBLQ0Vka3NCeE4xM0pGZ2NqazFIMVRRRHBpbzQ2bHkyb3dralI5bXVISVBFNkZlSl9ubHhoWlQ1emN4b2FtVFZqTklROUVmWkNRTS1Ncnh0U20xT1ljeV9QVHM2RG9VUGlB?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcENnOF9malBYN2hJUTlrbHVvNEpiRU9IQ0R5N2ZnRk5uUkJBYUJlaS1XMi1TbVVSZjRwbnpDTUFlSWtRdzdpakFORnRnV1hXanBLQ0Vka3NCeE4xM0pGZ2NqazFIMVRRRHBpbzQ2bHkyb3dralI5bXVISVBFNkZlSl9ubHhoWlQ1emN4b2FtVFZqTklROUVmWkNRTS1Ncnh0U20xT1ljeV9QVHM2RG9VUGlB?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "h-jdpunkter-frosinone-torino-malm-ff-videor"
     },
     {
       "published_at": "2026-12-31T21:28:55+00:00",
@@ -185,10 +240,10 @@
       "id": "everton-to-open-talks-with-espanyol-striker-fernandez"
     },
     {
-      "published_at": "2026-12-31T20:03:33+00:00",
-      "updated_at": "2026-12-31T20:03:33+00:00",
-      "title": "Mål: AIK-Djurgården 1-2 - Malmö FF - Videor",
-      "summary": "Mål: IK Brage - Nordic United FC 1-2 - Malmö FF - Videor Fotbollskanalen",
+      "published_at": "2026-12-31T19:50:25+00:00",
+      "updated_at": "2026-12-31T19:50:25+00:00",
+      "title": "Mål: IK Sirius - IF Brommapojkarna 1-0 - Malmö FF - Videor",
+      "summary": "Mål: Norrby IF - Helsingborgs IF 2-1 - Malmö FF - Videor Fotbollskanalen",
       "category": [
         "Sverige"
       ],
@@ -200,16 +255,43 @@
       "sources": [
         {
           "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWi1WTV9pMFZEQXgwZ3VsNnZNX0NYNk1wc3d4TTBQUmhMZ3BPenphSkJhTnFUakNoMHpWTzVoT1ptdXJieExrNXZEYVQxbWFYQXI2Nzhva3BjVEk4MjVDOFJEaXlLUnpVVjdSNFpfQzNiQklGNExRaEIydmFuR3hvbkxEd3V4UHU3WERiVkdnM2JCd0Y4S0FBVnk4cWhyNnJSZG5sRzlqQQ?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURaOUU0ZElwTkRaLVVxVWZDd1F1UzNidjJERTVabkNSVTFTZDd3QkFfZDhXVkE0ZFpYSEhrQUdhSHBlYmdsZnRndUxuVXRZREt3bVp1dURCRXBiWEdSMDhhaUNLb3lYNEhJeHN6SVZSQWFzc3pZV2c4dkdvMGhFVnQ1QUpubE5VOXdNc3lVRWlPaEloQks4UDhqYjNTVUxSTzNETnV6SnpCV05vYzJyUWpLSXBNNFVWbVRz?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNWi1WTV9pMFZEQXgwZ3VsNnZNX0NYNk1wc3d4TTBQUmhMZ3BPenphSkJhTnFUakNoMHpWTzVoT1ptdXJieExrNXZEYVQxbWFYQXI2Nzhva3BjVEk4MjVDOFJEaXlLUnpVVjdSNFpfQzNiQklGNExRaEIydmFuR3hvbkxEd3V4UHU3WERiVkdnM2JCd0Y4S0FBVnk4cWhyNnJSZG5sRzlqQQ?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaURaOUU0ZElwTkRaLVVxVWZDd1F1UzNidjJERTVabkNSVTFTZDd3QkFfZDhXVkE0ZFpYSEhrQUdhSHBlYmdsZnRndUxuVXRZREt3bVp1dURCRXBiWEdSMDhhaUNLb3lYNEhJeHN6SVZSQWFzc3pZV2c4dkdvMGhFVnQ1QUpubE5VOXdNc3lVRWlPaEloQks4UDhqYjNTVUxSTzNETnV6SnpCV05vYzJyUWpLSXBNNFVWbVRz?oc=5"
       },
       "confirmed_by": [],
-      "id": "m-l-aik-djurg-rden-1-2-malm-ff-videor"
+      "id": "m-l-ik-sirius-if-brommapojkarna-1-0-malm-ff-videor"
+    },
+    {
+      "published_at": "2026-12-31T19:07:37+00:00",
+      "updated_at": "2026-12-31T19:07:37+00:00",
+      "title": "Safari: \"Det blir inte hälsosamt\" - Malmö FF - Videor",
+      "summary": "Safari: \"Det blir inte hälsosamt\" - Malmö FF - Videor Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkIwNmtnV0lGT3hpdmxVZWVRNVFxT0dkNjktQ201Um5aaGNWSHZ3d3J6eE5KUWR2NXIzYU1PY3NSUkwxcnczNWhWOTlPbHo0Z1FscmFKbzAxcVM0NncyX3FrLW9MOTMxUTBUMXJQWmxoRDRkaXhvak1VRWU5RVVoNmVBbElDMjZ6NXhlTUhmT2VSQmNmSXZTWTlWeENzMGE4WEp2by1Ob0RPRl9IbWxhOXlB?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSkIwNmtnV0lGT3hpdmxVZWVRNVFxT0dkNjktQ201Um5aaGNWSHZ3d3J6eE5KUWR2NXIzYU1PY3NSUkwxcnczNWhWOTlPbHo0Z1FscmFKbzAxcVM0NncyX3FrLW9MOTMxUTBUMXJQWmxoRDRkaXhvak1VRWU5RVVoNmVBbElDMjZ6NXhlTUhmT2VSQmNmSXZTWTlWeENzMGE4WEp2by1Ob0RPRl9IbWxhOXlB?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "safari-det-blir-inte-h-lsosamt-malm-ff-videor"
     },
     {
       "published_at": "2026-12-31T19:07:30+00:00",
@@ -239,10 +321,10 @@
       "id": "the-men-s-footballers-who-could-be-on-the-move-in-january"
     },
     {
-      "published_at": "2026-12-31T19:06:39+00:00",
-      "updated_at": "2026-12-31T19:06:39+00:00",
-      "title": "Mål: Helsingborgs IF - GIF Sundsvall 4-1 - Malmö FF - Videor",
-      "summary": "Mål: Norrby IF - Östersunds FK 1-2 - Malmö FF - Videor Fotbollskanalen",
+      "published_at": "2026-12-31T18:11:55+00:00",
+      "updated_at": "2026-12-31T18:11:55+00:00",
+      "title": "Missad straff: IFK Göteborg - Malmö FF - Videor",
+      "summary": "Missad straff: Landskrona BoIS - Malmö FF - Videor Fotbollskanalen",
       "category": [
         "Sverige"
       ],
@@ -254,44 +336,16 @@
       "sources": [
         {
           "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjlJN0hIYzBoTlFLWE54alFyUUxCbjNEOE5JSFo2U1RaS3l4U1dVZVpGWi1pUERTR3dhbzREVE9hc2trTXVTUW40SFRiYVRWUm9vR0hYdE9RLWNEVlZMNHBzMm1sN2dKdGFpUTV4ZEZlSDRvYjExN0xTcXMwdnNLWFdjOFBFTVNkdzJYb0VqNkE0SWgwSHFXSXFqb084VlhjQVFOVTlveEJ0TGZodlp3akVZWm9NbnJZdi1DT3h3?oc=5"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNTU4cEdUUGR2LXRHNTJZeWhyRnVNVVZFTjlXZUpmcmVTSmNjUEVfTjZoUTROaGV3TUJ2STFZQnkzX0dUVDg4VWNBTTR2ZkMtb0NTMEp5U0ZRc3lESFUyd2dpUDNtSURFdG1XcWlKLXhGVF94ejF5elJHYUZhaE9TcGdIdUg4YWR6Q1hlbGU3SzR2THVrNzg4cW1BN0VuV04wdk9xbThyWk5LeWto?oc=5"
         }
       ],
       "language": "en",
       "main_source": {
         "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRjlJN0hIYzBoTlFLWE54alFyUUxCbjNEOE5JSFo2U1RaS3l4U1dVZVpGWi1pUERTR3dhbzREVE9hc2trTXVTUW40SFRiYVRWUm9vR0hYdE9RLWNEVlZMNHBzMm1sN2dKdGFpUTV4ZEZlSDRvYjExN0xTcXMwdnNLWFdjOFBFTVNkdzJYb0VqNkE0SWgwSHFXSXFqb084VlhjQVFOVTlveEJ0TGZodlp3akVZWm9NbnJZdi1DT3h3?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNTU4cEdUUGR2LXRHNTJZeWhyRnVNVVZFTjlXZUpmcmVTSmNjUEVfTjZoUTROaGV3TUJ2STFZQnkzX0dUVDg4VWNBTTR2ZkMtb0NTMEp5U0ZRc3lESFUyd2dpUDNtSURFdG1XcWlKLXhGVF94ejF5elJHYUZhaE9TcGdIdUg4YWR6Q1hlbGU3SzR2THVrNzg4cW1BN0VuV04wdk9xbThyWk5LeWto?oc=5"
       },
       "confirmed_by": [],
-      "id": "m-l-helsingborgs-if-gif-sundsvall-4-1-malm-ff-videor"
-    },
-    {
-      "published_at": "2026-12-31T18:44:53+00:00",
-      "updated_at": "2026-12-31T18:44:53+00:00",
-      "title": "Höjdpunkter: Juventus - Milan - Malmö FF - Videor",
-      "summary": "Höjdpunkter: Lazio - Cagliari - Malmö FF - Videor Fotbollskanalen",
-      "category": [
-        "Sverige",
-        "Serie A"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3g4ako2LVZwekplX2xBRTYxNU9wNVU2UnhvNk9jS2pqUVlCWmlHVUZoWUJIc3N0eEtoNHU0ZkdfVDdUcnRwczNyMkxZbnQxRmVHODROLVZtX3VtTi1yVlhEYnlpYUVaYjNhcGRlbG4wMFYwVzRVSDRPMWlVczhSdWQyVGNRbmFNRDRkWGNON09oMkphNE9RczF0NWJlcTMzd1Vxd19pbU5Sb3pBSWhF?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc3g4ako2LVZwekplX2xBRTYxNU9wNVU2UnhvNk9jS2pqUVlCWmlHVUZoWUJIc3N0eEtoNHU0ZkdfVDdUcnRwczNyMkxZbnQxRmVHODROLVZtX3VtTi1yVlhEYnlpYUVaYjNhcGRlbG4wMFYwVzRVSDRPMWlVczhSdWQyVGNRbmFNRDRkWGNON09oMkphNE9RczF0NWJlcTMzd1Vxd19pbU5Sb3pBSWhF?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "h-jdpunkter-juventus-milan-malm-ff-videor"
+      "id": "missad-straff-ifk-g-teborg-malm-ff-videor"
     },
     {
       "id": "youtube-sRGuH-EaUe8",
@@ -566,6 +620,34 @@
       "id": "new-boss-ramsey-excited-by-quality-in-bristol-city-ranks"
     },
     {
+      "published_at": "2026-12-31T15:38:45+00:00",
+      "updated_at": "2026-12-31T15:38:45+00:00",
+      "title": "Liverpool vände och vann mot Aston Villa",
+      "summary": "Liverpool vände och vann mot Aston Villa Fotbollskanalen",
+      "category": [
+        "Sverige",
+        "Premier League"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "liverpool",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm1SRWhScTBFRjhVYW5RN0RsdjFKQU9xMWIzUFV3TmJRbFNhb2ZkbVFKM2lUc2sxeEI5Njl3WmpNdjRiTGp0WUtJSGZlc290cFVRV190MzZ3ck0wZS10S1RvZGFsakEzajdrdW1mXzItbHc4a2xHQzBYcTVwT3ZoWXQ1eWIyNmJyNkVjc2FsNzVXbzNYem1YZllqbFlNVlBN?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQm1SRWhScTBFRjhVYW5RN0RsdjFKQU9xMWIzUFV3TmJRbFNhb2ZkbVFKM2lUc2sxeEI5Njl3WmpNdjRiTGp0WUtJSGZlc290cFVRV190MzZ3ck0wZS10S1RvZGFsakEzajdrdW1mXzItbHc4a2xHQzBYcTVwT3ZoWXQ1eWIyNmJyNkVjc2FsNzVXbzNYem1YZllqbFlNVlBN?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "liverpool-v-nde-och-vann-mot-aston-villa"
+    },
+    {
       "published_at": "2026-12-31T15:38:00+00:00",
       "updated_at": "2026-12-31T15:38:00+00:00",
       "title": "Klopp hails Bayern for staying in title race after \"incredibly difficult\" season to date",
@@ -594,33 +676,6 @@
       "id": "klopp-hails-bayern-for-staying-in-title-race-after-incredibly-difficult-season-to-date"
     },
     {
-      "published_at": "2026-12-31T15:15:00+00:00",
-      "updated_at": "2026-12-31T15:15:00+00:00",
-      "title": "Rydström om missade SM-guldet: \"En läxa för mig\"",
-      "summary": "Rydström om missade SM-guldet: \"En läxa för mig\" Fotbollskanalen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjhwblVoQnpMakVXaFp6T2JhMWx2MEI1NE9URkNvMm9UQ3JDNXhzNzJZbi1kcGQyVWlFNkNEQXV3TXVRdC13ODBaODNsOXhqWk9RQm1QUkRORUltX3hHblNhVm1OVU0xakhtY3FKSUFsVlI3WlYwNXlOaVl1eHJrazZlNzVyaTFZTEdkMEFBYnVGaVlYUGkzR0ZFd2poQQ?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUjhwblVoQnpMakVXaFp6T2JhMWx2MEI1NE9URkNvMm9UQ3JDNXhzNzJZbi1kcGQyVWlFNkNEQXV3TXVRdC13ODBaODNsOXhqWk9RQm1QUkRORUltX3hHblNhVm1OVU0xakhtY3FKSUFsVlI3WlYwNXlOaVl1eHJrazZlNzVyaTFZTEdkMEFBYnVGaVlYUGkzR0ZFd2poQQ?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "rydstr-m-om-missade-sm-guldet-en-l-xa-f-r-mig"
-    },
-    {
       "published_at": "2026-12-31T15:00:00+00:00",
       "updated_at": "2026-12-31T15:00:00+00:00",
       "title": "Mainz forward suffers another cruel season-ending ACL tear",
@@ -647,33 +702,6 @@
       "byline": "Ultan Corcoran",
       "confirmed_by": [],
       "id": "mainz-forward-suffers-another-cruel-season-ending-acl-tear"
-    },
-    {
-      "published_at": "2026-12-31T14:34:23+00:00",
-      "updated_at": "2026-12-31T14:34:23+00:00",
-      "title": "Pontus Farnerud gästar deadline day-sändningen - Malmö FF - Videor",
-      "summary": "Read the full report at Fotbollskanalen.",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFhQTEVTaFZ3Mk9HS3UyN0JqdlA1aHdwaVItRVlvRFpyWkJyc19kTWNsMi1QVmNzcmVKRlNFQ3dwMTBvMGl3SmVmWmc4dkV3dUZ6MXZtT2lDeUNfZi1rd1NNWEQ4aGEwRTJBZXFJU3RfWHh6eUhKOUhqSzlTaVFYOHpFZjlzOHRWbHVVRGctY3VidmZmbGxzSVN0OGdRTHpWWU9HLTBEWFR0UlVDdmprNmFvNXZNUVpjYWpjZVo1VzRvQWtQenVV?oc=5"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMFhQTEVTaFZ3Mk9HS3UyN0JqdlA1aHdwaVItRVlvRFpyWkJyc19kTWNsMi1QVmNzcmVKRlNFQ3dwMTBvMGl3SmVmWmc4dkV3dUZ6MXZtT2lDeUNfZi1rd1NNWEQ4aGEwRTJBZXFJU3RfWHh6eUhKOUhqSzlTaVFYOHpFZjlzOHRWbHVVRGctY3VidmZmbGxzSVN0OGdRTHpWWU9HLTBEWFR0UlVDdmprNmFvNXZNUVpjYWpjZVo1VzRvQWtQenVV?oc=5"
-      },
-      "confirmed_by": [],
-      "id": "pontus-farnerud-g-star-deadline-day-s-ndningen-malm-ff-videor"
     },
     {
       "published_at": "2026-12-31T14:30:00+00:00",
@@ -1129,42 +1157,6 @@
       "byline": "Sam Wilson",
       "confirmed_by": [],
       "id": "milan-s-pulisic-backs-ramos-and-praises-strong-endrick-amid-transfer-links"
-    },
-    {
-      "published_at": "2026-12-31T11:46:17+00:00",
-      "updated_at": "2026-12-31T11:46:17+00:00",
-      "title": "Uppgifter: AIK värvar Norbert Gomis",
-      "summary": "Falkenbergs FF är överens med Hobro IK om en övergång för Mikkel Kannegaard. Han förväntas skriva på ett fyraårskontrakt med klubben under onsdagen",
-      "category": [
-        "Sverige"
-      ],
-      "status": "Reported by several outlets",
-      "entity": "",
-      "entity_type": "players",
-      "club": "",
-      "image": "",
-      "sources": [
-        {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObktWY0ZobUZoeGRNc2pmLUlNSG1VRnJrRFpVTy1IMnVVNTlBSmI4RmItNC1LR0cxZGZZeTFXYURVWXE1Qk0ydGUzNjlKTndZZE9uVU5STzJPdm81U1RaQ1BFWG5tYUg2cDBQMjI2b0lYR1V6Q0szTXEzVjlZN3o4aHNla3VlZGFnbkpQTVZnaw?oc=5"
-        },
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/uppgifter-fff-varvar-mittback-704553"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObktWY0ZobUZoeGRNc2pmLUlNSG1VRnJrRFpVTy1IMnVVNTlBSmI4RmItNC1LR0cxZGZZeTFXYURVWXE1Qk0ydGUzNjlKTndZZE9uVU5STzJPdm81U1RaQ1BFWG5tYUg2cDBQMjI2b0lYR1V6Q0szTXEzVjlZN3o4aHNla3VlZGFnbkpQTVZnaw?oc=5"
-      },
-      "confirmed_by": [
-        {
-          "name": "SvenskaFans",
-          "url": "https://www.svenskafans.com/fotboll/uppgifter-fff-varvar-mittback-704553"
-        }
-      ],
-      "id": "uppgifter-aik-v-rvar-norbert-gomis"
     },
     {
       "published_at": "2026-12-31T11:38:47+00:00",
@@ -1977,6 +1969,33 @@
       "id": "spain-s-luis-de-la-fuente-i-don-t-believe-in-luck-that-s-a-word-the-mediocre-use"
     },
     {
+      "published_at": "2026-12-28T19:02:00+00:00",
+      "updated_at": "2026-12-28T19:02:00+00:00",
+      "title": "Klart: AIK går bet på Stjopin - klar för Falkirk",
+      "summary": "Klart: AIK går bet på Stjopin - klar för Falkirk Fotbollskanalen",
+      "category": [
+        "Sverige"
+      ],
+      "status": "Reported",
+      "entity": "",
+      "entity_type": "players",
+      "club": "",
+      "image": "",
+      "sources": [
+        {
+          "name": "Fotbollskanalen",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxMQ1NkVVhDOXBjeU02OG9jOXNTMHdUMWc2UHVGTlNpNVYySkhjdHFBdDFQT2d4aU1YQ1V6Z3d0ODU3LWZKTkVQX242dXlNY2l3OS15TWNHYlRKTGRWUklxbXBlUk9GZ1duc19PYWZpZWxqNkNLdlF3YUNOLTdHZ0Fwdmt3Tkt1MXVpVA?oc=5"
+        }
+      ],
+      "language": "en",
+      "main_source": {
+        "name": "Fotbollskanalen",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYWxMQ1NkVVhDOXBjeU02OG9jOXNTMHdUMWc2UHVGTlNpNVYySkhjdHFBdDFQT2d4aU1YQ1V6Z3d0ODU3LWZKTkVQX242dXlNY2l3OS15TWNHYlRKTGRWUklxbXBlUk9GZ1duc19PYWZpZWxqNkNLdlF3YUNOLTdHZ0Fwdmt3Tkt1MXVpVA?oc=5"
+      },
+      "confirmed_by": [],
+      "id": "klart-aik-g-r-bet-p-stjopin-klar-f-r-falkirk"
+    },
+    {
       "published_at": "2026-12-28T13:39:54+00:00",
       "updated_at": "2026-12-28T13:39:54+00:00",
       "title": "Inter confirm Dimarco injury as defender ruled out of Lazio showdown",
@@ -2005,31 +2024,31 @@
       "id": "inter-confirm-dimarco-injury-as-defender-ruled-out-of-lazio-showdown"
     },
     {
-      "published_at": "2026-12-28T11:10:00+00:00",
-      "updated_at": "2026-12-28T11:10:00+00:00",
-      "title": "Uppgifter: Örgryte har erbjudit Rygaard kontrakt",
-      "summary": "Uppgifter: Örgryte har erbjudit Rygaard kontrakt Fotbollskanalen",
+      "published_at": "2026-12-28T08:44:36+00:00",
+      "updated_at": "2026-12-28T08:44:36+00:00",
+      "title": "Experten blixtrankar allsvenskan 2027: ”Det är helt tomt!”",
+      "summary": "SVT:s expert Magnus Eriksson utmanas att blixtranka lagen – med dryga tre månader till premiär. ryter Eriksson till när han kommer mer än halvvägs",
       "category": [
         "Sverige"
       ],
-      "status": "Reported",
+      "status": "Confirmed",
       "entity": "",
       "entity_type": "players",
       "club": "",
-      "image": "",
+      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.42/0.49/9a28f40428daafb15dbeaddcd7e63afdf7e8fd3cf7cc36757a8a592056ae9368",
       "sources": [
         {
-          "name": "Fotbollskanalen",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFZRDZwNTg4NnJscHZoYmNqNWZMdmdjaXI1ZkxfOE1acWp1a2QzQTRob2Z3SkVMWENmM3pfdk90bzQ4WWlaSWpnUHFNb0JWRW9vVXlsenZhem1nR3RmS2R3Vkl0cWtPZHpteEMwSWRGVFRUX0NaMzRWamo4akFrTEE5Ym02eG52VnNrbEJZM2htelNEcGs2OUc2bkpRMWtF?oc=5"
+          "name": "SVT Sport",
+          "url": "https://www.svt.se/sport/fotboll/experten-blixtrankar-allsvenskan-2027-det-ar-helt-tomt"
         }
       ],
       "language": "en",
       "main_source": {
-        "name": "Fotbollskanalen",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaFFZRDZwNTg4NnJscHZoYmNqNWZMdmdjaXI1ZkxfOE1acWp1a2QzQTRob2Z3SkVMWENmM3pfdk90bzQ4WWlaSWpnUHFNb0JWRW9vVXlsenZhem1nR3RmS2R3Vkl0cWtPZHpteEMwSWRGVFRUX0NaMzRWamo4akFrTEE5Ym02eG52VnNrbEJZM2htelNEcGs2OUc2bkpRMWtF?oc=5"
+        "name": "SVT Sport",
+        "url": "https://www.svt.se/sport/fotboll/experten-blixtrankar-allsvenskan-2027-det-ar-helt-tomt"
       },
       "confirmed_by": [],
-      "id": "uppgifter-rgryte-har-erbjudit-rygaard-kontrakt"
+      "id": "experten-blixtrankar-allsvenskan-2027-det-r-helt-tomt"
     },
     {
       "published_at": "2026-12-28T07:18:32+00:00",
@@ -2183,34 +2202,6 @@
       "byline": "Football España Editor",
       "confirmed_by": [],
       "id": "rodrygo-trains-with-group-in-december-as-return-against-getafe-on-3-january-comes-into-vie"
-    },
-    {
-      "published_at": "2026-12-25T06:09:53+00:00",
-      "updated_at": "2026-12-25T06:09:53+00:00",
-      "title": "Richarlison lämnar Tottenham – klar för Salahs klubb",
-      "summary": "Tottenhams brasilianske anfallare Richarlison lämnar Londonklubben för spel i turkiska Trabzonspor, där han blir klubbkamrat med bland andra Mohamed Salah",
-      "category": [
-        "Sverige",
-        "Premier League"
-      ],
-      "status": "Confirmed",
-      "entity": "",
-      "entity_type": "players",
-      "club": "tottenham",
-      "image": "https://www.svtstatic.se/image-news/1200/1.91:1/0.5/0.6/5364597535c08f57783c69be1aa98ecfe0cf9b952428dbddb07c7721b327c478",
-      "sources": [
-        {
-          "name": "SVT Sport",
-          "url": "https://www.svt.se/sport/fotboll/richarlison-lamnar-tottenham-klar-for-salahs-klubb"
-        }
-      ],
-      "language": "en",
-      "main_source": {
-        "name": "SVT Sport",
-        "url": "https://www.svt.se/sport/fotboll/richarlison-lamnar-tottenham-klar-for-salahs-klubb"
-      },
-      "confirmed_by": [],
-      "id": "richarlison-l-mnar-tottenham-klar-f-r-salahs-klubb"
     }
   ]
 }
