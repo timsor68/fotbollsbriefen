@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T06:41:58.771148+00:00",
+  "updated_at": "2027-01-02T16:24:13.073801+00:00",
   "leagues": {
     "Premier League": {
       "competition_code": "PL",
@@ -9,7 +9,7 @@
           "team_name": "Arsenal FC",
           "crest": "https://crests.football-data.org/57.png",
           "position": 1,
-          "points": 41,
+          "points": 44,
           "form": [
             "D",
             "W",
@@ -17,13 +17,37 @@
             "D",
             "W"
           ],
-          "played": 18,
-          "won": 12,
+          "played": 19,
+          "won": 13,
           "draw": 5,
           "lost": 1,
-          "goals_for": 31,
+          "goals_for": 32,
           "goals_against": 16,
-          "goal_difference": 15,
+          "goal_difference": 16,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
+          "team_id": 397,
+          "team_name": "Brighton & Hove Albion FC",
+          "crest": "https://crests.football-data.org/397.png",
+          "position": 2,
+          "points": 37,
+          "form": [
+            "W",
+            "W",
+            "W",
+            "D",
+            "W"
+          ],
+          "played": 19,
+          "won": 11,
+          "draw": 4,
+          "lost": 4,
+          "goals_for": 41,
+          "goals_against": 14,
+          "goal_difference": 27,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -32,7 +56,7 @@
           "team_id": 65,
           "team_name": "Manchester City FC",
           "crest": "https://crests.football-data.org/65.png",
-          "position": 2,
+          "position": 3,
           "points": 35,
           "form": [
             "D",
@@ -48,30 +72,6 @@
           "goals_for": 34,
           "goals_against": 22,
           "goal_difference": 12,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 397,
-          "team_name": "Brighton & Hove Albion FC",
-          "crest": "https://crests.football-data.org/397.png",
-          "position": 3,
-          "points": 34,
-          "form": [
-            "D",
-            "W",
-            "W",
-            "W",
-            "D"
-          ],
-          "played": 18,
-          "won": 10,
-          "draw": 4,
-          "lost": 4,
-          "goals_for": 37,
-          "goals_against": 12,
-          "goal_difference": 25,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -113,13 +113,13 @@
             "D",
             "W"
           ],
-          "played": 18,
+          "played": 19,
           "won": 9,
           "draw": 6,
-          "lost": 3,
+          "lost": 4,
           "goals_for": 29,
-          "goals_against": 19,
-          "goal_difference": 10,
+          "goals_against": 20,
+          "goal_difference": 9,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -129,7 +129,7 @@
           "team_name": "Brentford FC",
           "crest": "https://crests.football-data.org/402.png",
           "position": 6,
-          "points": 29,
+          "points": 30,
           "form": [
             "D",
             "W",
@@ -137,12 +137,12 @@
             "D",
             "W"
           ],
-          "played": 18,
+          "played": 19,
           "won": 7,
-          "draw": 8,
+          "draw": 9,
           "lost": 3,
-          "goals_for": 32,
-          "goals_against": 18,
+          "goals_for": 34,
+          "goals_against": 20,
           "goal_difference": 14,
           "total_teams": 20,
           "home": null,
@@ -197,10 +197,34 @@
           "away": null
         },
         {
+          "team_id": 322,
+          "team_name": "Hull City AFC",
+          "crest": "https://crests.football-data.org/322.png",
+          "position": 9,
+          "points": 28,
+          "form": [
+            "W",
+            "W",
+            "L",
+            "D",
+            "L"
+          ],
+          "played": 19,
+          "won": 7,
+          "draw": 7,
+          "lost": 5,
+          "goals_for": 24,
+          "goals_against": 22,
+          "goal_difference": 2,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 67,
           "team_name": "Newcastle United FC",
           "crest": "https://crests.football-data.org/67.png",
-          "position": 9,
+          "position": 10,
           "points": 26,
           "form": [
             "L",
@@ -224,7 +248,7 @@
           "team_id": 1044,
           "team_name": "AFC Bournemouth",
           "crest": "https://crests.football-data.org/bournemouth.png",
-          "position": 10,
+          "position": 11,
           "points": 26,
           "form": [
             "L",
@@ -239,30 +263,6 @@
           "lost": 6,
           "goals_for": 24,
           "goals_against": 23,
-          "goal_difference": 1,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 322,
-          "team_name": "Hull City AFC",
-          "crest": "https://crests.football-data.org/322.png",
-          "position": 11,
-          "points": 25,
-          "form": [
-            "W",
-            "W",
-            "L",
-            "D",
-            "L"
-          ],
-          "played": 18,
-          "won": 6,
-          "draw": 7,
-          "lost": 5,
-          "goals_for": 23,
-          "goals_against": 22,
           "goal_difference": 1,
           "total_teams": 20,
           "home": null,
@@ -297,7 +297,7 @@
           "team_name": "Nottingham Forest FC",
           "crest": "https://crests.football-data.org/351.png",
           "position": 13,
-          "points": 19,
+          "points": 20,
           "form": [
             "D",
             "D",
@@ -305,9 +305,9 @@
             "L",
             "D"
           ],
-          "played": 18,
+          "played": 19,
           "won": 4,
-          "draw": 7,
+          "draw": 8,
           "lost": 7,
           "goals_for": 19,
           "goals_against": 25,
@@ -341,25 +341,49 @@
           "away": null
         },
         {
+          "team_id": 1076,
+          "team_name": "Coventry City FC",
+          "crest": "https://crests.football-data.org/1076.png",
+          "position": 15,
+          "points": 19,
+          "form": [
+            "L",
+            "L",
+            "D",
+            "L",
+            "L"
+          ],
+          "played": 19,
+          "won": 6,
+          "draw": 1,
+          "lost": 12,
+          "goals_for": 20,
+          "goals_against": 40,
+          "goal_difference": -20,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 66,
           "team_name": "Manchester United FC",
           "crest": "https://crests.football-data.org/66.png",
-          "position": 15,
+          "position": 16,
           "points": 17,
           "form": [
-            "W",
             "L",
             "L",
             "W",
-            "W"
+            "W",
+            "L"
           ],
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 5,
-          "lost": 9,
-          "goals_for": 25,
-          "goals_against": 35,
-          "goal_difference": -10,
+          "lost": 10,
+          "goals_for": 27,
+          "goals_against": 39,
+          "goal_difference": -12,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -368,7 +392,7 @@
           "team_id": 71,
           "team_name": "Sunderland AFC",
           "crest": "https://crests.football-data.org/71.png",
-          "position": 16,
+          "position": 17,
           "points": 17,
           "form": [
             "W",
@@ -377,37 +401,13 @@
             "W",
             "L"
           ],
-          "played": 18,
+          "played": 19,
           "won": 4,
           "draw": 5,
-          "lost": 9,
+          "lost": 10,
           "goals_for": 16,
-          "goals_against": 27,
-          "goal_difference": -11,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 1076,
-          "team_name": "Coventry City FC",
-          "crest": "https://crests.football-data.org/1076.png",
-          "position": 17,
-          "points": 16,
-          "form": [
-            "L",
-            "L",
-            "D",
-            "L",
-            "L"
-          ],
-          "played": 18,
-          "won": 5,
-          "draw": 1,
-          "lost": 12,
-          "goals_for": 19,
-          "goals_against": 40,
-          "goal_difference": -21,
+          "goals_against": 28,
+          "goal_difference": -12,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -417,7 +417,7 @@
           "team_name": "Fulham FC",
           "crest": "https://crests.football-data.org/63.png",
           "position": 18,
-          "points": 13,
+          "points": 14,
           "form": [
             "D",
             "L",
@@ -425,9 +425,9 @@
             "L",
             "L"
           ],
-          "played": 18,
+          "played": 19,
           "won": 2,
-          "draw": 7,
+          "draw": 8,
           "lost": 9,
           "goals_for": 16,
           "goals_against": 29,
@@ -441,7 +441,7 @@
           "team_name": "Crystal Palace FC",
           "crest": "https://crests.football-data.org/354.png",
           "position": 19,
-          "points": 13,
+          "points": 14,
           "form": [
             "D",
             "W",
@@ -449,12 +449,12 @@
             "D",
             "L"
           ],
-          "played": 18,
+          "played": 19,
           "won": 3,
-          "draw": 4,
+          "draw": 5,
           "lost": 11,
-          "goals_for": 23,
-          "goals_against": 41,
+          "goals_for": 25,
+          "goals_against": 43,
           "goal_difference": -18,
           "total_teams": 20,
           "home": null,
@@ -473,295 +473,19 @@
             "D",
             "L"
           ],
-          "played": 18,
+          "played": 19,
           "won": 3,
           "draw": 4,
-          "lost": 11,
+          "lost": 12,
           "goals_for": 18,
-          "goals_against": 39,
-          "goal_difference": -21,
+          "goals_against": 40,
+          "goal_difference": -22,
           "total_teams": 20,
           "home": null,
           "away": null
         }
       ],
       "matches": [
-        {
-          "id": "fd-560730",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T12:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 397,
-            "name": "Brighton & Hove Albion FC",
-            "short_name": "Brighton Hove",
-            "crest": "https://crests.football-data.org/397.png",
-            "position": 3,
-            "points": 34,
-            "played": 18,
-            "form": [
-              "D",
-              "W",
-              "W",
-              "W",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 66,
-            "name": "Manchester United FC",
-            "short_name": "Man United",
-            "crest": "https://crests.football-data.org/66.png",
-            "position": 15,
-            "points": 17,
-            "played": 18,
-            "form": [
-              "W",
-              "L",
-              "L",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 7,
-            "verified_scores": true,
-            "home_wins": 4,
-            "away_wins": 3,
-            "draws": 0
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560723",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T15:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 402,
-            "name": "Brentford FC",
-            "short_name": "Brentford",
-            "crest": "https://crests.football-data.org/402.png",
-            "position": 6,
-            "points": 29,
-            "played": 18,
-            "form": [
-              "D",
-              "W",
-              "L",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 354,
-            "name": "Crystal Palace FC",
-            "short_name": "Crystal Palace",
-            "crest": "https://crests.football-data.org/354.png",
-            "position": 19,
-            "points": 13,
-            "played": 18,
-            "form": [
-              "D",
-              "W",
-              "D",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "verified_scores": true,
-            "home_wins": 2,
-            "away_wins": 2,
-            "draws": 6
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560725",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T15:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 57,
-            "name": "Arsenal FC",
-            "short_name": "Arsenal",
-            "crest": "https://crests.football-data.org/57.png",
-            "position": 1,
-            "points": 41,
-            "played": 18,
-            "form": [
-              "D",
-              "W",
-              "W",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 349,
-            "name": "Ipswich Town FC",
-            "short_name": "Ipswich Town",
-            "crest": "https://crests.football-data.org/349.png",
-            "position": 20,
-            "points": 13,
-            "played": 18,
-            "form": [
-              "L",
-              "L",
-              "L",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560726",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T15:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 71,
-            "name": "Sunderland AFC",
-            "short_name": "Sunderland",
-            "crest": "https://crests.football-data.org/71.png",
-            "position": 16,
-            "points": 17,
-            "played": 18,
-            "form": [
-              "W",
-              "D",
-              "D",
-              "W",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 322,
-            "name": "Hull City AFC",
-            "short_name": "Hull City",
-            "crest": "https://crests.football-data.org/322.png",
-            "position": 11,
-            "points": 25,
-            "played": 18,
-            "form": [
-              "W",
-              "W",
-              "L",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560727",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T15:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 64,
-            "name": "Liverpool FC",
-            "short_name": "Liverpool",
-            "crest": "https://crests.football-data.org/64.png",
-            "position": 5,
-            "points": 33,
-            "played": 18,
-            "form": [
-              "L",
-              "D",
-              "W",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 1076,
-            "name": "Coventry City FC",
-            "short_name": "Coventry City",
-            "crest": "https://crests.football-data.org/1076.png",
-            "position": 17,
-            "points": 16,
-            "played": 18,
-            "form": [
-              "L",
-              "L",
-              "D",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-560729",
-          "league": "Premier League",
-          "utc_kickoff": "2027-01-02T15:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 19,
-          "venue": null,
-          "home": {
-            "id": 351,
-            "name": "Nottingham Forest FC",
-            "short_name": "Nottingham",
-            "crest": "https://crests.football-data.org/351.png",
-            "position": 13,
-            "points": 19,
-            "played": 18,
-            "form": [
-              "D",
-              "D",
-              "W",
-              "L",
-              "D"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 63,
-            "name": "Fulham FC",
-            "short_name": "Fulham",
-            "crest": "https://crests.football-data.org/63.png",
-            "position": 18,
-            "points": 13,
-            "played": 18,
-            "form": [
-              "D",
-              "L",
-              "L",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
         {
           "id": "fd-560722",
           "league": "Premier League",
@@ -774,7 +498,7 @@
             "name": "AFC Bournemouth",
             "short_name": "Bournemouth",
             "crest": "https://crests.football-data.org/bournemouth.png",
-            "position": 10,
+            "position": 11,
             "points": 26,
             "played": 18,
             "form": [
@@ -803,7 +527,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 9,
+            "verified_scores": true,
+            "home_wins": 2,
+            "away_wins": 4,
+            "draws": 3
+          },
           "source": "football-data.org"
         },
         {
@@ -835,7 +565,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 9,
+            "position": 10,
             "points": 26,
             "played": 18,
             "form": [
@@ -847,7 +577,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 8,
+            "verified_scores": true,
+            "home_wins": 2,
+            "away_wins": 4,
+            "draws": 2
+          },
           "source": "football-data.org"
         },
         {
@@ -862,7 +598,7 @@
             "name": "Manchester City FC",
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
-            "position": 2,
+            "position": 3,
             "points": 35,
             "played": 18,
             "form": [
@@ -907,8 +643,8 @@
             "short_name": "Arsenal",
             "crest": "https://crests.football-data.org/57.png",
             "position": 1,
-            "points": 41,
-            "played": 18,
+            "points": 44,
+            "played": 19,
             "form": [
               "D",
               "W",
@@ -924,8 +660,8 @@
             "short_name": "Brentford",
             "crest": "https://crests.football-data.org/402.png",
             "position": 6,
-            "points": 29,
-            "played": 18,
+            "points": 30,
+            "played": 19,
             "form": [
               "D",
               "W",
@@ -950,15 +686,15 @@
             "name": "Brighton & Hove Albion FC",
             "short_name": "Brighton Hove",
             "crest": "https://crests.football-data.org/397.png",
-            "position": 3,
-            "points": 34,
-            "played": 18,
+            "position": 2,
+            "points": 37,
+            "played": 19,
             "form": [
+              "W",
+              "W",
+              "W",
               "D",
-              "W",
-              "W",
-              "W",
-              "D"
+              "W"
             ],
             "table_size": 20
           },
@@ -967,7 +703,7 @@
             "name": "AFC Bournemouth",
             "short_name": "Bournemouth",
             "crest": "https://crests.football-data.org/bournemouth.png",
-            "position": 10,
+            "position": 11,
             "points": 26,
             "played": 18,
             "form": [
@@ -995,8 +731,8 @@
             "short_name": "Nottingham",
             "crest": "https://crests.football-data.org/351.png",
             "position": 13,
-            "points": 19,
-            "played": 18,
+            "points": 20,
+            "played": 19,
             "form": [
               "D",
               "D",
@@ -1011,9 +747,9 @@
             "name": "Hull City AFC",
             "short_name": "Hull City",
             "crest": "https://crests.football-data.org/322.png",
-            "position": 11,
-            "points": 25,
-            "played": 18,
+            "position": 9,
+            "points": 28,
+            "played": 19,
             "form": [
               "W",
               "W",
@@ -1082,9 +818,9 @@
             "name": "Sunderland AFC",
             "short_name": "Sunderland",
             "crest": "https://crests.football-data.org/71.png",
-            "position": 16,
+            "position": 17,
             "points": 17,
-            "played": 18,
+            "played": 19,
             "form": [
               "W",
               "D",
@@ -1101,7 +837,7 @@
             "crest": "https://crests.football-data.org/64.png",
             "position": 5,
             "points": 33,
-            "played": 18,
+            "played": 19,
             "form": [
               "L",
               "D",
@@ -1127,8 +863,8 @@
             "short_name": "Fulham",
             "crest": "https://crests.football-data.org/63.png",
             "position": 18,
-            "points": 13,
-            "played": 18,
+            "points": 14,
+            "played": 19,
             "form": [
               "D",
               "L",
@@ -1171,8 +907,8 @@
             "short_name": "Crystal Palace",
             "crest": "https://crests.football-data.org/354.png",
             "position": 19,
-            "points": 13,
-            "played": 18,
+            "points": 14,
+            "played": 19,
             "form": [
               "D",
               "W",
@@ -1216,7 +952,7 @@
             "crest": "https://crests.football-data.org/349.png",
             "position": 20,
             "points": 13,
-            "played": 18,
+            "played": 19,
             "form": [
               "L",
               "L",
@@ -1231,9 +967,9 @@
             "name": "Coventry City FC",
             "short_name": "Coventry City",
             "crest": "https://crests.football-data.org/1076.png",
-            "position": 17,
-            "points": 16,
-            "played": 18,
+            "position": 15,
+            "points": 19,
+            "played": 19,
             "form": [
               "L",
               "L",
@@ -1275,7 +1011,7 @@
             "name": "Manchester City FC",
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
-            "position": 2,
+            "position": 3,
             "points": 35,
             "played": 18,
             "form": [
@@ -1302,15 +1038,15 @@
             "name": "Manchester United FC",
             "short_name": "Man United",
             "crest": "https://crests.football-data.org/66.png",
-            "position": 15,
+            "position": 16,
             "points": 17,
-            "played": 18,
+            "played": 19,
             "form": [
-              "W",
               "L",
               "L",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -1319,7 +1055,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 9,
+            "position": 10,
             "points": 26,
             "played": 18,
             "form": [
@@ -1346,9 +1082,9 @@
             "name": "Coventry City FC",
             "short_name": "Coventry City",
             "crest": "https://crests.football-data.org/1076.png",
-            "position": 17,
-            "points": 16,
-            "played": 18,
+            "position": 15,
+            "points": 19,
+            "played": 19,
             "form": [
               "L",
               "L",
@@ -1390,7 +1126,7 @@
             "name": "Manchester City FC",
             "short_name": "Man City",
             "crest": "https://crests.football-data.org/65.png",
-            "position": 2,
+            "position": 3,
             "points": 35,
             "played": 18,
             "form": [
@@ -1408,8 +1144,8 @@
             "short_name": "Nottingham",
             "crest": "https://crests.football-data.org/351.png",
             "position": 13,
-            "points": 19,
-            "played": 18,
+            "points": 20,
+            "played": 19,
             "form": [
               "D",
               "D",
@@ -1451,9 +1187,9 @@
             "name": "Sunderland AFC",
             "short_name": "Sunderland",
             "crest": "https://crests.football-data.org/71.png",
-            "position": 16,
+            "position": 17,
             "points": 17,
-            "played": 18,
+            "played": 19,
             "form": [
               "W",
               "D",
@@ -1480,7 +1216,7 @@
             "crest": "https://crests.football-data.org/64.png",
             "position": 5,
             "points": 33,
-            "played": 18,
+            "played": 19,
             "form": [
               "L",
               "D",
@@ -1496,8 +1232,8 @@
             "short_name": "Crystal Palace",
             "crest": "https://crests.football-data.org/354.png",
             "position": 19,
-            "points": 13,
-            "played": 18,
+            "points": 14,
+            "played": 19,
             "form": [
               "D",
               "W",
@@ -1522,9 +1258,9 @@
             "name": "Hull City AFC",
             "short_name": "Hull City",
             "crest": "https://crests.football-data.org/322.png",
-            "position": 11,
-            "points": 25,
-            "played": 18,
+            "position": 9,
+            "points": 28,
+            "played": 19,
             "form": [
               "W",
               "W",
@@ -1540,8 +1276,8 @@
             "short_name": "Arsenal",
             "crest": "https://crests.football-data.org/57.png",
             "position": 1,
-            "points": 41,
-            "played": 18,
+            "points": 44,
+            "played": 19,
             "form": [
               "D",
               "W",
@@ -1566,7 +1302,7 @@
             "name": "Newcastle United FC",
             "short_name": "Newcastle",
             "crest": "https://crests.football-data.org/67.png",
-            "position": 9,
+            "position": 10,
             "points": 26,
             "played": 18,
             "form": [
@@ -1584,8 +1320,8 @@
             "short_name": "Fulham",
             "crest": "https://crests.football-data.org/63.png",
             "position": 18,
-            "points": 13,
-            "played": 18,
+            "points": 14,
+            "played": 19,
             "form": [
               "D",
               "L",
@@ -1627,15 +1363,15 @@
             "name": "Manchester United FC",
             "short_name": "Man United",
             "crest": "https://crests.football-data.org/66.png",
-            "position": 15,
+            "position": 16,
             "points": 17,
-            "played": 18,
+            "played": 19,
             "form": [
-              "W",
               "L",
               "L",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -1644,7 +1380,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-02T06:41:58.771148+00:00",
+      "source_updated_at": "2027-01-02T16:24:13.073801+00:00",
       "source_status": "fresh",
       "injuries": []
     },
@@ -1704,21 +1440,21 @@
           "team_name": "Club Atlético de Madrid",
           "crest": "https://crests.football-data.org/78.png",
           "position": 3,
-          "points": 38,
+          "points": 41,
           "form": [
-            "W",
             "L",
             "L",
             "D",
+            "W",
             "W"
           ],
-          "played": 18,
-          "won": 12,
+          "played": 19,
+          "won": 13,
           "draw": 2,
           "lost": 4,
-          "goals_for": 39,
-          "goals_against": 22,
-          "goal_difference": 17,
+          "goals_for": 41,
+          "goals_against": 23,
+          "goal_difference": 18,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1899,18 +1635,18 @@
           "points": 21,
           "form": [
             "W",
+            "L",
+            "L",
             "W",
-            "L",
-            "L",
-            "W"
+            "L"
           ],
-          "played": 17,
+          "played": 18,
           "won": 6,
           "draw": 3,
-          "lost": 8,
-          "goals_for": 21,
-          "goals_against": 32,
-          "goal_difference": -11,
+          "lost": 9,
+          "goals_for": 22,
+          "goals_against": 34,
+          "goal_difference": -12,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -1992,7 +1728,7 @@
           "team_name": "Valencia CF",
           "crest": "https://crests.football-data.org/95.png",
           "position": 15,
-          "points": 17,
+          "points": 18,
           "form": [
             "W",
             "D",
@@ -2000,9 +1736,9 @@
             "D",
             "L"
           ],
-          "played": 17,
+          "played": 18,
           "won": 4,
-          "draw": 5,
+          "draw": 6,
           "lost": 8,
           "goals_for": 15,
           "goals_against": 25,
@@ -2064,7 +1800,7 @@
           "team_name": "Levante UD",
           "crest": "https://crests.football-data.org/88.png",
           "position": 18,
-          "points": 13,
+          "points": 14,
           "form": [
             "D",
             "L",
@@ -2072,9 +1808,9 @@
             "D",
             "L"
           ],
-          "played": 17,
+          "played": 18,
           "won": 2,
-          "draw": 7,
+          "draw": 8,
           "lost": 8,
           "goals_for": 22,
           "goals_against": 31,
@@ -2134,106 +1870,6 @@
       ],
       "matches": [
         {
-          "id": "fd-564807",
-          "league": "La Liga",
-          "utc_kickoff": "2027-01-02T13:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 18,
-          "venue": null,
-          "home": {
-            "id": 87,
-            "name": "Rayo Vallecano de Madrid",
-            "short_name": "Rayo Vallecano",
-            "crest": "https://crests.football-data.org/87.png",
-            "position": 11,
-            "points": 21,
-            "played": 17,
-            "form": [
-              "W",
-              "W",
-              "L",
-              "L",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 78,
-            "name": "Club Atlético de Madrid",
-            "short_name": "Atleti",
-            "crest": "https://crests.football-data.org/78.png",
-            "position": 3,
-            "points": 38,
-            "played": 18,
-            "form": [
-              "W",
-              "L",
-              "L",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 10,
-            "verified_scores": true,
-            "home_wins": 1,
-            "away_wins": 7,
-            "draws": 2
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-564800",
-          "league": "La Liga",
-          "utc_kickoff": "2027-01-02T15:15:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 18,
-          "venue": null,
-          "home": {
-            "id": 88,
-            "name": "Levante UD",
-            "short_name": "Levante",
-            "crest": "https://crests.football-data.org/88.png",
-            "position": 18,
-            "points": 13,
-            "played": 17,
-            "form": [
-              "D",
-              "L",
-              "L",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 95,
-            "name": "Valencia CF",
-            "short_name": "Valencia",
-            "crest": "https://crests.football-data.org/95.png",
-            "position": 15,
-            "points": 17,
-            "played": 17,
-            "form": [
-              "W",
-              "D",
-              "W",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 7,
-            "verified_scores": true,
-            "home_wins": 1,
-            "away_wins": 4,
-            "draws": 2
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-564799",
           "league": "La Liga",
           "utc_kickoff": "2027-01-02T17:30:00Z",
@@ -2274,7 +1910,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 6,
+            "verified_scores": true,
+            "home_wins": 2,
+            "away_wins": 3,
+            "draws": 1
+          },
           "source": "football-data.org"
         },
         {
@@ -2318,7 +1960,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 10,
+            "verified_scores": true,
+            "home_wins": 0,
+            "away_wins": 7,
+            "draws": 3
+          },
           "source": "football-data.org"
         },
         {
@@ -2642,13 +2290,13 @@
             "short_name": "Atleti",
             "crest": "https://crests.football-data.org/78.png",
             "position": 3,
-            "points": 38,
-            "played": 18,
+            "points": 41,
+            "played": 19,
             "form": [
-              "W",
               "L",
               "L",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -2704,13 +2352,13 @@
             "crest": "https://crests.football-data.org/87.png",
             "position": 11,
             "points": 21,
-            "played": 17,
+            "played": 18,
             "form": [
               "W",
+              "L",
+              "L",
               "W",
-              "L",
-              "L",
-              "W"
+              "L"
             ],
             "table_size": 20
           },
@@ -2747,8 +2395,8 @@
             "short_name": "Levante",
             "crest": "https://crests.football-data.org/88.png",
             "position": 18,
-            "points": 13,
-            "played": 17,
+            "points": 14,
+            "played": 18,
             "form": [
               "D",
               "L",
@@ -2862,8 +2510,8 @@
             "short_name": "Valencia",
             "crest": "https://crests.football-data.org/95.png",
             "position": 15,
-            "points": 17,
-            "played": 17,
+            "points": 18,
+            "played": 18,
             "form": [
               "W",
               "D",
@@ -3038,8 +2686,8 @@
             "short_name": "Levante",
             "crest": "https://crests.football-data.org/88.png",
             "position": 18,
-            "points": 13,
-            "played": 17,
+            "points": 14,
+            "played": 18,
             "form": [
               "D",
               "L",
@@ -3126,13 +2774,13 @@
             "short_name": "Atleti",
             "crest": "https://crests.football-data.org/78.png",
             "position": 3,
-            "points": 38,
-            "played": 18,
+            "points": 41,
+            "played": 19,
             "form": [
-              "W",
               "L",
               "L",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -3247,7 +2895,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-02T06:41:58.771148+00:00",
+      "source_updated_at": "2027-01-02T16:24:13.073801+00:00",
       "source_status": "fresh"
     },
     "Serie A": {
@@ -3261,18 +2909,18 @@
           "points": 42,
           "form": [
             "W",
-            "W",
             "D",
             "W",
-            "W"
+            "W",
+            "L"
           ],
-          "played": 16,
+          "played": 17,
           "won": 13,
           "draw": 3,
-          "lost": 0,
-          "goals_for": 40,
-          "goals_against": 15,
-          "goal_difference": 25,
+          "lost": 1,
+          "goals_for": 42,
+          "goals_against": 20,
+          "goal_difference": 22,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -3470,10 +3118,34 @@
           "away": null
         },
         {
+          "team_id": 586,
+          "team_name": "Torino FC",
+          "crest": "https://crests.football-data.org/586.png",
+          "position": 10,
+          "points": 22,
+          "form": [
+            "L",
+            "D",
+            "D",
+            "W",
+            "W"
+          ],
+          "played": 17,
+          "won": 6,
+          "draw": 4,
+          "lost": 7,
+          "goals_for": 24,
+          "goals_against": 26,
+          "goal_difference": -2,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 113,
           "team_name": "SSC Napoli",
           "crest": "https://crests.football-data.org/113.png",
-          "position": 10,
+          "position": 11,
           "points": 21,
           "form": [
             "W",
@@ -3494,25 +3166,25 @@
           "away": null
         },
         {
-          "team_id": 586,
-          "team_name": "Torino FC",
-          "crest": "https://crests.football-data.org/586.png",
-          "position": 11,
-          "points": 19,
+          "team_id": 104,
+          "team_name": "Cagliari Calcio",
+          "crest": "https://crests.football-data.org/104.png",
+          "position": 12,
+          "points": 20,
           "form": [
             "L",
             "L",
             "D",
-            "D",
+            "L",
             "W"
           ],
-          "played": 16,
-          "won": 5,
-          "draw": 4,
-          "lost": 7,
-          "goals_for": 22,
-          "goals_against": 25,
-          "goal_difference": -3,
+          "played": 17,
+          "won": 6,
+          "draw": 2,
+          "lost": 9,
+          "goals_for": 13,
+          "goals_against": 23,
+          "goal_difference": -10,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -3521,7 +3193,7 @@
           "team_id": 5911,
           "team_name": "AC Monza",
           "crest": "https://crests.football-data.org/5911.png",
-          "position": 12,
+          "position": 13,
           "points": 19,
           "form": [
             "W",
@@ -3542,49 +3214,49 @@
           "away": null
         },
         {
-          "team_id": 104,
-          "team_name": "Cagliari Calcio",
-          "crest": "https://crests.football-data.org/104.png",
-          "position": 13,
-          "points": 17,
-          "form": [
-            "L",
-            "L",
-            "L",
-            "D",
-            "L"
-          ],
-          "played": 16,
-          "won": 5,
-          "draw": 2,
-          "lost": 9,
-          "goals_for": 11,
-          "goals_against": 22,
-          "goal_difference": -11,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 107,
           "team_name": "Genoa CFC",
           "crest": "https://crests.football-data.org/107.png",
           "position": 14,
           "points": 17,
           "form": [
-            "W",
             "L",
             "D",
             "L",
+            "L",
             "L"
           ],
-          "played": 16,
+          "played": 17,
           "won": 5,
           "draw": 2,
-          "lost": 9,
-          "goals_for": 15,
-          "goals_against": 27,
-          "goal_difference": -12,
+          "lost": 10,
+          "goals_for": 16,
+          "goals_against": 29,
+          "goal_difference": -13,
+          "total_teams": 20,
+          "home": null,
+          "away": null
+        },
+        {
+          "team_id": 99,
+          "team_name": "ACF Fiorentina",
+          "crest": "https://crests.football-data.org/99.png",
+          "position": 15,
+          "points": 15,
+          "form": [
+            "L",
+            "W",
+            "L",
+            "L",
+            "W"
+          ],
+          "played": 17,
+          "won": 4,
+          "draw": 3,
+          "lost": 10,
+          "goals_for": 26,
+          "goals_against": 36,
+          "goal_difference": -10,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -3593,7 +3265,7 @@
           "team_id": 471,
           "team_name": "US Sassuolo Calcio",
           "crest": "https://crests.football-data.org/471.png",
-          "position": 15,
+          "position": 16,
           "points": 15,
           "form": [
             "L",
@@ -3617,7 +3289,7 @@
           "team_id": 5890,
           "team_name": "US Lecce",
           "crest": "https://crests.football-data.org/5890.png",
-          "position": 16,
+          "position": 17,
           "points": 13,
           "form": [
             "L",
@@ -3633,30 +3305,6 @@
           "goals_for": 15,
           "goals_against": 33,
           "goal_difference": -18,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 99,
-          "team_name": "ACF Fiorentina",
-          "crest": "https://crests.football-data.org/99.png",
-          "position": 17,
-          "points": 12,
-          "form": [
-            "L",
-            "L",
-            "W",
-            "L",
-            "L"
-          ],
-          "played": 16,
-          "won": 3,
-          "draw": 3,
-          "lost": 10,
-          "goals_for": 21,
-          "goals_against": 34,
-          "goal_difference": -13,
           "total_teams": 20,
           "home": null,
           "away": null
@@ -3686,34 +3334,10 @@
           "away": null
         },
         {
-          "team_id": 454,
-          "team_name": "Venezia FC",
-          "crest": "https://crests.football-data.org/454.png",
-          "position": 19,
-          "points": 11,
-          "form": [
-            "L",
-            "D",
-            "W",
-            "D",
-            "L"
-          ],
-          "played": 16,
-          "won": 3,
-          "draw": 2,
-          "lost": 11,
-          "goals_for": 11,
-          "goals_against": 28,
-          "goal_difference": -17,
-          "total_teams": 20,
-          "home": null,
-          "away": null
-        },
-        {
           "team_id": 112,
           "team_name": "Parma Calcio 1913",
           "crest": "https://crests.football-data.org/112.png",
-          "position": 20,
+          "position": 19,
           "points": 11,
           "form": [
             "L",
@@ -3732,153 +3356,33 @@
           "total_teams": 20,
           "home": null,
           "away": null
+        },
+        {
+          "team_id": 454,
+          "team_name": "Venezia FC",
+          "crest": "https://crests.football-data.org/454.png",
+          "position": 19,
+          "points": 11,
+          "form": [
+            "D",
+            "W",
+            "D",
+            "L",
+            "L"
+          ],
+          "played": 17,
+          "won": 3,
+          "draw": 2,
+          "lost": 12,
+          "goals_for": 12,
+          "goals_against": 30,
+          "goal_difference": -18,
+          "total_teams": 20,
+          "home": null,
+          "away": null
         }
       ],
       "matches": [
-        {
-          "id": "fd-558473",
-          "league": "Serie A",
-          "utc_kickoff": "2027-01-02T11:30:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 17,
-          "venue": null,
-          "home": {
-            "id": 104,
-            "name": "Cagliari Calcio",
-            "short_name": "Cagliari",
-            "crest": "https://crests.football-data.org/104.png",
-            "position": 13,
-            "points": 17,
-            "played": 16,
-            "form": [
-              "L",
-              "L",
-              "L",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 107,
-            "name": "Genoa CFC",
-            "short_name": "Genoa",
-            "crest": "https://crests.football-data.org/107.png",
-            "position": 14,
-            "points": 17,
-            "played": 16,
-            "form": [
-              "W",
-              "L",
-              "D",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 8,
-            "verified_scores": true,
-            "home_wins": 1,
-            "away_wins": 4,
-            "draws": 3
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-558474",
-          "league": "Serie A",
-          "utc_kickoff": "2027-01-02T14:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 17,
-          "venue": null,
-          "home": {
-            "id": 586,
-            "name": "Torino FC",
-            "short_name": "Torino",
-            "crest": "https://crests.football-data.org/586.png",
-            "position": 11,
-            "points": 19,
-            "played": 16,
-            "form": [
-              "L",
-              "L",
-              "D",
-              "D",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 454,
-            "name": "Venezia FC",
-            "short_name": "Venezia FC",
-            "crest": "https://crests.football-data.org/454.png",
-            "position": 19,
-            "points": 11,
-            "played": 16,
-            "form": [
-              "L",
-              "D",
-              "W",
-              "D",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "h2h": {
-            "matches": 4,
-            "verified_scores": true,
-            "home_wins": 1,
-            "away_wins": 1,
-            "draws": 2
-          },
-          "source": "football-data.org"
-        },
-        {
-          "id": "fd-558478",
-          "league": "Serie A",
-          "utc_kickoff": "2027-01-02T14:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 17,
-          "venue": null,
-          "home": {
-            "id": 99,
-            "name": "ACF Fiorentina",
-            "short_name": "Fiorentina",
-            "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 16,
-            "form": [
-              "L",
-              "L",
-              "W",
-              "L",
-              "L"
-            ],
-            "table_size": 20
-          },
-          "away": {
-            "id": 110,
-            "name": "SS Lazio",
-            "short_name": "Lazio",
-            "crest": "https://crests.football-data.org/110.png",
-            "position": 1,
-            "points": 42,
-            "played": 16,
-            "form": [
-              "W",
-              "W",
-              "D",
-              "W",
-              "W"
-            ],
-            "table_size": 20
-          },
-          "h2h": null,
-          "source": "football-data.org"
-        },
         {
           "id": "fd-558471",
           "league": "Serie A",
@@ -3920,7 +3424,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 2,
+            "verified_scores": true,
+            "home_wins": 2,
+            "away_wins": 0,
+            "draws": 0
+          },
           "source": "football-data.org"
         },
         {
@@ -3935,7 +3445,7 @@
             "name": "AC Monza",
             "short_name": "Monza",
             "crest": "https://crests.football-data.org/5911.png",
-            "position": 12,
+            "position": 13,
             "points": 19,
             "played": 16,
             "form": [
@@ -3964,7 +3474,13 @@
             ],
             "table_size": 20
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 6,
+            "verified_scores": true,
+            "home_wins": 1,
+            "away_wins": 5,
+            "draws": 0
+          },
           "source": "football-data.org"
         },
         {
@@ -3996,7 +3512,7 @@
             "name": "US Sassuolo Calcio",
             "short_name": "Sassuolo",
             "crest": "https://crests.football-data.org/471.png",
-            "position": 15,
+            "position": 16,
             "points": 15,
             "played": 16,
             "form": [
@@ -4084,7 +3600,7 @@
             "name": "US Lecce",
             "short_name": "Lecce",
             "crest": "https://crests.football-data.org/5890.png",
-            "position": 16,
+            "position": 17,
             "points": 13,
             "played": 16,
             "form": [
@@ -4111,7 +3627,7 @@
             "name": "Parma Calcio 1913",
             "short_name": "Parma",
             "crest": "https://crests.football-data.org/112.png",
-            "position": 20,
+            "position": 19,
             "points": 11,
             "played": 16,
             "form": [
@@ -4128,7 +3644,7 @@
             "name": "SSC Napoli",
             "short_name": "Napoli",
             "crest": "https://crests.football-data.org/113.png",
-            "position": 10,
+            "position": 11,
             "points": 21,
             "played": 16,
             "form": [
@@ -4201,11 +3717,11 @@
             "crest": "https://crests.football-data.org/107.png",
             "position": 14,
             "points": 17,
-            "played": 16,
+            "played": 17,
             "form": [
-              "W",
               "L",
               "D",
+              "L",
               "L",
               "L"
             ],
@@ -4216,7 +3732,7 @@
             "name": "AC Monza",
             "short_name": "Monza",
             "crest": "https://crests.football-data.org/5911.png",
-            "position": 12,
+            "position": 13,
             "points": 19,
             "played": 16,
             "form": [
@@ -4245,12 +3761,12 @@
             "crest": "https://crests.football-data.org/454.png",
             "position": 19,
             "points": 11,
-            "played": 16,
+            "played": 17,
             "form": [
-              "L",
               "D",
               "W",
               "D",
+              "L",
               "L"
             ],
             "table_size": 20
@@ -4304,15 +3820,15 @@
             "name": "ACF Fiorentina",
             "short_name": "Fiorentina",
             "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 16,
+            "position": 15,
+            "points": 15,
+            "played": 17,
             "form": [
-              "L",
               "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -4348,14 +3864,14 @@
             "name": "Torino FC",
             "short_name": "Torino",
             "crest": "https://crests.football-data.org/586.png",
-            "position": 11,
-            "points": 19,
-            "played": 16,
+            "position": 10,
+            "points": 22,
+            "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -4419,7 +3935,7 @@
             "name": "US Lecce",
             "short_name": "Lecce",
             "crest": "https://crests.football-data.org/5890.png",
-            "position": 16,
+            "position": 17,
             "points": 13,
             "played": 16,
             "form": [
@@ -4436,7 +3952,7 @@
             "name": "Parma Calcio 1913",
             "short_name": "Parma",
             "crest": "https://crests.football-data.org/112.png",
-            "position": 20,
+            "position": 19,
             "points": 11,
             "played": 16,
             "form": [
@@ -4509,13 +4025,13 @@
             "crest": "https://crests.football-data.org/110.png",
             "position": 1,
             "points": 42,
-            "played": 16,
+            "played": 17,
             "form": [
-              "W",
               "W",
               "D",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -4551,7 +4067,7 @@
             "name": "US Sassuolo Calcio",
             "short_name": "Sassuolo",
             "crest": "https://crests.football-data.org/471.png",
-            "position": 15,
+            "position": 16,
             "points": 15,
             "played": 16,
             "form": [
@@ -4595,7 +4111,7 @@
             "name": "SSC Napoli",
             "short_name": "Napoli",
             "crest": "https://crests.football-data.org/113.png",
-            "position": 10,
+            "position": 11,
             "points": 21,
             "played": 16,
             "form": [
@@ -4612,15 +4128,15 @@
             "name": "Cagliari Calcio",
             "short_name": "Cagliari",
             "crest": "https://crests.football-data.org/104.png",
-            "position": 13,
-            "points": 17,
-            "played": 16,
+            "position": 12,
+            "points": 20,
+            "played": 17,
             "form": [
               "L",
               "L",
-              "L",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -4639,7 +4155,7 @@
             "name": "AC Monza",
             "short_name": "Monza",
             "crest": "https://crests.football-data.org/5911.png",
-            "position": 12,
+            "position": 13,
             "points": 19,
             "played": 16,
             "form": [
@@ -4746,11 +4262,11 @@
             "crest": "https://crests.football-data.org/107.png",
             "position": 14,
             "points": 17,
-            "played": 16,
+            "played": 17,
             "form": [
-              "W",
               "L",
               "D",
+              "L",
               "L",
               "L"
             ],
@@ -4790,13 +4306,13 @@
             "crest": "https://crests.football-data.org/110.png",
             "position": 1,
             "points": 42,
-            "played": 16,
+            "played": 17,
             "form": [
-              "W",
               "W",
               "D",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -4815,15 +4331,15 @@
             "name": "ACF Fiorentina",
             "short_name": "Fiorentina",
             "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 16,
+            "position": 15,
+            "points": 15,
+            "played": 17,
             "form": [
-              "L",
               "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -4832,7 +4348,7 @@
             "name": "US Lecce",
             "short_name": "Lecce",
             "crest": "https://crests.football-data.org/5890.png",
-            "position": 16,
+            "position": 17,
             "points": 13,
             "played": 16,
             "form": [
@@ -4859,7 +4375,7 @@
             "name": "Parma Calcio 1913",
             "short_name": "Parma",
             "crest": "https://crests.football-data.org/112.png",
-            "position": 20,
+            "position": 19,
             "points": 11,
             "played": 16,
             "form": [
@@ -4878,12 +4394,12 @@
             "crest": "https://crests.football-data.org/454.png",
             "position": 19,
             "points": 11,
-            "played": 16,
+            "played": 17,
             "form": [
-              "L",
               "D",
               "W",
               "D",
+              "L",
               "L"
             ],
             "table_size": 20
@@ -4903,14 +4419,14 @@
             "name": "Torino FC",
             "short_name": "Torino",
             "crest": "https://crests.football-data.org/586.png",
-            "position": 11,
-            "points": 19,
-            "played": 16,
+            "position": 10,
+            "points": 22,
+            "played": 17,
             "form": [
               "L",
-              "L",
               "D",
               "D",
+              "W",
               "W"
             ],
             "table_size": 20
@@ -4991,15 +4507,15 @@
             "name": "Cagliari Calcio",
             "short_name": "Cagliari",
             "crest": "https://crests.football-data.org/104.png",
-            "position": 13,
-            "points": 17,
-            "played": 16,
+            "position": 12,
+            "points": 20,
+            "played": 17,
             "form": [
               "L",
               "L",
-              "L",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -5008,7 +4524,7 @@
             "name": "US Sassuolo Calcio",
             "short_name": "Sassuolo",
             "crest": "https://crests.football-data.org/471.png",
-            "position": 15,
+            "position": 16,
             "points": 15,
             "played": 16,
             "form": [
@@ -5052,7 +4568,7 @@
             "name": "SSC Napoli",
             "short_name": "Napoli",
             "crest": "https://crests.football-data.org/113.png",
-            "position": 10,
+            "position": 11,
             "points": 21,
             "played": 16,
             "form": [
@@ -5079,7 +4595,7 @@
             "name": "Parma Calcio 1913",
             "short_name": "Parma",
             "crest": "https://crests.football-data.org/112.png",
-            "position": 20,
+            "position": 19,
             "points": 11,
             "played": 16,
             "form": [
@@ -5167,15 +4683,15 @@
             "name": "Cagliari Calcio",
             "short_name": "Cagliari",
             "crest": "https://crests.football-data.org/104.png",
-            "position": 13,
-            "points": 17,
-            "played": 16,
+            "position": 12,
+            "points": 20,
+            "played": 17,
             "form": [
               "L",
               "L",
-              "L",
               "D",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -5213,13 +4729,13 @@
             "crest": "https://crests.football-data.org/110.png",
             "position": 1,
             "points": 42,
-            "played": 16,
+            "played": 17,
             "form": [
-              "W",
               "W",
               "D",
               "W",
-              "W"
+              "W",
+              "L"
             ],
             "table_size": 20
           },
@@ -5255,7 +4771,7 @@
             "name": "SSC Napoli",
             "short_name": "Napoli",
             "crest": "https://crests.football-data.org/113.png",
-            "position": 10,
+            "position": 11,
             "points": 21,
             "played": 16,
             "form": [
@@ -5272,15 +4788,15 @@
             "name": "ACF Fiorentina",
             "short_name": "Fiorentina",
             "crest": "https://crests.football-data.org/99.png",
-            "position": 17,
-            "points": 12,
-            "played": 16,
+            "position": 15,
+            "points": 15,
+            "played": 17,
             "form": [
-              "L",
               "L",
               "W",
               "L",
-              "L"
+              "L",
+              "W"
             ],
             "table_size": 20
           },
@@ -5289,7 +4805,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-02T06:41:58.771148+00:00",
+      "source_updated_at": "2027-01-02T16:24:13.073801+00:00",
       "source_status": "fresh"
     },
     "Bundesliga": {
@@ -6843,7 +6359,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-02T06:41:58.771148+00:00",
+      "source_updated_at": "2027-01-02T16:24:13.073801+00:00",
       "source_status": "fresh"
     },
     "Ligue 1": {
@@ -6878,7 +6394,7 @@
           "team_name": "Olympique de Marseille",
           "crest": "https://crests.football-data.org/516.png",
           "position": 2,
-          "points": 27,
+          "points": 28,
           "form": [
             "W",
             "L",
@@ -6886,9 +6402,9 @@
             "W",
             "W"
           ],
-          "played": 14,
+          "played": 15,
           "won": 9,
-          "draw": 0,
+          "draw": 1,
           "lost": 5,
           "goals_for": 29,
           "goals_against": 18,
@@ -6994,10 +6510,34 @@
           "away": null
         },
         {
+          "team_id": 512,
+          "team_name": "Stade Brestois 29",
+          "crest": "https://crests.football-data.org/512.png",
+          "position": 7,
+          "points": 22,
+          "form": [
+            "W",
+            "W",
+            "W",
+            "L",
+            "L"
+          ],
+          "played": 15,
+          "won": 6,
+          "draw": 4,
+          "lost": 5,
+          "goals_for": 23,
+          "goals_against": 17,
+          "goal_difference": 6,
+          "total_teams": 18,
+          "home": null,
+          "away": null
+        },
+        {
           "team_id": 521,
           "team_name": "Lille OSC",
           "crest": "https://crests.football-data.org/521.png",
-          "position": 7,
+          "position": 8,
           "points": 22,
           "form": [
             "W",
@@ -7021,7 +6561,7 @@
           "team_id": 525,
           "team_name": "FC Lorient",
           "crest": "https://crests.football-data.org/525.png",
-          "position": 8,
+          "position": 9,
           "points": 22,
           "form": [
             "W",
@@ -7037,30 +6577,6 @@
           "goals_for": 14,
           "goals_against": 11,
           "goal_difference": 3,
-          "total_teams": 18,
-          "home": null,
-          "away": null
-        },
-        {
-          "team_id": 512,
-          "team_name": "Stade Brestois 29",
-          "crest": "https://crests.football-data.org/512.png",
-          "position": 9,
-          "points": 21,
-          "form": [
-            "W",
-            "W",
-            "W",
-            "L",
-            "L"
-          ],
-          "played": 14,
-          "won": 6,
-          "draw": 3,
-          "lost": 5,
-          "goals_for": 23,
-          "goals_against": 17,
-          "goal_difference": 6,
           "total_teams": 18,
           "home": null,
           "away": null
@@ -7140,7 +6656,7 @@
         {
           "team_id": 535,
           "team_name": "Le Mans FC",
-          "crest": "https://upload.wikimedia.org/wikipedia/en/5/57/Le_Mans_FC_logo.svg",
+          "crest": "https://crests.football-data.org/535.png",
           "position": 13,
           "points": 15,
           "form": [
@@ -7284,56 +6800,6 @@
       ],
       "matches": [
         {
-          "id": "fd-559587",
-          "league": "Ligue 1",
-          "utc_kickoff": "2027-01-02T16:00:00Z",
-          "kickoff_confirmed": true,
-          "matchday": 15,
-          "venue": null,
-          "home": {
-            "id": 512,
-            "name": "Stade Brestois 29",
-            "short_name": "Brest",
-            "crest": "https://crests.football-data.org/512.png",
-            "position": 9,
-            "points": 21,
-            "played": 14,
-            "form": [
-              "W",
-              "W",
-              "W",
-              "L",
-              "L"
-            ],
-            "table_size": 18
-          },
-          "away": {
-            "id": 516,
-            "name": "Olympique de Marseille",
-            "short_name": "Marseille",
-            "crest": "https://crests.football-data.org/516.png",
-            "position": 2,
-            "points": 27,
-            "played": 14,
-            "form": [
-              "W",
-              "L",
-              "W",
-              "W",
-              "W"
-            ],
-            "table_size": 18
-          },
-          "h2h": {
-            "matches": 10,
-            "verified_scores": true,
-            "home_wins": 4,
-            "away_wins": 5,
-            "draws": 1
-          },
-          "source": "football-data.org"
-        },
-        {
           "id": "fd-559588",
           "league": "Ligue 1",
           "utc_kickoff": "2027-01-02T20:00:00Z",
@@ -7424,7 +6890,13 @@
             ],
             "table_size": 18
           },
-          "h2h": null,
+          "h2h": {
+            "matches": 6,
+            "verified_scores": true,
+            "home_wins": 3,
+            "away_wins": 2,
+            "draws": 1
+          },
           "source": "football-data.org"
         },
         {
@@ -7483,7 +6955,7 @@
             "name": "FC Lorient",
             "short_name": "Lorient",
             "crest": "https://crests.football-data.org/525.png",
-            "position": 8,
+            "position": 9,
             "points": 22,
             "played": 14,
             "form": [
@@ -7615,7 +7087,7 @@
             "name": "Lille OSC",
             "short_name": "Lille",
             "crest": "https://crests.football-data.org/521.png",
-            "position": 7,
+            "position": 8,
             "points": 22,
             "played": 14,
             "form": [
@@ -7704,8 +7176,8 @@
             "short_name": "Marseille",
             "crest": "https://crests.football-data.org/516.png",
             "position": 2,
-            "points": 27,
-            "played": 14,
+            "points": 28,
+            "played": 15,
             "form": [
               "W",
               "L",
@@ -7720,7 +7192,7 @@
             "name": "Lille OSC",
             "short_name": "Lille",
             "crest": "https://crests.football-data.org/521.png",
-            "position": 7,
+            "position": 8,
             "points": 22,
             "played": 14,
             "form": [
@@ -7957,7 +7429,7 @@
         }
       ],
       "window_days": 14,
-      "source_updated_at": "2027-01-02T06:41:58.771148+00:00",
+      "source_updated_at": "2027-01-02T16:24:13.073801+00:00",
       "source_status": "fresh"
     }
   }
